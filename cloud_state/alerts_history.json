@@ -1,5 +1,30 @@
 [
   {
+    "alert_id": "VOL:14-Dec-2026:GMRAIRPORT:SELL",
+    "category": "VOLUME_SPIKE",
+    "exchange": "NSE",
+    "symbol": "GMRAIRPORT",
+    "company_name": "GMR AIRPORTS LIMITED",
+    "side": "SELL",
+    "price": 93.75,
+    "cmp": 93.75,
+    "spread_vs_deal_pct": 0.0,
+    "qty": 268385000,
+    "value_cr": 2502.69,
+    "deal_date": "14-Dec-2026",
+    "client_name": "Intraday Volume 19.4x 1W Avg",
+    "entity_label": "Intraday Footprint",
+    "is_institution": false,
+    "in_watchlist": false,
+    "headline": "NSE VOLUME SPIKE (19.4x) SELL: GMRAIRPORT @ Rs 93.75 (-2.67%) | Turnover Rs 2,502.69 Cr",
+    "triggered_at": "14 Dec, 12:08:23 IST",
+    "triggered_epoch": 1797230303.7933385,
+    "read": false,
+    "deliveries": {
+      "dashboard": "OK"
+    }
+  },
+  {
     "alert_id": "VOL:14-Dec-2026:ADFFOODS:BUY",
     "category": "VOLUME_SPIKE",
     "exchange": "NSE",

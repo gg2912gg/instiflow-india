@@ -24,6 +24,6 @@
     "telegram": false,
     "ntfy": false,
     "webhook": false,
-    "gmail_cli_available": true
+    "gmail_cli_available": false
   }
 }
