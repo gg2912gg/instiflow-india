@@ -1,0 +1,29 @@
+{
+  "min_value_cr": 10.0,
+  "exclude_churn": true,
+  "institutions_only": false,
+  "alert_on_volume_spikes": true,
+  "min_vol_mult": 4.0,
+  "min_vol_turnover_cr": 250.0,
+  "watchlist": [],
+  "watchlist_only": false,
+  "poll_interval_sec": 90,
+  "email_to": "",
+  "email_from": "",
+  "channels": {
+    "dashboard": true,
+    "windows_toast": true,
+    "gmail_smtp": false,
+    "gmail_cli_draft": false,
+    "telegram": false,
+    "ntfy": false,
+    "webhook": false
+  },
+  "secrets_configured": {
+    "gmail_app_password": false,
+    "telegram": false,
+    "ntfy": false,
+    "webhook": false,
+    "gmail_cli_available": true
+  }
+}
