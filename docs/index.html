@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070b14" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>InstiFlow India · Institutional Buy/Sell &amp; Block Deal Terminal</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Top Command Header -->
+  <header class="topbar">
+    <div class="brand-group">
+      <div class="brand-logo">IF</div>
+      <div>
+        <div class="brand-title">INSTIFLOW <span class="accent">INDIA</span></div>
+        <div class="brand-sub">NSE &amp; BSE Institutional Flow Watcher · Price Alert Terminal</div>
+      </div>
+    </div>
+
+    <div class="status-strip">
+      <div id="marketPhasePill" class="phase-pill">
+        <span class="dot"></span>
+        <span id="marketPhaseText">Connecting...</span>
+      </div>
+      <div class="meta-chip" title="Latest exchange disclosure date">
+        Session: <strong id="asOnDate">—</strong>
+      </div>
+      <div class="meta-chip" title="Next automatic background scan">
+        Auto-Scan: <strong id="nextScanText">—</strong>
+      </div>
+      <div id="macroFiiBadge" class="macro-chip">FII/FPI: —</div>
+      <div id="macroDiiBadge" class="macro-chip">DII: —</div>
+    </div>
+
+    <div class="actions-group">
+      <button id="scanNowBtn" class="btn btn-primary" title="Fetch fresh NSE/BSE data now">
+        <span class="btn-icon">↻</span> Scan Now
+      </button>
+      <button id="testAlertBtn" class="btn btn-amber" title="Fire a test alert across enabled channels">
+        🔔 Test Alert
+      </button>
+      <button id="settingsBtn" class="btn btn-ghost" title="Configure thresholds, watchlist, Email &amp; Telegram">
+        ⚙ Rules &amp; Alerts
+      </button>
+      <button id="soundToggleBtn" class="btn btn-ghost active" title="Toggle alert chime">
+        🔊 Sound ON
+      </button>
+      <button id="browserNotifyBtn" class="btn btn-ghost" title="Enable browser push notifications">
+        🖥 Push
+      </button>
+      <button id="exportCsvBtn" class="btn btn-ghost" title="Download directional deals as CSV">
+        ⬇ CSV
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile View Switcher (shown on narrow/mobile screens) -->
+  <div class="mobile-view-bar" id="mobileViewBar">
+    <button class="mobile-view-btn active" data-mview="feeds">📊 Market Feeds</button>
+    <button class="mobile-view-btn" data-mview="alerts">🚨 Price Alerts <span id="mobileAlertBadge" class="unread-badge hidden">0</span></button>
+  </div>
+
+  <!-- Live Breaking Alert Banner -->
+  <div id="liveBanner" class="live-banner hidden">
+    <div class="live-banner-content">
+      <span class="pulse-badge">NEW INSTITUTIONAL ALERT</span>
+      <span id="liveBannerText" class="live-banner-text"></span>
+    </div>
+    <button id="dismissBannerBtn" class="btn-close-sm">✕</button>
+  </div>
+
+  <!-- Main Container -->
+  <main class="container">
+    <!-- 4 KPI Cards -->
+    <section class="kpi-grid">
+      <div class="kpi-card kpi-buy">
+        <div class="kpi-label">Directional Institutional Buy</div>
+        <div class="kpi-value" id="kpiBuyCr">₹0.00 Cr</div>
+        <div class="kpi-sub" id="kpiBuyCount">0 qualifying buy prints</div>
+      </div>
+      <div class="kpi-card kpi-sell">
+        <div class="kpi-label">Directional Institutional Sell</div>
+        <div class="kpi-value" id="kpiSellCr">₹0.00 Cr</div>
+        <div class="kpi-sub" id="kpiSellCount">0 qualifying sell prints</div>
+      </div>
+      <div class="kpi-card kpi-net">
+        <div class="kpi-label">Net Institutional Bias &amp; Blocks</div>
+        <div class="kpi-value" id="kpiNetCr">₹0.00 Cr</div>
+        <div class="kpi-sub" id="kpiBlockMeta">0 Block · 0 Bulk · 0 Churn filtered</div>
+      </div>
+      <div class="kpi-card kpi-alert">
+        <div class="kpi-label">Price Alerts Triggered</div>
+        <div class="kpi-value" id="kpiAlertCount">0</div>
+        <div class="kpi-sub" id="kpiAlertLatest">Waiting for qualifying trades...</div>
+      </div>
+    </section>
+
+    <!-- Workspace Grid: Left Tables + Right Alert Rail -->
+    <section class="workspace-grid">
+      <!-- Left Primary Panel -->
+      <div class="panel main-panel">
+        <div class="panel-header">
+          <div class="tabs" id="mainTabs">
+            <button class="tab active" data-tab="directional">
+              Directional Deals <span class="tab-count" id="cntDirectional">0</span>
+            </button>
+            <button class="tab" data-tab="consensus">
+              Stock Consensus <span class="tab-count" id="cntConsensus">0</span>
+            </button>
+            <button class="tab" data-tab="volume">
+              Intraday Volume Shockers <span class="tab-count" id="cntVolume">0</span>
+            </button>
+            <button class="tab" data-tab="weekly">
+              BSE / Weekly &amp; SAST <span class="tab-count" id="cntWeekly">0</span>
+            </button>
+            <button class="tab" data-tab="raw">
+              Raw Feed (Incl. HFT) <span class="tab-count" id="cntRaw">0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter Toolbar -->
+        <div class="filter-bar" id="filterBar">
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="Search symbol, company, or institution (e.g. SHADOWFAX, Nomura, HDFC MF)..."
+          />
+          <select id="sideFilter" class="select-input">
+            <option value="ALL">All Sides</option>
+            <option value="BUY">BUY Only</option>
+            <option value="SELL">SELL Only</option>
+          </select>
+          <select id="typeFilter" class="select-input">
+            <option value="ALL">Block + Bulk</option>
+            <option value="BLOCK">BLOCK Only</option>
+            <option value="BULK">BULK Only</option>
+          </select>
+          <select id="entityFilter" class="select-input">
+            <option value="ALL">All Directional Entities</option>
+            <option value="INST_ONLY">Institutions Only (FPI/MF/PE)</option>
+            <option value="WATCHLIST">Watchlist Only</option>
+          </select>
+          <div class="min-val-pills" id="minValPills">
+            <button class="pill active" data-min="0">All ₹</button>
+            <button class="pill" data-min="5">₹5 Cr+</button>
+            <button class="pill" data-min="10">₹10 Cr+</button>
+            <button class="pill" data-min="25">₹25 Cr+</button>
+            <button class="pill" data-min="50">₹50 Cr+</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Table Container -->
+        <div class="table-wrap" id="tableWrap">
+          <div class="empty-state">Loading NSE &amp; BSE institutional feeds...</div>
+        </div>
+      </div>
+
+      <!-- Right Alert Rail -->
+      <aside class="panel alert-rail">
+        <div class="rail-header">
+          <div>
+            <div class="rail-title">
+              🚨 Price Alert Feed
+              <span id="unreadBadge" class="unread-badge hidden">0</span>
+            </div>
+            <div class="rail-sub" id="railThresholdSub">Triggering at ≥ ₹10 Cr · Excl. HFT churn</div>
+          </div>
+          <div class="rail-actions">
+            <button id="markReadBtn" class="btn-mini">Mark Read</button>
+            <button id="clearAlertsBtn" class="btn-mini btn-mini-danger">Clear</button>
+          </div>
+        </div>
+
+        <div class="rail-filters" id="railFilters">
+          <button class="rail-pill active" data-rfilter="ALL">All</button>
+          <button class="rail-pill" data-rfilter="BUY">Buys</button>
+          <button class="rail-pill" data-rfilter="SELL">Sells</button>
+          <button class="rail-pill" data-rfilter="INST">Institutions</button>
+          <button class="rail-pill" data-rfilter="WATCHLIST">★ Watchlist</button>
+        </div>
+
+        <div class="alerts-list" id="alertsList">
+          <div class="empty-state">Evaluating deals...</div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Stock Deep-Dive Modal -->
+  <div id="stockModal" class="modal hidden">
+    <div class="modal-backdrop" data-close="stockModal"></div>
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div>
+          <div class="modal-title" id="stockModalTitle">SYMBOL</div>
+          <div class="modal-sub" id="stockModalSub">1-Month Price Action &amp; Institutional Deal Levels</div>
+        </div>
+        <div class="modal-header-actions">
+          <button id="modalWatchBtn" class="btn btn-amber">☆ Add to Watchlist</button>
+          <button class="btn-close" data-close="stockModal">✕</button>
+        </div>
+      </div>
+      <div class="modal-body" id="stockModalBody">
+        <div class="empty-state">Loading stock chart &amp; institutional footprint...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Alert Rules & Channels Settings Modal -->
+  <div id="settingsModal" class="modal hidden">
+    <div class="modal-backdrop" data-close="settingsModal"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <div class="modal-title">⚙ Alert Rules &amp; Delivery Channels</div>
+          <div class="modal-sub">Configure institutional quantity/value triggers and where alerts are sent</div>
+        </div>
+        <button class="btn-close" data-close="settingsModal">✕</button>
+      </div>
+      <form id="settingsForm" class="modal-body settings-form">
+        <div class="form-section">
+          <div class="section-title">1. Institutional Trigger Rules</div>
+          <div class="form-grid">
+            <label class="field">
+              <span>Minimum Deal Value (₹ Cr)</span>
+              <input type="number" id="cfgMinVal" min="0.5" step="0.5" />
+            </label>
+            <label class="field">
+              <span>Auto-Scan Interval (Seconds)</span>
+              <input type="number" id="cfgPollSec" min="30" max="900" step="10" />
+            </label>
+            <label class="field">
+              <span>Intraday Vol Spike Threshold (x 1W Avg)</span>
+              <input type="number" id="cfgVolMult" min="1.5" step="0.5" />
+            </label>
+            <label class="field">
+              <span>Intraday Min Turnover (₹ Cr)</span>
+              <input type="number" id="cfgVolTurn" min="10" step="10" />
+            </label>
+          </div>
+          <div class="toggle-grid">
+            <label class="checkbox-field">
+              <input type="checkbox" id="cfgExcludeChurn" />
+              <span>Filter out HFT / Prop-Desk same-day round-trips (e.g. Graviton, Jump Trading)</span>
+            </label>
+            <label class="checkbox-field">
+              <input type="checkbox" id="cfgInstOnly" />
+              <span>Alert strictly on Institutions only (FPI, Mutual Funds, Insurance, PE/VC, AIFs)</span>
+            </label>
+            <label class="checkbox-field">
+              <input type="checkbox" id="cfgVolAlerts" />
+              <span>Alert on live Intraday Heavy Volume Shockers</span>
+            </label>
+            <label class="checkbox-field">
+              <input type="checkbox" id="cfgWatchlistOnly" />
+              <span>Only trigger alerts for stocks in my Priority Watchlist below</span>
+            </label>
+          </div>
+          <label class="field full">
+            <span>Priority Watchlist Symbols (comma-separated, leave blank for entire NSE/BSE market)</span>
+            <input type="text" id="cfgWatchlist" placeholder="e.g. RELIANCE, HDFCBANK, SHADOWFAX, HUBTOWN, SWIGGY" />
+          </label>
+        </div>
+
+        <div class="form-section">
+          <div class="section-title">2. Alert Notification Channels</div>
+          <div class="toggle-grid">
+            <label class="checkbox-field">
+              <input type="checkbox" id="chWinToast" />
+              <span>Windows Desktop Toast Popups (works even when browser is minimized)</span>
+            </label>
+            <label class="checkbox-field">
+              <input type="checkbox" id="chGmailSmtp" />
+              <span>Instant Email via Gmail SMTP (requires Google App Password below)</span>
+            </label>
+            <label class="checkbox-field">
+              <input type="checkbox" id="chGmailCli" />
+              <span>Gmail Plugin CLI (<code id="gmailCliStatus">checking...</code> — sends/drafts to your connected Gmail)</span>
+            </label>
+            <label class="checkbox-field">
+              <input type="checkbox" id="chTelegram" />
+              <span>Telegram Bot Push Alerts (instant phone + desktop alerts)</span>
+            </label>
+            <label class="checkbox-field">
+              <input type="checkbox" id="chNtfy" />
+              <span>ntfy.sh Mobile Push (free iOS/Android app notifications — zero bot setup)</span>
+            </label>
+            <label class="checkbox-field">
+              <input type="checkbox" id="chWebhook" />
+              <span>Discord / Slack / Custom JSON Webhook</span>
+            </label>
+          </div>
+
+          <div class="form-grid" style="margin-top: 12px;">
+            <label class="field">
+              <span>Alert Recipient Email</span>
+              <input type="email" id="cfgEmailTo" />
+            </label>
+            <label class="field">
+              <span>Gmail App Password <small id="secGmailStatus" class="sec-badge"></small></span>
+              <input type="password" id="cfgGmailAppPw" placeholder="Enter 16-char App Password to set/update" />
+            </label>
+            <label class="field">
+              <span>Telegram Bot Token <small id="secTgStatus" class="sec-badge"></small></span>
+              <input type="password" id="cfgTgToken" placeholder="BotFather token (optional)" />
+            </label>
+            <label class="field">
+              <span>Telegram Chat ID</span>
+              <input type="text" id="cfgTgChatId" placeholder="e.g. 123456789" />
+            </label>
+            <label class="field">
+              <span>ntfy.sh Topic <small id="secNtfyStatus" class="sec-badge"></small></span>
+              <input type="password" id="cfgNtfyTopic" placeholder="Private topic name (e.g. mukund-instiflow-9x)" />
+            </label>
+            <label class="field">
+              <span>Webhook URL <small id="secWebhookStatus" class="sec-badge"></small></span>
+              <input type="password" id="cfgWebhookUrl" placeholder="https://discord.com/api/webhooks/..." />
+            </label>
+          </div>
+          <div id="cloudNoticeBox" class="cloud-notice hidden"></div>
+        </div>
+
+        <div class="modal-footer">
+          <span id="settingsSaveMsg" class="save-msg"></span>
+          <button type="button" class="btn btn-ghost" data-close="settingsModal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Rules &amp; Apply</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

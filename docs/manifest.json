@@ -1,0 +1,16 @@
+{
+  "name": "InstiFlow India · Institutional Flow Terminal",
+  "short_name": "InstiFlow",
+  "description": "24/7 NSE & BSE institutional buying/selling, block deals, and price alert watcher.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
