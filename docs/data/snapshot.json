@@ -1,13 +1,13 @@
 {
-  "fetched_at": "15 Dec 2026, 07:03:05 IST",
-  "fetched_epoch": 1797298385.306459,
+  "fetched_at": "15 Dec 2026, 14:55:41 IST",
+  "fetched_epoch": 1797326741.1560173,
   "as_on_date": "14-Dec-2026",
   "market_status": {
-    "phase": "CLOSED",
-    "label": "After Hours · Latest Session Data",
-    "is_live": false,
-    "ist_time": "15 Dec 2026, 07:02:57 IST",
-    "ist_iso": "2026-12-15T07:02:57.945457+05:30"
+    "phase": "LIVE",
+    "label": "Market Live (09:15–15:30 IST)",
+    "is_live": true,
+    "ist_time": "15 Dec 2026, 14:55:36 IST",
+    "ist_iso": "2026-12-15T14:55:36.307633+05:30"
   },
   "errors": [],
   "summary": {
@@ -60,9 +60,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:SAGEONE INVESTMENT MANAGERS LLP",
@@ -86,9 +86,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:BUOYANT CAPITAL PRIVATE LIMITED",
@@ -112,9 +112,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:KOTAK MAHINDRA MUTUAL FUND",
@@ -138,9 +138,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:SAGEONE-FLAGSHIP GROWTH OE FUND",
@@ -164,9 +164,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GMRAIRPORT:SELL:GQG PARTNERS EMERGING MARKETS EQUITY FUND",
@@ -190,9 +190,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 96.32,
-      "cmp_change_pct": -1.14,
-      "spread_vs_deal_pct": 3.57
+      "cmp": 92.79,
+      "cmp_change_pct": -0.15,
+      "spread_vs_deal_pct": -0.23
     },
     {
       "id": "NSE:BULK:14-Dec-2026:DELHIVERY:SELL:NEXUS VENTURES III LIMITED",
@@ -216,9 +216,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 467.0,
-      "cmp_change_pct": 0.59,
-      "spread_vs_deal_pct": -1.69
+      "cmp": 476.35,
+      "cmp_change_pct": 1.73,
+      "spread_vs_deal_pct": 0.27
     },
     {
       "id": "NSE:BULK:14-Dec-2026:POONAWALLA:SELL:MAYANK PODDAR",
@@ -242,9 +242,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BALUFORGE:BUY:MORGAN STANLEY ASIA SINGAPORE PTE",
@@ -268,9 +268,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 513.4,
-      "cmp_change_pct": 1.9,
-      "spread_vs_deal_pct": -1.03
+      "cmp": 521.3,
+      "cmp_change_pct": -1.03,
+      "spread_vs_deal_pct": 0.49
     },
     {
       "id": "NSE:BULK:14-Dec-2026:STYLEBAAZA:SELL:LIFE LINE MARKETING PVT LTD.",
@@ -294,9 +294,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 619.05,
-      "cmp_change_pct": 5.8,
-      "spread_vs_deal_pct": -3.43
+      "cmp": 696.3,
+      "cmp_change_pct": 7.21,
+      "spread_vs_deal_pct": 8.62
     },
     {
       "id": "NSE:BULK:14-Dec-2026:TAC:SELL:VIJAY KISHANLAL KEDIA",
@@ -320,9 +320,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 298.95,
-      "cmp_change_pct": 4.99,
-      "spread_vs_deal_pct": -4.26
+      "cmp": 313.85,
+      "cmp_change_pct": 4.98,
+      "spread_vs_deal_pct": 0.51
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:KIRI INDUSTRIES LIMITED",
@@ -346,9 +346,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.78
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:STUDDS:BUY:PGIM INDIA EQUITY GROWTH OPPORTUNITIES FUND SERI",
@@ -372,9 +372,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 470.0,
-      "cmp_change_pct": 1.89,
-      "spread_vs_deal_pct": -11.54
+      "cmp": 493.7,
+      "cmp_change_pct": -6.32,
+      "spread_vs_deal_pct": -7.08
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:GAURAV  CHANDRA",
@@ -398,9 +398,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -9.26
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -5.72
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ARIS:SELL:MEENA ASHWIN KOTHARI",
@@ -424,9 +424,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 202.44,
-      "cmp_change_pct": -1.7,
-      "spread_vs_deal_pct": -4.94
+      "cmp": 210.79,
+      "cmp_change_pct": -0.85,
+      "spread_vs_deal_pct": -1.02
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:ZEAL GLOBAL OPPORTUNITIES FUND",
@@ -450,9 +450,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.54
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:F3 ADVISORS PRIVATE LIMITED",
@@ -476,9 +476,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": 0.6
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:CARE WEALTH ADVISORS LLP .",
@@ -502,9 +502,9 @@
       "directional_ratio": 79.3,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.6
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:TAC:BUY:EBISU GLOBAL OPPORTUNITIES FUND LIMITED",
@@ -528,9 +528,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 298.95,
-      "cmp_change_pct": 4.99,
-      "spread_vs_deal_pct": -3.58
+      "cmp": 313.85,
+      "cmp_change_pct": 4.98,
+      "spread_vs_deal_pct": 1.23
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:NOVA GLOBAL OPPORTUNITIES FUND PCC - TOUCHSTONE",
@@ -554,9 +554,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.58
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:A AND S TRADELINK",
@@ -580,9 +580,9 @@
       "directional_ratio": 73.6,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.11
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:TAC:BUY:VENUS INVESTMENTS VCC - VENUS STELLAR FUND",
@@ -606,9 +606,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 298.95,
-      "cmp_change_pct": 4.99,
-      "spread_vs_deal_pct": -4.75
+      "cmp": 313.85,
+      "cmp_change_pct": 4.98,
+      "spread_vs_deal_pct": 0.0
     },
     {
       "id": "NSE:BULK:14-Dec-2026:MOMSBELIEF:SELL:VINEY GROWTH FUND",
@@ -632,9 +632,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 320.8,
-      "cmp_change_pct": 2.34,
-      "spread_vs_deal_pct": 7.54
+      "cmp": 302.15,
+      "cmp_change_pct": 2.06,
+      "spread_vs_deal_pct": 1.29
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SFABTECH:SELL:RGSL INVESTMENT LVF 1",
@@ -684,9 +684,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 320.8,
-      "cmp_change_pct": 2.34,
-      "spread_vs_deal_pct": 6.75
+      "cmp": 302.15,
+      "cmp_change_pct": 2.06,
+      "spread_vs_deal_pct": 0.54
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ELECTHERM:SELL:SANDEEP KUMAR SAWARMAL HISARIA",
@@ -710,9 +710,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 598.6,
-      "cmp_change_pct": -1.2,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 579.7,
+      "cmp_change_pct": -3.1,
+      "spread_vs_deal_pct": -2.57
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ELECTHERM:BUY:ISHANI COMMODITIES PRIVATE LIMITED",
@@ -736,9 +736,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 598.6,
-      "cmp_change_pct": -1.2,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 579.7,
+      "cmp_change_pct": -3.1,
+      "spread_vs_deal_pct": -2.57
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SFABTECH:BUY:AMIT RAJENDRA PRASAD AGARWAL",
@@ -814,9 +814,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 126.65,
-      "cmp_change_pct": 5.0,
-      "spread_vs_deal_pct": 0.1
+      "cmp": 126.35,
+      "cmp_change_pct": -4.99,
+      "spread_vs_deal_pct": -0.13
     },
     {
       "id": "NSE:BULK:14-Dec-2026:MACOBSTECH:BUY:ACME CORPORATE ADVISORS PRIVATE LIMITED",
@@ -1048,9 +1048,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 0.98
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": -0.05
     },
     {
       "id": "NSE:BULK:14-Dec-2026:AMBANIORGO:BUY:U.K.VORA",
@@ -1178,9 +1178,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 3.73
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": 2.67
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SFABTECH:BUY:MUTHA MANISH",
@@ -1230,9 +1230,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 0.98
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": -0.05
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IEML:BUY:SANJYOT RITESH NEMADE",
@@ -1256,9 +1256,9 @@
       "directional_ratio": 91.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 29.55,
-      "cmp_change_pct": -3.75,
-      "spread_vs_deal_pct": -4.59
+      "cmp": 30.8,
+      "cmp_change_pct": 4.23,
+      "spread_vs_deal_pct": -0.55
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IEML:BUY:YASH DASHARATH GOTARANE",
@@ -1282,9 +1282,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 29.55,
-      "cmp_change_pct": -3.75,
-      "spread_vs_deal_pct": -4.06
+      "cmp": 30.8,
+      "cmp_change_pct": 4.23,
+      "spread_vs_deal_pct": 0.0
     },
     {
       "id": "NSE:BULK:14-Dec-2026:LAXMICOT:BUY:AMIT KUMAR JAIN",
@@ -1308,9 +1308,9 @@
       "directional_ratio": 72.3,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 10.74,
-      "cmp_change_pct": -4.7,
-      "spread_vs_deal_pct": -15.5
+      "cmp": 14.57,
+      "cmp_change_pct": 13.12,
+      "spread_vs_deal_pct": 14.63
     },
     {
       "id": "NSE:BULK:14-Dec-2026:AGARWALFT:SELL:SMC GLOBAL SECURITIES LIMITED",
@@ -1334,9 +1334,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 23.95,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": 5.04
+      "cmp": 23.9,
+      "cmp_change_pct": -0.21,
+      "spread_vs_deal_pct": 4.82
     },
     {
       "id": "NSE:BULK:14-Dec-2026:UNIVAFOODS:SELL:UDAY RAMESH SHAH",
@@ -1360,9 +1360,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 9.95,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -4.69
+      "cmp": 10.44,
+      "cmp_change_pct": 4.92,
+      "spread_vs_deal_pct": 0.0
     }
   ],
   "all_aggregated_deals": [
@@ -1388,9 +1388,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:SAGEONE INVESTMENT MANAGERS LLP",
@@ -1414,9 +1414,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:BUOYANT CAPITAL PRIVATE LIMITED",
@@ -1440,9 +1440,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:KOTAK MAHINDRA MUTUAL FUND",
@@ -1466,9 +1466,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:SAGEONE-FLAGSHIP GROWTH OE FUND",
@@ -1492,9 +1492,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GMRAIRPORT:SELL:GQG PARTNERS EMERGING MARKETS EQUITY FUND",
@@ -1518,9 +1518,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 96.32,
-      "cmp_change_pct": -1.14,
-      "spread_vs_deal_pct": 3.57
+      "cmp": 92.79,
+      "cmp_change_pct": -0.15,
+      "spread_vs_deal_pct": -0.23
     },
     {
       "id": "NSE:BULK:14-Dec-2026:DELHIVERY:SELL:NEXUS VENTURES III LIMITED",
@@ -1544,9 +1544,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 467.0,
-      "cmp_change_pct": 0.59,
-      "spread_vs_deal_pct": -1.69
+      "cmp": 476.35,
+      "cmp_change_pct": 1.73,
+      "spread_vs_deal_pct": 0.27
     },
     {
       "id": "NSE:BULK:14-Dec-2026:POONAWALLA:SELL:MAYANK PODDAR",
@@ -1570,9 +1570,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BALUFORGE:BUY:MORGAN STANLEY ASIA SINGAPORE PTE",
@@ -1596,9 +1596,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 513.4,
-      "cmp_change_pct": 1.9,
-      "spread_vs_deal_pct": -1.03
+      "cmp": 521.3,
+      "cmp_change_pct": -1.03,
+      "spread_vs_deal_pct": 0.49
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BALUFORGE:SELL:ARTHKUMBH VENTURES LLP",
@@ -1622,9 +1622,9 @@
       "directional_ratio": 36.4,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 513.4,
-      "cmp_change_pct": 1.9,
-      "spread_vs_deal_pct": -1.04
+      "cmp": 521.3,
+      "cmp_change_pct": -1.03,
+      "spread_vs_deal_pct": 0.49
     },
     {
       "id": "NSE:BULK:14-Dec-2026:STYLEBAAZA:SELL:LIFE LINE MARKETING PVT LTD.",
@@ -1648,9 +1648,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 619.05,
-      "cmp_change_pct": 5.8,
-      "spread_vs_deal_pct": -3.43
+      "cmp": 696.3,
+      "cmp_change_pct": 7.21,
+      "spread_vs_deal_pct": 8.62
     },
     {
       "id": "NSE:BULK:14-Dec-2026:TAC:SELL:VIJAY KISHANLAL KEDIA",
@@ -1674,9 +1674,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 298.95,
-      "cmp_change_pct": 4.99,
-      "spread_vs_deal_pct": -4.26
+      "cmp": 313.85,
+      "cmp_change_pct": 4.98,
+      "spread_vs_deal_pct": 0.51
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:KIRI INDUSTRIES LIMITED",
@@ -1700,9 +1700,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.78
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:STUDDS:BUY:PGIM INDIA EQUITY GROWTH OPPORTUNITIES FUND SERI",
@@ -1726,9 +1726,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 470.0,
-      "cmp_change_pct": 1.89,
-      "spread_vs_deal_pct": -11.54
+      "cmp": 493.7,
+      "cmp_change_pct": -6.32,
+      "spread_vs_deal_pct": -7.08
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:GAURAV  CHANDRA",
@@ -1752,9 +1752,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -9.26
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -5.72
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ARIS:SELL:MEENA ASHWIN KOTHARI",
@@ -1778,9 +1778,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 202.44,
-      "cmp_change_pct": -1.7,
-      "spread_vs_deal_pct": -4.94
+      "cmp": 210.79,
+      "cmp_change_pct": -0.85,
+      "spread_vs_deal_pct": -1.02
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:ZEAL GLOBAL OPPORTUNITIES FUND",
@@ -1804,9 +1804,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.54
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:F3 ADVISORS PRIVATE LIMITED",
@@ -1830,9 +1830,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": 0.6
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:CARE WEALTH ADVISORS LLP .",
@@ -1856,9 +1856,9 @@
       "directional_ratio": 79.3,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.6
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:TAC:BUY:EBISU GLOBAL OPPORTUNITIES FUND LIMITED",
@@ -1882,9 +1882,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 298.95,
-      "cmp_change_pct": 4.99,
-      "spread_vs_deal_pct": -3.58
+      "cmp": 313.85,
+      "cmp_change_pct": 4.98,
+      "spread_vs_deal_pct": 1.23
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:NOVA GLOBAL OPPORTUNITIES FUND PCC - TOUCHSTONE",
@@ -1908,9 +1908,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.58
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:A AND S TRADELINK",
@@ -1934,9 +1934,9 @@
       "directional_ratio": 73.6,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.11
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:TAC:BUY:VENUS INVESTMENTS VCC - VENUS STELLAR FUND",
@@ -1960,9 +1960,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 298.95,
-      "cmp_change_pct": 4.99,
-      "spread_vs_deal_pct": -4.75
+      "cmp": 313.85,
+      "cmp_change_pct": 4.98,
+      "spread_vs_deal_pct": 0.0
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SHALPAINTS:SELL:FIELDKRAFT TRADING PRIVATE LIMITED",
@@ -2012,9 +2012,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 320.8,
-      "cmp_change_pct": 2.34,
-      "spread_vs_deal_pct": 7.54
+      "cmp": 302.15,
+      "cmp_change_pct": 2.06,
+      "spread_vs_deal_pct": 1.29
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SFABTECH:SELL:RGSL INVESTMENT LVF 1",
@@ -2064,9 +2064,9 @@
       "directional_ratio": 11.1,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.78
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:MOMSBELIEF:BUY:TRADE STATION VENTURES",
@@ -2090,9 +2090,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 320.8,
-      "cmp_change_pct": 2.34,
-      "spread_vs_deal_pct": 6.75
+      "cmp": 302.15,
+      "cmp_change_pct": 2.06,
+      "spread_vs_deal_pct": 0.54
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:IMC INDIA SECURITIES PRIVATE LIMITED",
@@ -2116,9 +2116,9 @@
       "directional_ratio": 33.6,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -1.05
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ELECTHERM:SELL:SANDEEP KUMAR SAWARMAL HISARIA",
@@ -2142,9 +2142,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 598.6,
-      "cmp_change_pct": -1.2,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 579.7,
+      "cmp_change_pct": -3.1,
+      "spread_vs_deal_pct": -2.57
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ELECTHERM:BUY:ISHANI COMMODITIES PRIVATE LIMITED",
@@ -2168,9 +2168,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 598.6,
-      "cmp_change_pct": -1.2,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 579.7,
+      "cmp_change_pct": -3.1,
+      "spread_vs_deal_pct": -2.57
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SFABTECH:BUY:AMIT RAJENDRA PRASAD AGARWAL",
@@ -2298,9 +2298,9 @@
       "directional_ratio": 33.3,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.86
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SWIGGY:SELL:GRAVITON RESEARCH CAPITAL LLP",
@@ -2324,9 +2324,9 @@
       "directional_ratio": 0.3,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 204.21,
-      "cmp_change_pct": -5.99,
-      "spread_vs_deal_pct": -1.15
+      "cmp": 215.85,
+      "cmp_change_pct": 5.7,
+      "spread_vs_deal_pct": 4.49
     },
     {
       "id": "NSE:BULK:14-Dec-2026:RELIABLE:BUY:SMITAL SURESH THAKKAR",
@@ -2350,9 +2350,9 @@
       "directional_ratio": 59.2,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 0.98
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": -0.05
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BI:BUY:GUTTIKONDA RAJASEKHAR",
@@ -2376,9 +2376,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 126.65,
-      "cmp_change_pct": 5.0,
-      "spread_vs_deal_pct": 0.1
+      "cmp": 126.35,
+      "cmp_change_pct": -4.99,
+      "spread_vs_deal_pct": -0.13
     },
     {
       "id": "NSE:BULK:14-Dec-2026:MACOBSTECH:BUY:ACME CORPORATE ADVISORS PRIVATE LIMITED",
@@ -2480,9 +2480,9 @@
       "directional_ratio": 39.4,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 320.8,
-      "cmp_change_pct": 2.34,
-      "spread_vs_deal_pct": 6.68
+      "cmp": 302.15,
+      "cmp_change_pct": 2.06,
+      "spread_vs_deal_pct": 0.48
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:IMC INDIA SECURITIES PRIVATE LIMITED",
@@ -2506,9 +2506,9 @@
       "directional_ratio": 10.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.97
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.49
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SAWALIYA:BUY:KAILASH KABRA",
@@ -2662,9 +2662,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 0.98
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": -0.05
     },
     {
       "id": "NSE:BULK:14-Dec-2026:NELCAST:SELL:HRTI PRIVATE LIMITED",
@@ -2844,9 +2844,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 3.73
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": 2.67
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SFABTECH:BUY:MUTHA MANISH",
@@ -2896,9 +2896,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 0.98
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": -0.05
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:SELL:IRAGE BROKING SERVICES LLP",
@@ -2922,9 +2922,9 @@
       "directional_ratio": 3.4,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.96
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:IRAGE BROKING SERVICES LLP",
@@ -2948,9 +2948,9 @@
       "directional_ratio": 4.5,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.62
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SHALPAINTS:SELL:HRTI PRIVATE LIMITED",
@@ -3000,9 +3000,9 @@
       "directional_ratio": 0.8,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.14
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.64
     },
     {
       "id": "NSE:BULK:14-Dec-2026:MARSONS:SELL:ARIHANT CAPITAL MARKETS LIMITED",
@@ -3052,9 +3052,9 @@
       "directional_ratio": 2.5,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.05
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IEML:BUY:SANJYOT RITESH NEMADE",
@@ -3078,9 +3078,9 @@
       "directional_ratio": 91.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 29.55,
-      "cmp_change_pct": -3.75,
-      "spread_vs_deal_pct": -4.59
+      "cmp": 30.8,
+      "cmp_change_pct": 4.23,
+      "spread_vs_deal_pct": -0.55
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IEML:BUY:YASH DASHARATH GOTARANE",
@@ -3104,9 +3104,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 29.55,
-      "cmp_change_pct": -3.75,
-      "spread_vs_deal_pct": -4.06
+      "cmp": 30.8,
+      "cmp_change_pct": 4.23,
+      "spread_vs_deal_pct": 0.0
     },
     {
       "id": "NSE:BULK:14-Dec-2026:APEX:SELL:HRTI PRIVATE LIMITED",
@@ -3182,9 +3182,9 @@
       "directional_ratio": 1.4,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.84
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:MARWADI SHARES AND FINANCE LTD.",
@@ -3208,9 +3208,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -11.01
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.54
     },
     {
       "id": "NSE:BULK:14-Dec-2026:QUICKHEAL:BUY:MARWADI SHARES AND FINANCE LTD.",
@@ -3286,9 +3286,9 @@
       "directional_ratio": 72.3,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 10.74,
-      "cmp_change_pct": -4.7,
-      "spread_vs_deal_pct": -15.5
+      "cmp": 14.57,
+      "cmp_change_pct": 13.12,
+      "spread_vs_deal_pct": 14.63
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ADFFOODS:SELL:JUNOMONETA FINSOL PRIVATE LIMITED",
@@ -3312,9 +3312,9 @@
       "directional_ratio": 0.3,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 250.9,
-      "cmp_change_pct": 13.29,
-      "spread_vs_deal_pct": -0.35
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:RELITRADE STOCK BROKING PVT. LTD.",
@@ -3338,9 +3338,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.43
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:AGARWALFT:SELL:SMC GLOBAL SECURITIES LIMITED",
@@ -3364,9 +3364,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 23.95,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": 5.04
+      "cmp": 23.9,
+      "cmp_change_pct": -0.21,
+      "spread_vs_deal_pct": 4.82
     },
     {
       "id": "NSE:BULK:14-Dec-2026:UNIVAFOODS:SELL:UDAY RAMESH SHAH",
@@ -3390,9 +3390,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 9.95,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -4.69
+      "cmp": 10.44,
+      "cmp_change_pct": 4.92,
+      "spread_vs_deal_pct": 0.0
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVAT",
@@ -3416,9 +3416,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.36
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:HUBTOWN:SELL:ARIHANT CAPITAL MARKETS LIMITED",
@@ -3494,9 +3494,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 793.9,
-      "cmp_change_pct": 10.42,
-      "spread_vs_deal_pct": -1.32
+      "cmp": 837.75,
+      "cmp_change_pct": 4.89,
+      "spread_vs_deal_pct": 4.13
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
@@ -3520,9 +3520,9 @@
       "directional_ratio": 0.2,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.31
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
@@ -3546,9 +3546,9 @@
       "directional_ratio": 0.3,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.1
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SAKSOFT:BUY:HRTI PRIVATE LIMITED",
@@ -3624,9 +3624,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 793.9,
-      "cmp_change_pct": 10.42,
-      "spread_vs_deal_pct": -1.47
+      "cmp": 837.75,
+      "cmp_change_pct": 4.89,
+      "spread_vs_deal_pct": 3.97
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:MICROCURVES TRADING PRIVATE LIMITED",
@@ -3650,9 +3650,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -1.01
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAJAJHCARE:SELL:JUNOMONETA FINSOL PRIVATE LIMITED",
@@ -3676,9 +3676,9 @@
       "directional_ratio": 0.1,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 1.09
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAJAJHCARE:BUY:MICROCURVES TRADING PRIVATE LIMITED",
@@ -3702,9 +3702,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 0.88
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:MICROCURVES TRADING PRIVATE LIMITED",
@@ -3728,9 +3728,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.56
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.07
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:J4S FINANCIAL SOLUTIONS LLP",
@@ -3754,9 +3754,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.56
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.07
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:JUNOMONETA FINSOL PRIVATE LIMITED",
@@ -3780,9 +3780,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.41
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.92
     },
     {
       "id": "NSE:BULK:14-Dec-2026:NELCAST:BUY:JUNOMONETA FINSOL PRIVATE LIMITED",
@@ -3832,9 +3832,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 250.9,
-      "cmp_change_pct": 13.29,
-      "spread_vs_deal_pct": 0.02
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ADFFOODS:BUY:NK SECURITIES RESEARCH PRIVATE LIMITED",
@@ -3858,9 +3858,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 250.9,
-      "cmp_change_pct": 13.29,
-      "spread_vs_deal_pct": 0.39
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAJAJHCARE:BUY:ALGOCORE TRADING LLP",
@@ -3884,9 +3884,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 1.25
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAJAJHCARE:BUY:J4S FINANCIAL SOLUTIONS LLP",
@@ -3910,9 +3910,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 0.83
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:MICROCURVES TRADING PRIVATE LIMITED",
@@ -3936,9 +3936,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.41
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:KRONE FINSTOCK PRIVATE LIMITED",
@@ -3962,9 +3962,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.9
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:NK SECURITIES RESEARCH PRIVATE LIMITED",
@@ -3988,9 +3988,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.08
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:GRT STRATEGIC VENTURES LLP",
@@ -4014,9 +4014,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.97
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:QE SECURITIES LLP",
@@ -4040,9 +4040,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.11
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.6
     },
     {
       "id": "NSE:BULK:14-Dec-2026:MANAKCOAT:BUY:MICROCURVES TRADING PRIVATE LIMITED",
@@ -4248,9 +4248,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.89
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:JUNOMONETA FINSOL PRIVATE LIMITED",
@@ -4274,9 +4274,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.8
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:J4S FINANCIAL SOLUTIONS LLP",
@@ -4300,9 +4300,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.66
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SHALPAINTS:BUY:HJS SECURITIES PRIVATE LIMITED",
@@ -4352,9 +4352,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.55
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.06
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:NK SECURITIES RESEARCH PRIVATE LIMITED",
@@ -4378,9 +4378,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.52
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.03
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:NK SECURITIES RESEARCH PRIVATE LIMITED",
@@ -4404,9 +4404,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.89
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:ALPHAGREP SECURITIES PRIVATE LIMITED",
@@ -4430,9 +4430,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.46
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SUBEXLTD:BUY:JUNOMONETA FINSOL PRIVATE LIMITED",
@@ -4456,9 +4456,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 21.97,
-      "cmp_change_pct": 11.81,
-      "spread_vs_deal_pct": 0.78
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     }
   ],
   "raw_deals": [
@@ -4480,9 +4480,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:KOTAK MAHINDRA MUTUAL FUND:1025743",
@@ -4502,9 +4502,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:SAGEONE-FLAGSHIP GROWTH OE FUND:594059",
@@ -4524,9 +4524,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:SAGEONE INVESTMENT MANAGERS LLP:1980198",
@@ -4546,9 +4546,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BLOCK:14-Dec-2026:POONAWALLA:SELL:MAYANK PODDAR:5000000",
@@ -4568,9 +4568,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ADFFOODS:BUY:J4S FINANCIAL SOLUTIONS LLP:694348",
@@ -4590,9 +4590,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 250.9,
-      "cmp_change_pct": 13.29,
-      "spread_vs_deal_pct": 0.02
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ADFFOODS:BUY:NK SECURITIES RESEARCH PRIVATE LIMITED:596401",
@@ -4612,9 +4612,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 250.9,
-      "cmp_change_pct": 13.29,
-      "spread_vs_deal_pct": 0.39
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ADFFOODS:BUY:JUNOMONETA FINSOL PRIVATE LIMITED:613237",
@@ -4634,9 +4634,9 @@
       "is_institution": false,
       "directional_ratio": 0.3,
       "is_roundtrip_churn": true,
-      "cmp": 250.9,
-      "cmp_change_pct": 13.29,
-      "spread_vs_deal_pct": -0.28
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:AMBANIORGO:BUY:U.K.VORA:49000",
@@ -4700,9 +4700,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 793.9,
-      "cmp_change_pct": 10.42,
-      "spread_vs_deal_pct": -1.47
+      "cmp": 837.75,
+      "cmp_change_pct": 4.89,
+      "spread_vs_deal_pct": 3.97
     },
     {
       "id": "NSE:BULK:14-Dec-2026:AVANTIFEED:BUY:MICROCURVES TRADING PRIVATE LIMITED:957185",
@@ -4722,9 +4722,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 793.9,
-      "cmp_change_pct": 10.42,
-      "spread_vs_deal_pct": -1.32
+      "cmp": 837.75,
+      "cmp_change_pct": 4.89,
+      "spread_vs_deal_pct": 4.13
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAGDIGITAL:BUY:ACME CORPORATE ADVISORS PRIVATE LIMITED:129600",
@@ -4766,9 +4766,9 @@
       "is_institution": false,
       "directional_ratio": 0.1,
       "is_roundtrip_churn": true,
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 1.19
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAJAJHCARE:BUY:MICROCURVES TRADING PRIVATE LIMITED:370351",
@@ -4788,9 +4788,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 0.88
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAJAJHCARE:BUY:ALGOCORE TRADING LLP:264782",
@@ -4810,9 +4810,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 1.25
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAJAJHCARE:BUY:J4S FINANCIAL SOLUTIONS LLP:220719",
@@ -4832,9 +4832,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 0.83
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BALUFORGE:BUY:MORGAN STANLEY ASIA SINGAPORE PTE:1200000",
@@ -4854,9 +4854,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 513.4,
-      "cmp_change_pct": 1.9,
-      "spread_vs_deal_pct": -1.03
+      "cmp": 521.3,
+      "cmp_change_pct": -1.03,
+      "spread_vs_deal_pct": 0.49
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BALUFORGE:BUY:ARTHKUMBH VENTURES LLP:640696",
@@ -4876,9 +4876,9 @@
       "is_institution": true,
       "directional_ratio": 36.4,
       "is_roundtrip_churn": true,
-      "cmp": 513.4,
-      "cmp_change_pct": 1.9,
-      "spread_vs_deal_pct": -1.82
+      "cmp": 521.3,
+      "cmp_change_pct": -1.03,
+      "spread_vs_deal_pct": -0.31
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BI:BUY:GUTTIKONDA RAJASEKHAR:202827",
@@ -4898,9 +4898,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 126.65,
-      "cmp_change_pct": 5.0,
-      "spread_vs_deal_pct": 0.1
+      "cmp": 126.35,
+      "cmp_change_pct": -4.99,
+      "spread_vs_deal_pct": -0.13
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ELECTHERM:BUY:ISHANI COMMODITIES PRIVATE LIMITED:73184",
@@ -4920,9 +4920,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 598.6,
-      "cmp_change_pct": -1.2,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 579.7,
+      "cmp_change_pct": -3.1,
+      "spread_vs_deal_pct": -2.57
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:F3 ADVISORS PRIVATE LIMITED:600000",
@@ -4942,9 +4942,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": 0.6
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:IRAGE BROKING SERVICES LLP:574369",
@@ -4964,9 +4964,9 @@
       "is_institution": false,
       "directional_ratio": 4.5,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.62
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:JUNOMONETA FINSOL PRIVATE LIMITED:520454",
@@ -4986,9 +4986,9 @@
       "is_institution": false,
       "directional_ratio": 1.4,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.84
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:MICROCURVES TRADING PRIVATE LIMITED:801689",
@@ -5008,9 +5008,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.41
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:A AND S TRADELINK:526000",
@@ -5030,9 +5030,9 @@
       "is_institution": false,
       "directional_ratio": 73.6,
       "is_roundtrip_churn": false,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.11
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:KIRI INDUSTRIES LIMITED:1200000",
@@ -5052,9 +5052,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.78
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:KRONE FINSTOCK PRIVATE LIMITED:1027788",
@@ -5074,9 +5074,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.9
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:CARE WEALTH ADVISORS LLP .:650000",
@@ -5096,9 +5096,9 @@
       "is_institution": false,
       "directional_ratio": 79.3,
       "is_roundtrip_churn": false,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.6
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:DIPAN MEHTA COMMODITIES PRIVATE LIMITED:523171",
@@ -5118,9 +5118,9 @@
       "is_institution": false,
       "directional_ratio": 0.2,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.17
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED:602863",
@@ -5140,9 +5140,9 @@
       "is_institution": false,
       "directional_ratio": 0.3,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.1
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:MANSI SHARE AND STOCK BROKING PRIVATE LI:1500000",
@@ -5162,9 +5162,9 @@
       "is_institution": false,
       "directional_ratio": 11.1,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.78
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:SETU SECURITIES PVT LTD:400309",
@@ -5184,9 +5184,9 @@
       "is_institution": false,
       "directional_ratio": 33.3,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.86
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:NK SECURITIES RESEARCH PRIVATE LIMITED:570476",
@@ -5206,9 +5206,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.08
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:RELITRADE STOCK BROKING PVT. LTD.:500000",
@@ -5228,9 +5228,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.43
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:GRT STRATEGIC VENTURES LLP:641178",
@@ -5250,9 +5250,9 @@
       "is_institution": true,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.97
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:BUY:MARWADI CHANDARANA INTERMEDIARIES BROKER:635670",
@@ -5272,9 +5272,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.36
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:HUBTOWN:BUY:ARIHANT CAPITAL MARKETS LIMITED:720346",
@@ -5316,9 +5316,9 @@
       "is_institution": false,
       "directional_ratio": 91.0,
       "is_roundtrip_churn": false,
-      "cmp": 29.55,
-      "cmp_change_pct": -3.75,
-      "spread_vs_deal_pct": -4.59
+      "cmp": 30.8,
+      "cmp_change_pct": 4.23,
+      "spread_vs_deal_pct": -0.55
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IEML:BUY:YASH DASHARATH GOTARANE:106500",
@@ -5338,9 +5338,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 29.55,
-      "cmp_change_pct": -3.75,
-      "spread_vs_deal_pct": -4.06
+      "cmp": 30.8,
+      "cmp_change_pct": 4.23,
+      "spread_vs_deal_pct": 0.0
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:PLUTUS WEALTH MANAGEMENT LLP:296394",
@@ -5360,9 +5360,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.55
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.06
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:MICROCURVES TRADING PRIVATE LIMITED:470567",
@@ -5382,9 +5382,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.56
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.07
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:IMC INDIA SECURITIES PRIVATE LIMITED:288787",
@@ -5404,9 +5404,9 @@
       "is_institution": false,
       "directional_ratio": 10.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.97
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.49
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:QE SECURITIES LLP:520306",
@@ -5426,9 +5426,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.08
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.58
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:J4S FINANCIAL SOLUTIONS LLP:430129",
@@ -5448,9 +5448,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.62
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.13
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:J4S FINANCIAL SOLUTIONS LLP:305912",
@@ -5470,9 +5470,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.48
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.98
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:NK SECURITIES RESEARCH PRIVATE LIMITED:328611",
@@ -5492,9 +5492,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.52
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.03
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:JUNOMONETA FINSOL PRIVATE LIMITED:456143",
@@ -5514,9 +5514,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.35
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.85
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:HRTI PRIVATE LIMITED:1055613",
@@ -5536,9 +5536,9 @@
       "is_institution": false,
       "directional_ratio": 0.8,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -9.81
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.29
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:BUY:MARWADI SHARES AND FINANCE LTD.:376123",
@@ -5558,9 +5558,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -11.01
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.54
     },
     {
       "id": "NSE:BULK:14-Dec-2026:LAXMICOT:BUY:AMIT KUMAR JAIN:117116",
@@ -5580,9 +5580,9 @@
       "is_institution": false,
       "directional_ratio": 72.3,
       "is_roundtrip_churn": false,
-      "cmp": 10.74,
-      "cmp_change_pct": -4.7,
-      "spread_vs_deal_pct": -15.5
+      "cmp": 14.57,
+      "cmp_change_pct": 13.12,
+      "spread_vs_deal_pct": 14.63
     },
     {
       "id": "NSE:BULK:14-Dec-2026:MACOBSTECH:BUY:ACME CORPORATE ADVISORS PRIVATE LIMITED:126400",
@@ -5734,9 +5734,9 @@
       "is_institution": false,
       "directional_ratio": 39.4,
       "is_roundtrip_churn": true,
-      "cmp": 320.8,
-      "cmp_change_pct": 2.34,
-      "spread_vs_deal_pct": 5.8
+      "cmp": 302.15,
+      "cmp_change_pct": 2.06,
+      "spread_vs_deal_pct": -0.35
     },
     {
       "id": "NSE:BULK:14-Dec-2026:MOMSBELIEF:BUY:TRADE STATION VENTURES:150000",
@@ -5756,9 +5756,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 320.8,
-      "cmp_change_pct": 2.34,
-      "spread_vs_deal_pct": 6.75
+      "cmp": 302.15,
+      "cmp_change_pct": 2.06,
+      "spread_vs_deal_pct": 0.54
     },
     {
       "id": "NSE:BULK:14-Dec-2026:NELCAST:BUY:HRTI PRIVATE LIMITED:627520",
@@ -6020,9 +6020,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 3.73
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": 2.67
     },
     {
       "id": "NSE:BULK:14-Dec-2026:RELIABLE:BUY:SMITAL SURESH THAKKAR:300000",
@@ -6042,9 +6042,9 @@
       "is_institution": false,
       "directional_ratio": 59.2,
       "is_roundtrip_churn": true,
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 0.98
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": -0.05
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:QE SECURITIES LLP:990588",
@@ -6064,9 +6064,9 @@
       "is_institution": false,
       "directional_ratio": 2.5,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": 0.29
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:NK SECURITIES RESEARCH PRIVATE LIMITED:1223033",
@@ -6086,9 +6086,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.89
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:ALGOCORE TRADING LLP:2238965",
@@ -6108,9 +6108,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.89
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:ALPHAGREP SECURITIES PRIVATE LIMITED:971308",
@@ -6130,9 +6130,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.46
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:IRAGE BROKING SERVICES LLP:1249423",
@@ -6152,9 +6152,9 @@
       "is_institution": false,
       "directional_ratio": 3.4,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.9
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:IMC INDIA SECURITIES PRIVATE LIMITED:1052276",
@@ -6174,9 +6174,9 @@
       "is_institution": false,
       "directional_ratio": 33.6,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -1.05
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:MICROCURVES TRADING PRIVATE LIMITED:2802021",
@@ -6196,9 +6196,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -1.01
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:JUNOMONETA FINSOL PRIVATE LIMITED:1817637",
@@ -6218,9 +6218,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.8
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:BUY:J4S FINANCIAL SOLUTIONS LLP:1347075",
@@ -6240,9 +6240,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.66
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SAKSOFT:BUY:HRTI PRIVATE LIMITED:907808",
@@ -6548,9 +6548,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 470.0,
-      "cmp_change_pct": 1.89,
-      "spread_vs_deal_pct": -11.54
+      "cmp": 493.7,
+      "cmp_change_pct": -6.32,
+      "spread_vs_deal_pct": -7.08
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SUBEXLTD:BUY:JUNOMONETA FINSOL PRIVATE LIMITED:2871072",
@@ -6570,9 +6570,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 21.97,
-      "cmp_change_pct": 11.81,
-      "spread_vs_deal_pct": 0.78
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SWIGGY:BUY:GRAVITON RESEARCH CAPITAL LLP:15380596",
@@ -6592,9 +6592,9 @@
       "is_institution": false,
       "directional_ratio": 0.3,
       "is_roundtrip_churn": true,
-      "cmp": 204.21,
-      "cmp_change_pct": -5.99,
-      "spread_vs_deal_pct": -0.96
+      "cmp": 215.85,
+      "cmp_change_pct": 5.7,
+      "spread_vs_deal_pct": 4.68
     },
     {
       "id": "NSE:BULK:14-Dec-2026:TAC:BUY:VENUS INVESTMENTS VCC - VENUS STELLAR FU:200000",
@@ -6614,9 +6614,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 298.95,
-      "cmp_change_pct": 4.99,
-      "spread_vs_deal_pct": -4.75
+      "cmp": 313.85,
+      "cmp_change_pct": 4.98,
+      "spread_vs_deal_pct": 0.0
     },
     {
       "id": "NSE:BULK:14-Dec-2026:TAC:BUY:EBISU GLOBAL OPPORTUNITIES FUND LIMITED:250000",
@@ -6636,9 +6636,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 298.95,
-      "cmp_change_pct": 4.99,
-      "spread_vs_deal_pct": -3.58
+      "cmp": 313.85,
+      "cmp_change_pct": 4.98,
+      "spread_vs_deal_pct": 1.23
     },
     {
       "id": "NSE:BULK:14-Dec-2026:YOGIRAJ:BUY:VIKASA INDIA EIF I FUND - SHARE CLASS P:185600",
@@ -6702,9 +6702,9 @@
       "is_institution": false,
       "directional_ratio": 0.3,
       "is_roundtrip_churn": true,
-      "cmp": 250.9,
-      "cmp_change_pct": 13.29,
-      "spread_vs_deal_pct": -0.35
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ADFFOODS:SELL:NK SECURITIES RESEARCH PRIVATE LIMITED:596401",
@@ -6724,9 +6724,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 250.9,
-      "cmp_change_pct": 13.29,
-      "spread_vs_deal_pct": 0.34
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ADFFOODS:SELL:J4S FINANCIAL SOLUTIONS LLP:694348",
@@ -6746,9 +6746,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 250.9,
-      "cmp_change_pct": 13.29,
-      "spread_vs_deal_pct": -0.04
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:AGARWALFT:SELL:SMC GLOBAL SECURITIES LIMITED:37500",
@@ -6768,9 +6768,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 23.95,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": 5.04
+      "cmp": 23.9,
+      "cmp_change_pct": -0.21,
+      "spread_vs_deal_pct": 4.82
     },
     {
       "id": "NSE:BULK:14-Dec-2026:AMBANIORGO:SELL:SIDHACHAKRA ENTERPRISE LLP:49000",
@@ -6834,9 +6834,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 202.44,
-      "cmp_change_pct": -1.7,
-      "spread_vs_deal_pct": -4.94
+      "cmp": 210.79,
+      "cmp_change_pct": -0.85,
+      "spread_vs_deal_pct": -1.02
     },
     {
       "id": "NSE:BULK:14-Dec-2026:AVANTIFEED:SELL:NK SECURITIES RESEARCH PRIVATE LIMITED:831058",
@@ -6856,9 +6856,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 793.9,
-      "cmp_change_pct": 10.42,
-      "spread_vs_deal_pct": -1.51
+      "cmp": 837.75,
+      "cmp_change_pct": 4.89,
+      "spread_vs_deal_pct": 3.93
     },
     {
       "id": "NSE:BULK:14-Dec-2026:AVANTIFEED:SELL:MICROCURVES TRADING PRIVATE LIMITED:957185",
@@ -6878,9 +6878,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 793.9,
-      "cmp_change_pct": 10.42,
-      "spread_vs_deal_pct": -1.38
+      "cmp": 837.75,
+      "cmp_change_pct": 4.89,
+      "spread_vs_deal_pct": 4.06
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAGDIGITAL:SELL:RAMAN TALWAR:129600",
@@ -6922,9 +6922,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 0.76
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAJAJHCARE:SELL:J4S FINANCIAL SOLUTIONS LLP:220719",
@@ -6944,9 +6944,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 0.73
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAJAJHCARE:SELL:ALGOCORE TRADING LLP:264782",
@@ -6966,9 +6966,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 1.19
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BAJAJHCARE:SELL:JUNOMONETA FINSOL PRIVATE LIMITED:192225",
@@ -6988,9 +6988,9 @@
       "is_institution": false,
       "directional_ratio": 0.1,
       "is_roundtrip_churn": true,
-      "cmp": 384.05,
-      "cmp_change_pct": 12.51,
-      "spread_vs_deal_pct": 1.09
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:BALUFORGE:SELL:ARTHKUMBH VENTURES LLP:1375150",
@@ -7010,9 +7010,9 @@
       "is_institution": true,
       "directional_ratio": 36.4,
       "is_roundtrip_churn": true,
-      "cmp": 513.4,
-      "cmp_change_pct": 1.9,
-      "spread_vs_deal_pct": -1.04
+      "cmp": 521.3,
+      "cmp_change_pct": -1.03,
+      "spread_vs_deal_pct": 0.49
     },
     {
       "id": "NSE:BULK:14-Dec-2026:DELHIVERY:SELL:NEXUS VENTURES III LIMITED:5343964",
@@ -7032,9 +7032,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 467.0,
-      "cmp_change_pct": 0.59,
-      "spread_vs_deal_pct": -1.69
+      "cmp": 476.35,
+      "cmp_change_pct": 1.73,
+      "spread_vs_deal_pct": 0.27
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ELECTHERM:SELL:SANDEEP KUMAR SAWARMAL HISARIA:73685",
@@ -7054,9 +7054,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 598.6,
-      "cmp_change_pct": -1.2,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 579.7,
+      "cmp_change_pct": -3.1,
+      "spread_vs_deal_pct": -2.57
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GMRAIRPORT:SELL:GQG PARTNERS EMERGING MARKETS EQUITY FUN:117782306",
@@ -7076,9 +7076,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 96.32,
-      "cmp_change_pct": -1.14,
-      "spread_vs_deal_pct": 3.57
+      "cmp": 92.79,
+      "cmp_change_pct": -0.15,
+      "spread_vs_deal_pct": -0.23
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:A AND S TRADELINK:80000",
@@ -7098,9 +7098,9 @@
       "is_institution": false,
       "directional_ratio": 73.6,
       "is_roundtrip_churn": false,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.72
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:KRONE FINSTOCK PRIVATE LIMITED:1027788",
@@ -7120,9 +7120,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.85
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:CARE WEALTH ADVISORS LLP .:75000",
@@ -7142,9 +7142,9 @@
       "is_institution": false,
       "directional_ratio": 79.3,
       "is_roundtrip_churn": false,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.7
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:DIPAN MEHTA COMMODITIES PRIVATE LIMITED:525671",
@@ -7164,9 +7164,9 @@
       "is_institution": false,
       "directional_ratio": 0.2,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.31
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED:598863",
@@ -7186,9 +7186,9 @@
       "is_institution": false,
       "directional_ratio": 0.3,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.22
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:MANSI SHARE AND STOCK BROKING PRIVATE LI:1200000",
@@ -7208,9 +7208,9 @@
       "is_institution": false,
       "directional_ratio": 11.1,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": 0.01
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:SETU SECURITIES PVT LTD:200303",
@@ -7230,9 +7230,9 @@
       "is_institution": false,
       "directional_ratio": 33.3,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -4.36
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:NK SECURITIES RESEARCH PRIVATE LIMITED:570476",
@@ -7252,9 +7252,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.17
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:RELITRADE STOCK BROKING PVT. LTD.:500000",
@@ -7274,9 +7274,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.62
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:GRT STRATEGIC VENTURES LLP:641178",
@@ -7296,9 +7296,9 @@
       "is_institution": true,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.04
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:IRAGE BROKING SERVICES LLP:525061",
@@ -7318,9 +7318,9 @@
       "is_institution": false,
       "directional_ratio": 4.5,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.04
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:MARWADI CHANDARANA INTERMEDIARIES BROKER:635670",
@@ -7340,9 +7340,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.95
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:JUNOMONETA FINSOL PRIVATE LIMITED:506257",
@@ -7362,9 +7362,9 @@
       "is_institution": false,
       "directional_ratio": 1.4,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.98
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:MICROCURVES TRADING PRIVATE LIMITED:801689",
@@ -7384,9 +7384,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -2.51
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:NOVA GLOBAL OPPORTUNITIES FUND PCC - TOU:459327",
@@ -7406,9 +7406,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -1.58
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:GUJVICTORY:SELL:ZEAL GLOBAL OPPORTUNITIES FUND:688956",
@@ -7428,9 +7428,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 150.81,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -0.54
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:HUBTOWN:SELL:ARIHANT CAPITAL MARKETS LIMITED:723825",
@@ -7472,9 +7472,9 @@
       "is_institution": false,
       "directional_ratio": 91.0,
       "is_roundtrip_churn": false,
-      "cmp": 29.55,
-      "cmp_change_pct": -3.75,
-      "spread_vs_deal_pct": -4.98
+      "cmp": 30.8,
+      "cmp_change_pct": 4.23,
+      "spread_vs_deal_pct": -0.96
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:PLUTUS WEALTH MANAGEMENT LLP:296394",
@@ -7494,9 +7494,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.59
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.1
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:JUNOMONETA FINSOL PRIVATE LIMITED:456402",
@@ -7516,9 +7516,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.41
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.92
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:HRTI PRIVATE LIMITED:1072765",
@@ -7538,9 +7538,9 @@
       "is_institution": false,
       "directional_ratio": 0.8,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.14
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.64
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:GAURAV  CHANDRA:484235",
@@ -7560,9 +7560,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -9.26
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -5.72
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:MARWADI SHARES AND FINANCE LTD.:376123",
@@ -7582,9 +7582,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -9.62
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.1
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:NK SECURITIES RESEARCH PRIVATE LIMITED:328611",
@@ -7604,9 +7604,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.56
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.07
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:J4S FINANCIAL SOLUTIONS LLP:430129",
@@ -7626,9 +7626,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.71
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.22
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:MICROCURVES TRADING PRIVATE LIMITED:470567",
@@ -7648,9 +7648,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.65
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.17
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:IMC INDIA SECURITIES PRIVATE LIMITED:236057",
@@ -7670,9 +7670,9 @@
       "is_institution": false,
       "directional_ratio": 10.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.14
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.64
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:QE SECURITIES LLP:520577",
@@ -7692,9 +7692,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.11
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -6.6
     },
     {
       "id": "NSE:BULK:14-Dec-2026:IVALUE:SELL:J4S FINANCIAL SOLUTIONS LLP:305912",
@@ -7714,9 +7714,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 286.03,
-      "cmp_change_pct": -1.9,
-      "spread_vs_deal_pct": -10.56
+      "cmp": 297.19,
+      "cmp_change_pct": -8.11,
+      "spread_vs_deal_pct": -7.07
     },
     {
       "id": "NSE:BULK:14-Dec-2026:LAXMICOT:SELL:AMIT KUMAR JAIN:18816",
@@ -7736,9 +7736,9 @@
       "is_institution": false,
       "directional_ratio": 72.3,
       "is_roundtrip_churn": false,
-      "cmp": 10.74,
-      "cmp_change_pct": -4.7,
-      "spread_vs_deal_pct": -16.61
+      "cmp": 14.57,
+      "cmp_change_pct": 13.12,
+      "spread_vs_deal_pct": 13.12
     },
     {
       "id": "NSE:BULK:14-Dec-2026:MACOBSTECH:SELL:RAMAN TALWAR:126400",
@@ -7890,9 +7890,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 320.8,
-      "cmp_change_pct": 2.34,
-      "spread_vs_deal_pct": 7.54
+      "cmp": 302.15,
+      "cmp_change_pct": 2.06,
+      "spread_vs_deal_pct": 1.29
     },
     {
       "id": "NSE:BULK:14-Dec-2026:MOMSBELIEF:SELL:PROGNOSIS SECURITIES PVT. LTD:105297",
@@ -7912,9 +7912,9 @@
       "is_institution": false,
       "directional_ratio": 39.4,
       "is_roundtrip_churn": true,
-      "cmp": 320.8,
-      "cmp_change_pct": 2.34,
-      "spread_vs_deal_pct": 6.68
+      "cmp": 302.15,
+      "cmp_change_pct": 2.06,
+      "spread_vs_deal_pct": 0.48
     },
     {
       "id": "NSE:BULK:14-Dec-2026:NELCAST:SELL:JUNOMONETA FINSOL PRIVATE LIMITED:679006",
@@ -8022,9 +8022,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 508.1,
-      "cmp_change_pct": 1.18,
-      "spread_vs_deal_pct": 0.61
+      "cmp": 525.8,
+      "cmp_change_pct": 1.58,
+      "spread_vs_deal_pct": 4.12
     },
     {
       "id": "NSE:BULK:14-Dec-2026:QUICKHEAL:SELL:HRTI PRIVATE LIMITED:640369",
@@ -8198,9 +8198,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 0.98
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": -0.05
     },
     {
       "id": "NSE:BULK:14-Dec-2026:RELIABLE:SELL:SMITAL SURESH THAKKAR:77000",
@@ -8220,9 +8220,9 @@
       "is_institution": false,
       "directional_ratio": 59.2,
       "is_roundtrip_churn": true,
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 3.73
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": 2.67
     },
     {
       "id": "NSE:BULK:14-Dec-2026:RELIABLE:SELL:L7 HITECH PRIVATE LIMITED:110009",
@@ -8242,9 +8242,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 121.18,
-      "cmp_change_pct": 0.66,
-      "spread_vs_deal_pct": 0.98
+      "cmp": 119.94,
+      "cmp_change_pct": 2.71,
+      "spread_vs_deal_pct": -0.05
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:SELL:J4S FINANCIAL SOLUTIONS LLP:1347075",
@@ -8264,9 +8264,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.77
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:SELL:ALPHAGREP SECURITIES PRIVATE LIMITED:971308",
@@ -8286,9 +8286,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.51
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:SELL:QE SECURITIES LLP:1041804",
@@ -8308,9 +8308,9 @@
       "is_institution": false,
       "directional_ratio": 2.5,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.05
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:SELL:IMC INDIA SECURITIES PRIVATE LIMITED:522540",
@@ -8330,9 +8330,9 @@
       "is_institution": false,
       "directional_ratio": 33.6,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.52
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:SELL:IRAGE BROKING SERVICES LLP:1338223",
@@ -8352,9 +8352,9 @@
       "is_institution": false,
       "directional_ratio": 3.4,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.96
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:SELL:JUNOMONETA FINSOL PRIVATE LIMITED:1817141",
@@ -8374,9 +8374,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.89
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:SELL:ALGOCORE TRADING LLP:2238965",
@@ -8396,9 +8396,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.94
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:SELL:NK SECURITIES RESEARCH PRIVATE LIMITED:1223033",
@@ -8418,9 +8418,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -0.94
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:ROTO:SELL:MICROCURVES TRADING PRIVATE LIMITED:2802021",
@@ -8440,9 +8440,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 82.6,
-      "cmp_change_pct": 10.78,
-      "spread_vs_deal_pct": -1.13
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SAKSOFT:SELL:HRTI PRIVATE LIMITED:905602",
@@ -8594,9 +8594,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 619.05,
-      "cmp_change_pct": 5.8,
-      "spread_vs_deal_pct": -3.43
+      "cmp": 696.3,
+      "cmp_change_pct": 7.21,
+      "spread_vs_deal_pct": 8.62
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SUBEXLTD:SELL:JUNOMONETA FINSOL PRIVATE LIMITED:2871072",
@@ -8616,9 +8616,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 21.97,
-      "cmp_change_pct": 11.81,
-      "spread_vs_deal_pct": 0.73
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:14-Dec-2026:SWIGGY:SELL:GRAVITON RESEARCH CAPITAL LLP:15483692",
@@ -8638,9 +8638,9 @@
       "is_institution": false,
       "directional_ratio": 0.3,
       "is_roundtrip_churn": true,
-      "cmp": 204.21,
-      "cmp_change_pct": -5.99,
-      "spread_vs_deal_pct": -1.15
+      "cmp": 215.85,
+      "cmp_change_pct": 5.7,
+      "spread_vs_deal_pct": 4.49
     },
     {
       "id": "NSE:BULK:14-Dec-2026:TAC:SELL:VIJAY KISHANLAL KEDIA:600000",
@@ -8660,9 +8660,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 298.95,
-      "cmp_change_pct": 4.99,
-      "spread_vs_deal_pct": -4.26
+      "cmp": 313.85,
+      "cmp_change_pct": 4.98,
+      "spread_vs_deal_pct": 0.51
     },
     {
       "id": "NSE:BULK:14-Dec-2026:UNIVAFOODS:SELL:UDAY RAMESH SHAH:84079",
@@ -8682,9 +8682,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 9.95,
-      "cmp_change_pct": 0.0,
-      "spread_vs_deal_pct": -4.69
+      "cmp": 10.44,
+      "cmp_change_pct": 4.92,
+      "spread_vs_deal_pct": 0.0
     }
   ],
   "consensus": [
@@ -8703,8 +8703,8 @@
       "total_cr": 1095.38,
       "avg_buy_price": null,
       "avg_sell_price": 93.0,
-      "cmp": 96.32,
-      "pct_change": -1.14,
+      "cmp": 92.79,
+      "pct_change": -0.15,
       "buyer_count": 0,
       "seller_count": 1,
       "buyers": [],
@@ -8729,8 +8729,8 @@
       "total_cr": 757.5,
       "avg_buy_price": 505.0,
       "avg_sell_price": 505.0,
-      "cmp": 508.1,
-      "pct_change": 1.18,
+      "cmp": 525.8,
+      "pct_change": 1.58,
       "buyer_count": 4,
       "seller_count": 2,
       "buyers": [
@@ -8760,8 +8760,8 @@
       "total_cr": 253.87,
       "avg_buy_price": null,
       "avg_sell_price": 475.05,
-      "cmp": 467.0,
-      "pct_change": 0.59,
+      "cmp": 476.35,
+      "pct_change": 1.73,
       "buyer_count": 0,
       "seller_count": 1,
       "buyers": [],
@@ -8785,8 +8785,8 @@
       "total_cr": 62.25,
       "avg_buy_price": 518.75,
       "avg_sell_price": null,
-      "cmp": 513.4,
-      "pct_change": 1.9,
+      "cmp": 521.3,
+      "pct_change": -1.03,
       "buyer_count": 1,
       "seller_count": 0,
       "buyers": [
@@ -8810,8 +8810,8 @@
       "total_cr": 60.15,
       "avg_buy_price": 151.34,
       "avg_sell_price": 152.27,
-      "cmp": 150.81,
-      "pct_change": 0.0,
+      "cmp": null,
+      "pct_change": null,
       "buyer_count": 4,
       "seller_count": 2,
       "buyers": [
@@ -8841,8 +8841,8 @@
       "total_cr": 32.77,
       "avg_buy_price": 311.73,
       "avg_sell_price": 312.26,
-      "cmp": 298.95,
-      "pct_change": 4.99,
+      "cmp": 313.85,
+      "pct_change": 4.98,
       "buyer_count": 2,
       "seller_count": 1,
       "buyers": [
@@ -8869,8 +8869,8 @@
       "total_cr": 28.27,
       "avg_buy_price": null,
       "avg_sell_price": 641.04,
-      "cmp": 619.05,
-      "pct_change": 5.8,
+      "cmp": 696.3,
+      "pct_change": 7.21,
       "buyer_count": 0,
       "seller_count": 1,
       "buyers": [],
@@ -8926,8 +8926,8 @@
       "total_cr": 15.94,
       "avg_buy_price": 531.34,
       "avg_sell_price": null,
-      "cmp": 470.0,
-      "pct_change": 1.89,
+      "cmp": 493.7,
+      "pct_change": -6.32,
       "buyer_count": 1,
       "seller_count": 0,
       "buyers": [
@@ -8951,8 +8951,8 @@
       "total_cr": 15.26,
       "avg_buy_price": null,
       "avg_sell_price": 315.21,
-      "cmp": 286.03,
-      "pct_change": -1.9,
+      "cmp": 297.19,
+      "pct_change": -8.11,
       "buyer_count": 0,
       "seller_count": 1,
       "buyers": [],
@@ -8976,8 +8976,8 @@
       "total_cr": 12.83,
       "avg_buy_price": null,
       "avg_sell_price": 212.96,
-      "cmp": 202.44,
-      "pct_change": -1.7,
+      "cmp": 210.79,
+      "pct_change": -0.85,
       "buyer_count": 0,
       "seller_count": 1,
       "buyers": [],
@@ -9001,8 +9001,8 @@
       "total_cr": 9.4,
       "avg_buy_price": 300.52,
       "avg_sell_price": 298.3,
-      "cmp": 320.8,
-      "pct_change": 2.34,
+      "cmp": 302.15,
+      "pct_change": 2.06,
       "buyer_count": 1,
       "seller_count": 1,
       "buyers": [
@@ -9028,8 +9028,8 @@
       "total_cr": 8.73,
       "avg_buy_price": 595.0,
       "avg_sell_price": 595.02,
-      "cmp": 598.6,
-      "pct_change": -1.2,
+      "cmp": 579.7,
+      "pct_change": -3.1,
       "buyer_count": 1,
       "seller_count": 1,
       "buyers": [
@@ -9082,8 +9082,8 @@
       "total_cr": 3.05,
       "avg_buy_price": 116.82,
       "avg_sell_price": 120.0,
-      "cmp": 121.18,
-      "pct_change": 0.66,
+      "cmp": 119.94,
+      "pct_change": 2.71,
       "buyer_count": 1,
       "seller_count": 2,
       "buyers": [
@@ -9163,8 +9163,8 @@
       "total_cr": 2.57,
       "avg_buy_price": 126.52,
       "avg_sell_price": null,
-      "cmp": 126.65,
-      "pct_change": 5.0,
+      "cmp": 126.35,
+      "pct_change": -4.99,
       "buyer_count": 1,
       "seller_count": 0,
       "buyers": [
@@ -9240,8 +9240,8 @@
       "total_cr": 0.71,
       "avg_buy_price": 30.89,
       "avg_sell_price": null,
-      "cmp": 29.55,
-      "pct_change": -3.75,
+      "cmp": 30.8,
+      "pct_change": 4.23,
       "buyer_count": 2,
       "seller_count": 0,
       "buyers": [
@@ -9266,8 +9266,8 @@
       "total_cr": 0.12,
       "avg_buy_price": 12.71,
       "avg_sell_price": null,
-      "cmp": 10.74,
-      "pct_change": -4.7,
+      "cmp": 14.57,
+      "pct_change": 13.12,
       "buyer_count": 1,
       "seller_count": 0,
       "buyers": [
@@ -9291,8 +9291,8 @@
       "total_cr": 0.09,
       "avg_buy_price": null,
       "avg_sell_price": 22.8,
-      "cmp": 23.95,
-      "pct_change": 0.0,
+      "cmp": 23.9,
+      "pct_change": -0.21,
       "buyer_count": 0,
       "seller_count": 1,
       "buyers": [],
@@ -9316,8 +9316,8 @@
       "total_cr": 0.09,
       "avg_buy_price": null,
       "avg_sell_price": 10.44,
-      "cmp": 9.95,
-      "pct_change": 0.0,
+      "cmp": 10.44,
+      "pct_change": 4.92,
       "buyer_count": 0,
       "seller_count": 1,
       "buyers": [],
@@ -9329,1250 +9329,1404 @@
   ],
   "volume_shockers": [
     {
-      "symbol": "GMRAIRPORT",
-      "company_name": "GMR AIRPORTS LIMITED",
-      "ltp": 92.93,
-      "p_change": -3.52,
-      "volume": 327049000,
-      "volume_display": "3,270.49 L",
-      "week1_avg_vol": 66043383,
-      "vol_mult_1w": 4.95,
-      "vol_mult_2w": 7.47,
-      "turnover_cr": 3048.09,
-      "signal": "DISTRIBUTION SPIKE"
-    },
-    {
-      "symbol": "AVANTIFEED",
-      "company_name": "Avanti Feeds Limited",
-      "ltp": 793.9,
-      "p_change": 10.42,
-      "volume": 27923000,
-      "volume_display": "279.23 L",
-      "week1_avg_vol": 5067207,
-      "vol_mult_1w": 5.51,
-      "vol_mult_2w": 9.68,
-      "turnover_cr": 2248.3,
+      "symbol": "SJVN",
+      "company_name": "SJVN Limited",
+      "ltp": 55.37,
+      "p_change": 6.56,
+      "volume": 160278000,
+      "volume_display": "1,602.78 L",
+      "week1_avg_vol": 1678980,
+      "vol_mult_1w": 95.46,
+      "vol_mult_2w": 86.94,
+      "turnover_cr": 906.37,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "PARADEEP",
-      "company_name": "Paradeep Phosphates Limited",
-      "ltp": 147.75,
-      "p_change": 7.14,
-      "volume": 71184000,
-      "volume_display": "711.84 L",
-      "week1_avg_vol": 12782667,
-      "vol_mult_1w": 5.57,
-      "vol_mult_2w": 9.67,
-      "turnover_cr": 1077.51,
+      "symbol": "VAIBHAVGBL",
+      "company_name": "Vaibhav Global Limited",
+      "ltp": 158.68,
+      "p_change": 6.8,
+      "volume": 50375000,
+      "volume_display": "503.75 L",
+      "week1_avg_vol": 602324,
+      "vol_mult_1w": 83.63,
+      "vol_mult_2w": 100.3,
+      "turnover_cr": 831.64,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "ENDURANCE",
-      "company_name": "Endurance Technologies Limited",
-      "ltp": 2970.0,
-      "p_change": 7.69,
-      "volume": 3211000,
-      "volume_display": "32.11 L",
-      "week1_avg_vol": 631636,
-      "vol_mult_1w": 5.08,
-      "vol_mult_2w": 8.12,
-      "turnover_cr": 959.82,
+      "symbol": "GOLDIAM",
+      "company_name": "Goldiam International Limited",
+      "ltp": 302.85,
+      "p_change": 7.99,
+      "volume": 19195000,
+      "volume_display": "191.95 L",
+      "week1_avg_vol": 365078,
+      "vol_mult_1w": 52.58,
+      "vol_mult_2w": 61.42,
+      "turnover_cr": 590.23,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "MINDACORP",
-      "company_name": "Minda Corporation Limited",
-      "ltp": 777.1,
-      "p_change": 7.36,
-      "volume": 6773000,
-      "volume_display": "67.73 L",
-      "week1_avg_vol": 1328506,
-      "vol_mult_1w": 5.1,
-      "vol_mult_2w": 7.87,
-      "turnover_cr": 527.62,
+      "symbol": "GALAPREC",
+      "company_name": "Gala Precision Engineering Limited",
+      "ltp": 1342.8,
+      "p_change": 12.18,
+      "volume": 3826000,
+      "volume_display": "38.26 L",
+      "week1_avg_vol": 36606,
+      "vol_mult_1w": 104.51,
+      "vol_mult_2w": 135.1,
+      "turnover_cr": 517.23,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "TATACOMM",
-      "company_name": "Tata Communications Limited",
-      "ltp": 1866.7,
-      "p_change": 7.63,
-      "volume": 2805000,
-      "volume_display": "28.05 L",
-      "week1_avg_vol": 560074,
-      "vol_mult_1w": 5.01,
-      "vol_mult_2w": 6.47,
-      "turnover_cr": 518.09,
+      "symbol": "RICOAUTO",
+      "company_name": "Rico Auto Industries Limited",
+      "ltp": 97.25,
+      "p_change": 10.5,
+      "volume": 42247000,
+      "volume_display": "422.47 L",
+      "week1_avg_vol": 365693,
+      "vol_mult_1w": 115.53,
+      "vol_mult_2w": 98.73,
+      "turnover_cr": 410.81,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "ADFFOODS",
-      "company_name": "ADF Foods Limited",
-      "ltp": 250.9,
-      "p_change": 13.29,
-      "volume": 19592000,
-      "volume_display": "195.92 L",
-      "week1_avg_vol": 3292582,
-      "vol_mult_1w": 5.95,
-      "vol_mult_2w": 10.54,
-      "turnover_cr": 492.36,
+      "symbol": "CMPDI",
+      "company_name": "Central Mine Planning & Design Institute Limited",
+      "ltp": 207.98,
+      "p_change": 8.22,
+      "volume": 18609000,
+      "volume_display": "186.09 L",
+      "week1_avg_vol": 760284,
+      "vol_mult_1w": 24.48,
+      "vol_mult_2w": 4.58,
+      "turnover_cr": 381.76,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "ROTO",
-      "company_name": "Roto Pumps Limited",
-      "ltp": 82.6,
-      "p_change": 10.78,
-      "volume": 58152000,
-      "volume_display": "581.52 L",
-      "week1_avg_vol": 10967026,
-      "vol_mult_1w": 5.3,
-      "vol_mult_2w": 9.31,
-      "turnover_cr": 483.53,
+      "symbol": "IXIGO",
+      "company_name": "Le Travenues Technology Limited",
+      "ltp": 168.18,
+      "p_change": 8.08,
+      "volume": 13113000,
+      "volume_display": "131.13 L",
+      "week1_avg_vol": 877110,
+      "vol_mult_1w": 14.95,
+      "vol_mult_2w": 18.81,
+      "turnover_cr": 214.75,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "BAJAJHCARE",
-      "company_name": "Bajaj Healthcare Limited",
-      "ltp": 384.05,
-      "p_change": 12.51,
-      "volume": 7145000,
-      "volume_display": "71.45 L",
-      "week1_avg_vol": 1254270,
-      "vol_mult_1w": 5.7,
-      "vol_mult_2w": 9.5,
-      "turnover_cr": 271.13,
+      "symbol": "RAYMONDLSL",
+      "company_name": "Raymond Lifestyle Limited",
+      "ltp": 581.5,
+      "p_change": 9.18,
+      "volume": 2572000,
+      "volume_display": "25.72 L",
+      "week1_avg_vol": 132847,
+      "vol_mult_1w": 19.36,
+      "vol_mult_2w": 22.41,
+      "turnover_cr": 147.02,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "STUDDS",
-      "company_name": "Studds Accessories Limited",
-      "ltp": 523.9,
-      "p_change": 11.47,
-      "volume": 4540000,
-      "volume_display": "45.40 L",
-      "week1_avg_vol": 923964,
-      "vol_mult_1w": 4.91,
-      "vol_mult_2w": 6.13,
-      "turnover_cr": 240.47,
+      "symbol": "VIDYAWIRES",
+      "company_name": "Vidya Wires Limited",
+      "ltp": 69.22,
+      "p_change": 6.84,
+      "volume": 19793000,
+      "volume_display": "197.93 L",
+      "week1_avg_vol": 1126340,
+      "vol_mult_1w": 17.57,
+      "vol_mult_2w": 20.4,
+      "turnover_cr": 139.9,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "SPORTKING",
-      "company_name": "Sportking India Limited",
-      "ltp": 250.4,
-      "p_change": 4.09,
-      "volume": 7163000,
-      "volume_display": "71.63 L",
-      "week1_avg_vol": 1569929,
-      "vol_mult_1w": 4.56,
-      "vol_mult_2w": 5.07,
-      "turnover_cr": 186.57,
+      "symbol": "LOKESHMACH",
+      "company_name": "Lokesh Machines Limited",
+      "ltp": 361.05,
+      "p_change": 8.29,
+      "volume": 2691000,
+      "volume_display": "26.91 L",
+      "week1_avg_vol": 54810,
+      "vol_mult_1w": 49.1,
+      "vol_mult_2w": 48.15,
+      "turnover_cr": 98.18,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "FACT",
-      "company_name": "Fertilizers and Chemicals Travancore Limited",
-      "ltp": 793.75,
-      "p_change": 1.91,
-      "volume": 1564000,
-      "volume_display": "15.64 L",
-      "week1_avg_vol": 336972,
-      "vol_mult_1w": 4.64,
-      "vol_mult_2w": 6.72,
-      "turnover_cr": 126.76,
+      "symbol": "MAYURUNIQ",
+      "company_name": "Mayur Uniquoters Ltd",
+      "ltp": 670.75,
+      "p_change": 5.34,
+      "volume": 921000,
+      "volume_display": "9.21 L",
+      "week1_avg_vol": 51963,
+      "vol_mult_1w": 17.73,
+      "vol_mult_2w": 13.51,
+      "turnover_cr": 62.64,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "POONAWALLA",
-      "company_name": "Poonawalla Fincorp Limited",
-      "ltp": 516.0,
-      "p_change": 1.55,
-      "volume": 6307000,
-      "volume_display": "63.07 L",
-      "week1_avg_vol": 1387190,
-      "vol_mult_1w": 4.55,
-      "vol_mult_2w": 4.25,
-      "turnover_cr": 67.34,
+      "symbol": "NAVNETEDUL",
+      "company_name": "Navneet Education Limited",
+      "ltp": 124.7,
+      "p_change": 8.65,
+      "volume": 4934000,
+      "volume_display": "49.34 L",
+      "week1_avg_vol": 109562,
+      "vol_mult_1w": 45.03,
+      "vol_mult_2w": 37.82,
+      "turnover_cr": 61.61,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "XPROINDIA",
-      "company_name": "Xpro India Limited",
-      "ltp": 1171.5,
-      "p_change": 6.07,
-      "volume": 322000,
-      "volume_display": "3.22 L",
-      "week1_avg_vol": 70640,
-      "vol_mult_1w": 4.56,
-      "vol_mult_2w": 6.28,
-      "turnover_cr": 38.46,
+      "symbol": "HTEL",
+      "company_name": "Hy-Tech Engineers Limited",
+      "ltp": 75.2,
+      "p_change": 7.43,
+      "volume": 7120000,
+      "volume_display": "71.20 L",
+      "week1_avg_vol": 240603,
+      "vol_mult_1w": 29.59,
+      "vol_mult_2w": 11.53,
+      "turnover_cr": 54.06,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "AJAXENGG",
-      "company_name": "Ajax Engineering Limited",
-      "ltp": 652.6,
-      "p_change": 7.15,
-      "volume": 498000,
-      "volume_display": "4.98 L",
-      "week1_avg_vol": 110316,
-      "vol_mult_1w": 4.51,
-      "vol_mult_2w": 6.99,
-      "turnover_cr": 32.83,
+      "symbol": "LCCPROJECT",
+      "company_name": "LCC Projects Limited",
+      "ltp": 121.5,
+      "p_change": 3.81,
+      "volume": 1812000,
+      "volume_display": "18.12 L",
+      "week1_avg_vol": 51772,
+      "vol_mult_1w": 35.0,
+      "vol_mult_2w": 15.31,
+      "turnover_cr": 21.23,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "VALIANTORG",
-      "company_name": "Valiant Organics Limited",
-      "ltp": 322.5,
-      "p_change": 1.74,
-      "volume": 659000,
-      "volume_display": "6.59 L",
-      "week1_avg_vol": 132872,
-      "vol_mult_1w": 4.96,
-      "vol_mult_2w": 6.81,
-      "turnover_cr": 22.37,
+      "symbol": "SUPERHOUSE",
+      "company_name": "Superhouse Limited",
+      "ltp": 177.0,
+      "p_change": 7.43,
+      "volume": 655000,
+      "volume_display": "6.55 L",
+      "week1_avg_vol": 8095,
+      "vol_mult_1w": 80.96,
+      "vol_mult_2w": 87.62,
+      "turnover_cr": 12.35,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "CHEMBONDCH",
-      "company_name": "Chembond Chemicals Limited",
-      "ltp": 253.25,
-      "p_change": 9.31,
-      "volume": 215000,
-      "volume_display": "2.15 L",
-      "week1_avg_vol": 43206,
-      "vol_mult_1w": 4.97,
-      "vol_mult_2w": 7.6,
-      "turnover_cr": 5.72,
-      "signal": "ACCUMULATION SPIKE"
-    },
-    {
-      "symbol": "BIGBLOC",
-      "company_name": "Bigbloc Construction Limited",
-      "ltp": 35.4,
-      "p_change": 16.75,
-      "volume": 630000,
-      "volume_display": "6.30 L",
-      "week1_avg_vol": 131524,
-      "vol_mult_1w": 4.79,
-      "vol_mult_2w": 6.7,
-      "turnover_cr": 2.22,
-      "signal": "ACCUMULATION SPIKE"
-    },
-    {
-      "symbol": "SBIQUALITY",
-      "company_name": "SBI Nifty 200 Quality 30 ETF",
-      "ltp": 221.26,
-      "p_change": -0.78,
-      "volume": 0,
-      "volume_display": "48.51 K",
-      "week1_avg_vol": 10284,
-      "vol_mult_1w": 4.72,
-      "vol_mult_2w": 4.61,
-      "turnover_cr": 1.08,
-      "signal": "DISTRIBUTION SPIKE"
-    },
-    {
-      "symbol": "KHANDSE",
-      "company_name": "Khandwala Securities Limited",
-      "ltp": 15.15,
-      "p_change": -7.45,
-      "volume": 0,
-      "volume_display": "18.35 K",
-      "week1_avg_vol": 3365,
-      "vol_mult_1w": 5.45,
-      "vol_mult_2w": 5.62,
-      "turnover_cr": 0.0,
-      "signal": "DISTRIBUTION SPIKE"
-    },
-    {
-      "symbol": "DIGJAMLMTD",
-      "company_name": "Digjam Limited",
-      "ltp": 54.33,
-      "p_change": 4.99,
-      "volume": 0,
-      "volume_display": "33.73 K",
-      "week1_avg_vol": 6350,
-      "vol_mult_1w": 5.31,
-      "vol_mult_2w": 6.6,
-      "turnover_cr": 0.0,
+      "symbol": "GRANDOAK",
+      "company_name": "Grand Oak Canyons Distillery Limited",
+      "ltp": 34.27,
+      "p_change": 19.99,
+      "volume": 2338000,
+      "volume_display": "23.38 L",
+      "week1_avg_vol": 3019,
+      "vol_mult_1w": 774.45,
+      "vol_mult_2w": 912.4,
+      "turnover_cr": 7.74,
       "signal": "ACCUMULATION SPIKE"
     },
     {
       "symbol": "MODTHREAD",
       "company_name": "Modern Threads (India) Limited",
-      "ltp": 57.74,
-      "p_change": 19.99,
-      "volume": 131000,
-      "volume_display": "1.31 L",
+      "ltp": 66.95,
+      "p_change": 15.95,
+      "volume": 753000,
+      "volume_display": "7.53 L",
       "week1_avg_vol": 24760,
-      "vol_mult_1w": 5.28,
-      "vol_mult_2w": 8.63,
+      "vol_mult_1w": 30.4,
+      "vol_mult_2w": 49.67,
+      "turnover_cr": 5.09,
+      "signal": "ACCUMULATION SPIKE"
+    },
+    {
+      "symbol": "AARNAV",
+      "company_name": "Aarnav Fashions Limited",
+      "ltp": 36.85,
+      "p_change": 19.99,
+      "volume": 1369000,
+      "volume_display": "13.69 L",
+      "week1_avg_vol": 41291,
+      "vol_mult_1w": 33.16,
+      "vol_mult_2w": 21.86,
+      "turnover_cr": 5.03,
+      "signal": "ACCUMULATION SPIKE"
+    },
+    {
+      "symbol": "LIQUIDBETA",
+      "company_name": "UTI Mutual Fund - UTI Nifty 1D Rate Liquid ETF - Growth",
+      "ltp": 1021.38,
+      "p_change": 0.02,
+      "volume": 0,
+      "volume_display": "20.32 K",
+      "week1_avg_vol": 194,
+      "vol_mult_1w": 104.49,
+      "vol_mult_2w": 28.52,
+      "turnover_cr": 2.08,
+      "signal": "ACCUMULATION SPIKE"
+    },
+    {
+      "symbol": "SHARDUL",
+      "company_name": "Shardul Securities Limited",
+      "ltp": 47.0,
+      "p_change": 4.4,
+      "volume": 102000,
+      "volume_display": "1.02 L",
+      "week1_avg_vol": 1801,
+      "vol_mult_1w": 56.43,
+      "vol_mult_2w": 56.56,
       "turnover_cr": 0.0,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "AGRITECH",
-      "company_name": "Agri-Tech (India) Limited",
-      "ltp": 97.44,
-      "p_change": 12.17,
+      "symbol": "HBPOR",
+      "company_name": "HB Portfolio Limited",
+      "ltp": 59.0,
+      "p_change": 7.41,
       "volume": 0,
-      "volume_display": "66.39 K",
-      "week1_avg_vol": 12742,
-      "vol_mult_1w": 5.21,
-      "vol_mult_2w": 8.5,
+      "volume_display": "68.69 K",
+      "week1_avg_vol": 1302,
+      "vol_mult_1w": 52.75,
+      "vol_mult_2w": 61.65,
       "turnover_cr": 0.0,
       "signal": "ACCUMULATION SPIKE"
     },
     {
-      "symbol": "PML",
-      "company_name": "Paul Merchants Limited",
-      "ltp": 457.9,
-      "p_change": -2.51,
+      "symbol": "SAMBANDAM",
+      "company_name": "Sambandam Spinning Mills Limited",
+      "ltp": 99.58,
+      "p_change": -1.29,
       "volume": 0,
-      "volume_display": "1.76 K",
-      "week1_avg_vol": 369,
-      "vol_mult_1w": 4.76,
-      "vol_mult_2w": 3.38,
+      "volume_display": "4.50 K",
+      "week1_avg_vol": 150,
+      "vol_mult_1w": 29.93,
+      "vol_mult_2w": 4.82,
+      "turnover_cr": 0.0,
+      "signal": "DISTRIBUTION SPIKE"
+    },
+    {
+      "symbol": "MADHUCON",
+      "company_name": "Madhucon Projects Limited",
+      "ltp": 4.71,
+      "p_change": -5.99,
+      "volume": 1141000,
+      "volume_display": "11.41 L",
+      "week1_avg_vol": 57272,
+      "vol_mult_1w": 19.92,
+      "vol_mult_2w": 29.15,
       "turnover_cr": 0.0,
       "signal": "DISTRIBUTION SPIKE"
     },
     {
       "symbol": "LAXMICOT",
       "company_name": "Laxmi Cotspin Limited",
-      "ltp": 12.88,
-      "p_change": 19.93,
-      "volume": 189000,
-      "volume_display": "1.89 L",
+      "ltp": 14.75,
+      "p_change": 14.52,
+      "volume": 639000,
+      "volume_display": "6.39 L",
       "week1_avg_vol": 41805,
-      "vol_mult_1w": 4.51,
-      "vol_mult_2w": 6.99,
+      "vol_mult_1w": 15.27,
+      "vol_mult_2w": 23.65,
+      "turnover_cr": 0.0,
+      "signal": "ACCUMULATION SPIKE"
+    },
+    {
+      "symbol": "ENIFTY",
+      "company_name": "Edelweiss Mutual Fund - Edelweiss Nifty 50 ETF",
+      "ltp": 26.2,
+      "p_change": 0.31,
+      "volume": 0,
+      "volume_display": "62.66 K",
+      "week1_avg_vol": 4229,
+      "vol_mult_1w": 14.81,
+      "vol_mult_2w": 8.24,
       "turnover_cr": 0.0,
       "signal": "ACCUMULATION SPIKE"
     }
   ],
-  "volume_timestamp": "14-Dec-2026 16:00:00",
+  "volume_timestamp": "15-Dec-2026 14:55:00",
   "most_active": [
     {
-      "symbol": "GMRAIRPORT",
-      "ltp": 92.93,
-      "p_change": -3.52,
-      "qty": 327048685,
-      "turnover_cr": 3048.09,
-      "open": 96.0,
-      "day_high": 96.28,
-      "day_low": 92.13,
-      "prev_close": 96.32,
-      "year_high": 115.64,
-      "year_low": 84.11,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "AVANTIFEED",
-      "ltp": 793.9,
-      "p_change": 10.42,
-      "qty": 27923343,
-      "turnover_cr": 2248.3,
-      "open": 726.3,
-      "day_high": 825.0,
-      "day_low": 726.3,
-      "prev_close": 718.95,
-      "year_high": 1593.8,
-      "year_low": 655.3,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
       "symbol": "SWIGGY",
-      "ltp": 204.21,
-      "p_change": -5.99,
-      "qty": 107574652,
-      "turnover_cr": 2217.33,
-      "open": 219.0,
-      "day_high": 221.23,
-      "day_low": 200.0,
-      "prev_close": 217.23,
+      "ltp": 215.85,
+      "p_change": 5.7,
+      "qty": 103747984,
+      "turnover_cr": 2560.75,
+      "open": 204.21,
+      "day_high": 218.72,
+      "day_low": 202.27,
+      "prev_close": 204.21,
       "year_high": 420.0,
       "year_low": 169.0,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "INFY",
-      "ltp": 1189.2,
-      "p_change": -1.23,
-      "qty": 13591758,
-      "turnover_cr": 1620.71,
-      "open": 1195.8,
-      "day_high": 1205.7,
-      "day_low": 1179.4,
-      "prev_close": 1204.0,
-      "year_high": 1728.0,
-      "year_low": 980.4,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "BSE",
-      "ltp": 4119.0,
-      "p_change": 0.83,
-      "qty": 3522140,
-      "turnover_cr": 1444.54,
-      "open": 4090.0,
-      "day_high": 4148.0,
-      "day_low": 4035.1,
-      "prev_close": 4085.0,
-      "year_high": 4446.8,
-      "year_low": 2377.4,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "SBIN",
-      "ltp": 1127.1,
-      "p_change": -1.22,
-      "qty": 12193815,
-      "turnover_cr": 1368.27,
-      "open": 1135.0,
-      "day_high": 1137.7,
-      "day_low": 1115.4,
-      "prev_close": 1141.0,
-      "year_high": 1234.7,
-      "year_low": 933.9,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:55:01"
     },
     {
       "symbol": "HDFCBANK",
-      "ltp": 875.0,
-      "p_change": 0.85,
-      "qty": 14578449,
-      "turnover_cr": 1270.96,
-      "open": 874.55,
-      "day_high": 879.9,
-      "day_low": 865.05,
-      "prev_close": 867.65,
+      "ltp": 879.1,
+      "p_change": 0.47,
+      "qty": 22428697,
+      "turnover_cr": 2173.56,
+      "open": 878.0,
+      "day_high": 886.3,
+      "day_low": 874.1,
+      "prev_close": 875.0,
       "year_high": 1006.4,
       "year_low": 669.2,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:55:01"
     },
     {
       "symbol": "ICICIBANK",
-      "ltp": 1678.4,
-      "p_change": 0.26,
-      "qty": 6989563,
-      "turnover_cr": 1168.59,
-      "open": 1679.0,
-      "day_high": 1682.9,
-      "day_low": 1663.6,
-      "prev_close": 1674.0,
+      "ltp": 1672.2,
+      "p_change": -0.37,
+      "qty": 8666167,
+      "turnover_cr": 1627.84,
+      "open": 1678.4,
+      "day_high": 1683.0,
+      "day_low": 1655.2,
+      "prev_close": 1678.4,
       "year_high": 1685.1,
       "year_low": 1187.6,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "HEROMOTOCO",
-      "ltp": 5257.5,
-      "p_change": -4.45,
-      "qty": 2229165,
-      "turnover_cr": 1164.87,
-      "open": 5316.0,
-      "day_high": 5320.0,
-      "day_low": 5125.5,
-      "prev_close": 5502.5,
-      "year_high": 6049.0,
-      "year_low": 4671.5,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "ANGELONE",
-      "ltp": 406.0,
-      "p_change": 4.72,
-      "qty": 27969343,
-      "turnover_cr": 1133.04,
-      "open": 390.0,
-      "day_high": 410.85,
-      "day_low": 386.2,
-      "prev_close": 387.7,
-      "year_high": 410.85,
-      "year_low": 208.63,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "RELIANCE",
-      "ltp": 1283.7,
-      "p_change": -0.08,
-      "qty": 8438357,
-      "turnover_cr": 1082.69,
-      "open": 1285.5,
-      "day_high": 1294.1,
-      "day_low": 1276.8,
-      "prev_close": 1284.7,
-      "year_high": 1611.8,
-      "year_low": 1152.2,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "PARADEEP",
-      "ltp": 147.75,
-      "p_change": 7.14,
-      "qty": 71183664,
-      "turnover_cr": 1077.51,
-      "open": 138.01,
-      "day_high": 157.7,
-      "day_low": 137.21,
-      "prev_close": 137.91,
-      "year_high": 170.5,
-      "year_low": 99.7,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "ltp": 1991.0,
-      "p_change": 3.32,
-      "qty": 5133683,
-      "turnover_cr": 1016.41,
-      "open": 1949.0,
-      "day_high": 1995.8,
-      "day_low": 1949.0,
-      "prev_close": 1927.0,
-      "year_high": 2046.9,
-      "year_low": 1583.7,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "ENDURANCE",
-      "ltp": 2970.0,
-      "p_change": 7.69,
-      "qty": 3211171,
-      "turnover_cr": 959.82,
-      "open": 2915.0,
-      "day_high": 3067.4,
-      "day_low": 2915.0,
-      "prev_close": 2757.8,
-      "year_high": 3072.0,
-      "year_low": 2142.8,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:55:01"
     },
     {
       "symbol": "CUPID",
-      "ltp": 438.95,
-      "p_change": -5.64,
-      "qty": 21189407,
-      "turnover_cr": 940.68,
-      "open": 466.6,
-      "day_high": 467.9,
-      "day_low": 433.2,
-      "prev_close": 465.2,
+      "ltp": 441.3,
+      "p_change": 0.81,
+      "qty": 33152970,
+      "turnover_cr": 1495.49,
+      "open": 439.3,
+      "day_high": 444.7,
+      "day_low": 408.6,
+      "prev_close": 437.75,
       "year_high": 475.0,
       "year_low": 67.42,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:55:01"
     },
     {
-      "symbol": "PAYTM",
-      "ltp": 1653.5,
-      "p_change": -3.02,
-      "qty": 5659851,
-      "turnover_cr": 939.18,
-      "open": 1687.0,
-      "day_high": 1699.8,
-      "day_low": 1638.4,
-      "prev_close": 1705.0,
-      "year_high": 1960.0,
-      "year_low": 930.6,
-      "updated": "2026-12-14 16:00:27"
+      "symbol": "RELIANCE",
+      "ltp": 1273.1,
+      "p_change": -0.83,
+      "qty": 9109849,
+      "turnover_cr": 1487.51,
+      "open": 1285.6,
+      "day_high": 1289.9,
+      "day_low": 1271.0,
+      "prev_close": 1283.7,
+      "year_high": 1611.8,
+      "year_low": 1152.2,
+      "updated": "2026-12-15 14:55:01"
     },
     {
-      "symbol": "PATANJALI",
-      "ltp": 353.95,
-      "p_change": 6.13,
-      "qty": 23634124,
-      "turnover_cr": 833.01,
-      "open": 349.0,
-      "day_high": 362.4,
-      "day_low": 339.0,
-      "prev_close": 333.5,
-      "year_high": 582.35,
-      "year_low": 322.75,
-      "updated": "2026-12-14 16:00:27"
+      "symbol": "LT",
+      "ltp": 4241.1,
+      "p_change": 1.57,
+      "qty": 2041700,
+      "turnover_cr": 1056.13,
+      "open": 4212.4,
+      "day_high": 4257.0,
+      "day_low": 4161.7,
+      "prev_close": 4175.5,
+      "year_high": 4440.0,
+      "year_low": 3288.1,
+      "updated": "2026-12-15 14:55:01"
     },
     {
       "symbol": "MCX",
-      "ltp": 4127.0,
-      "p_change": 0.5,
-      "qty": 1893291,
-      "turnover_cr": 770.12,
-      "open": 4085.0,
-      "day_high": 4139.0,
-      "day_low": 3990.5,
-      "prev_close": 4106.5,
+      "ltp": 3969.6,
+      "p_change": -3.81,
+      "qty": 2129564,
+      "turnover_cr": 982.51,
+      "open": 4130.0,
+      "day_high": 4160.0,
+      "day_low": 3960.0,
+      "prev_close": 4127.0,
       "year_high": 4178.9,
       "year_low": 1990.0,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:55:01"
+    },
+    {
+      "symbol": "AVANTIFEED",
+      "ltp": 837.75,
+      "p_change": 4.89,
+      "qty": 10654342,
+      "turnover_cr": 979.26,
+      "open": 868.0,
+      "day_high": 869.6,
+      "day_low": 823.3,
+      "prev_close": 798.7,
+      "year_high": 1593.8,
+      "year_low": 655.3,
+      "updated": "2026-12-15 14:55:01"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "ltp": 2013.5,
+      "p_change": -0.14,
+      "qty": 3940981,
+      "turnover_cr": 935.43,
+      "open": 2022.9,
+      "day_high": 2044.5,
+      "day_low": 2006.5,
+      "prev_close": 2016.3,
+      "year_high": 2172.9,
+      "year_low": 1726.3,
+      "updated": "2026-12-15 14:55:01"
+    },
+    {
+      "symbol": "SJVN",
+      "ltp": 55.37,
+      "p_change": 6.56,
+      "qty": 149821050,
+      "turnover_cr": 906.37,
+      "open": 52.15,
+      "day_high": 58.5,
+      "day_low": 51.74,
+      "prev_close": 51.96,
+      "year_high": 88.8,
+      "year_low": 46.08,
+      "updated": "2026-12-15 14:54:57"
+    },
+    {
+      "symbol": "PATANJALI",
+      "ltp": 326.5,
+      "p_change": -7.76,
+      "qty": 17309149,
+      "turnover_cr": 899.38,
+      "open": 355.0,
+      "day_high": 356.7,
+      "day_low": 318.6,
+      "prev_close": 353.95,
+      "year_high": 582.35,
+      "year_low": 318.6,
+      "updated": "2026-12-15 14:55:01"
+    },
+    {
+      "symbol": "BSE",
+      "ltp": 4055.4,
+      "p_change": -1.54,
+      "qty": 1839724,
+      "turnover_cr": 837.39,
+      "open": 4130.0,
+      "day_high": 4163.2,
+      "day_low": 4036.1,
+      "prev_close": 4119.0,
+      "year_high": 4446.8,
+      "year_low": 2377.4,
+      "updated": "2026-12-15 14:55:01"
+    },
+    {
+      "symbol": "VAIBHAVGBL",
+      "ltp": 158.75,
+      "p_change": 6.85,
+      "qty": 48834010,
+      "turnover_cr": 831.65,
+      "open": 155.55,
+      "day_high": 171.97,
+      "day_low": 154.8,
+      "prev_close": 148.57,
+      "year_high": 282.3,
+      "year_low": 143.1,
+      "updated": "2026-12-15 14:55:01"
+    },
+    {
+      "symbol": "INFY",
+      "ltp": 1169.8,
+      "p_change": -1.63,
+      "qty": 5418890,
+      "turnover_cr": 803.89,
+      "open": 1184.5,
+      "day_high": 1187.0,
+      "day_low": 1164.5,
+      "prev_close": 1189.2,
+      "year_high": 1728.0,
+      "year_low": 980.4,
+      "updated": "2026-12-15 14:55:00"
+    },
+    {
+      "symbol": "MOTHERSON",
+      "ltp": 169.62,
+      "p_change": 1.11,
+      "qty": 43789936,
+      "turnover_cr": 791.51,
+      "open": 170.0,
+      "day_high": 174.98,
+      "day_low": 168.61,
+      "prev_close": 167.75,
+      "year_high": 174.98,
+      "year_low": 102.82,
+      "updated": "2026-12-15 14:55:00"
+    },
+    {
+      "symbol": "SBIN",
+      "ltp": 1119.5,
+      "p_change": -0.67,
+      "qty": 5941899,
+      "turnover_cr": 789.49,
+      "open": 1124.0,
+      "day_high": 1128.9,
+      "day_low": 1117.5,
+      "prev_close": 1127.1,
+      "year_high": 1234.7,
+      "year_low": 933.9,
+      "updated": "2026-12-15 14:55:01"
+    },
+    {
+      "symbol": "MPHASIS",
+      "ltp": 2518.3,
+      "p_change": 4.06,
+      "qty": 2846175,
+      "turnover_cr": 767.13,
+      "open": 2450.0,
+      "day_high": 2532.7,
+      "day_low": 2429.3,
+      "prev_close": 2420.0,
+      "year_high": 2975.0,
+      "year_low": 2013.0,
+      "updated": "2026-12-15 14:54:57"
     },
     {
       "symbol": "M&M",
-      "ltp": 3525.0,
-      "p_change": 1.29,
-      "qty": 2131445,
-      "turnover_cr": 747.49,
-      "open": 3513.0,
-      "day_high": 3528.0,
-      "day_low": 3464.4,
-      "prev_close": 3480.0,
+      "ltp": 3527.2,
+      "p_change": 0.06,
+      "qty": 1896144,
+      "turnover_cr": 762.74,
+      "open": 3510.0,
+      "day_high": 3539.0,
+      "day_low": 3472.0,
+      "prev_close": 3525.0,
       "year_high": 3839.9,
       "year_low": 2744.3,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:55:01"
     },
     {
-      "symbol": "ADANIPORTS",
-      "ltp": 1862.5,
-      "p_change": -0.54,
-      "qty": 3965667,
-      "turnover_cr": 735.67,
-      "open": 1885.0,
-      "day_high": 1895.4,
-      "day_low": 1848.1,
-      "prev_close": 1872.6,
-      "year_high": 1979.0,
-      "year_low": 1292.0,
-      "updated": "2026-12-14 16:00:27"
+      "symbol": "TECHM",
+      "ltp": 963.4,
+      "p_change": 1.52,
+      "qty": 6043539,
+      "turnover_cr": 658.96,
+      "open": 953.5,
+      "day_high": 978.9,
+      "day_low": 950.05,
+      "prev_close": 949.0,
+      "year_high": 978.9,
+      "year_low": 652.05,
+      "updated": "2026-12-15 14:55:01"
+    },
+    {
+      "symbol": "TCS",
+      "ltp": 2639.6,
+      "p_change": 0.96,
+      "qty": 1989333,
+      "turnover_cr": 641.06,
+      "open": 2637.0,
+      "day_high": 2671.8,
+      "day_low": 2597.7,
+      "prev_close": 2614.5,
+      "year_high": 3350.0,
+      "year_low": 1976.8,
+      "updated": "2026-12-15 14:54:58"
     },
     {
       "symbol": "PCJEWELLER",
-      "ltp": 13.29,
-      "p_change": -4.11,
-      "qty": 449799694,
-      "turnover_cr": 613.08,
-      "open": 14.14,
-      "day_high": 14.21,
-      "day_low": 12.8,
-      "prev_close": 13.86,
+      "ltp": 13.31,
+      "p_change": -0.3,
+      "qty": 367393634,
+      "turnover_cr": 556.97,
+      "open": 13.6,
+      "day_high": 13.69,
+      "day_low": 13.23,
+      "prev_close": 13.35,
       "year_high": 20.1,
       "year_low": 7.47,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:53:57"
     },
     {
-      "symbol": "SAIL",
-      "ltp": 155.95,
-      "p_change": -0.61,
-      "qty": 32315287,
-      "turnover_cr": 508.58,
-      "open": 157.4,
-      "day_high": 158.4,
-      "day_low": 155.2,
-      "prev_close": 156.9,
-      "year_high": 209.7,
-      "year_low": 124.0,
-      "updated": "2026-12-14 16:00:27"
+      "symbol": "RICOAUTO",
+      "ltp": 96.66,
+      "p_change": 9.83,
+      "qty": 27411863,
+      "turnover_cr": 408.6,
+      "open": 88.1,
+      "day_high": 99.73,
+      "day_low": 88.0,
+      "prev_close": 88.01,
+      "year_high": 157.99,
+      "year_low": 87.61,
+      "updated": "2026-12-15 14:54:01"
     },
     {
-      "symbol": "ROTO",
-      "ltp": 82.6,
-      "p_change": 10.78,
-      "qty": 58151567,
-      "turnover_cr": 483.53,
-      "open": 75.3,
-      "day_high": 85.25,
-      "day_low": 74.02,
-      "prev_close": 74.56,
-      "year_high": 85.25,
-      "year_low": 47.5,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "GUJVICTORY",
-      "ltp": 150.6,
-      "p_change": -0.92,
-      "qty": 28653524,
-      "turnover_cr": 439.63,
-      "open": 152.0,
-      "day_high": 160.99,
-      "day_low": 147.55,
-      "prev_close": 152.0,
-      "year_high": 160.99,
-      "year_low": 147.55,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "CANBK",
-      "ltp": 131.13,
-      "p_change": -3.58,
-      "qty": 28848952,
-      "turnover_cr": 379.13,
-      "open": 133.5,
-      "day_high": 134.08,
-      "day_low": 130.2,
-      "prev_close": 136.0,
-      "year_high": 162.89,
-      "year_low": 114.63,
-      "updated": "2026-12-14 16:00:27"
+      "symbol": "SILVERBEES",
+      "ltp": 140.43,
+      "p_change": -0.77,
+      "qty": 25823185,
+      "turnover_cr": 404.82,
+      "open": 140.3,
+      "day_high": 141.3,
+      "day_low": 139.73,
+      "prev_close": 141.52,
+      "year_high": 360.0,
+      "year_low": 137.6,
+      "updated": "2026-12-15 14:54:01"
     },
     {
       "symbol": "IDEA",
-      "ltp": 11.34,
-      "p_change": -3.32,
-      "qty": 313770898,
-      "turnover_cr": 358.01,
-      "open": 11.8,
-      "day_high": 11.85,
-      "day_low": 11.19,
-      "prev_close": 11.73,
+      "ltp": 11.53,
+      "p_change": 1.68,
+      "qty": 303420650,
+      "turnover_cr": 385.65,
+      "open": 11.62,
+      "day_high": 11.89,
+      "day_low": 11.47,
+      "prev_close": 11.34,
       "year_high": 15.79,
       "year_low": 8.13,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:53:57"
     },
     {
-      "symbol": "MAHABANK",
-      "ltp": 103.98,
-      "p_change": -2.97,
-      "qty": 30231343,
-      "turnover_cr": 314.29,
-      "open": 107.16,
-      "day_high": 107.56,
-      "day_low": 102.31,
-      "prev_close": 107.16,
-      "year_high": 107.56,
-      "year_low": 56.0,
-      "updated": "2026-12-14 16:00:27"
+      "symbol": "MONEYVIEW",
+      "ltp": 51.26,
+      "p_change": 6.19,
+      "qty": 54113236,
+      "turnover_cr": 309.85,
+      "open": 48.55,
+      "day_high": 52.5,
+      "day_low": 48.01,
+      "prev_close": 48.27,
+      "year_high": 65.47,
+      "year_low": 45.76,
+      "updated": "2026-12-15 14:53:57"
     },
     {
       "symbol": "OLAELEC",
-      "ltp": 30.87,
-      "p_change": -7.52,
-      "qty": 81855045,
-      "turnover_cr": 259.73,
-      "open": 33.29,
-      "day_high": 33.3,
-      "day_low": 30.78,
-      "prev_close": 33.38,
+      "ltp": 30.47,
+      "p_change": -1.68,
+      "qty": 94885026,
+      "turnover_cr": 300.3,
+      "open": 30.99,
+      "day_high": 31.0,
+      "day_low": 29.9,
+      "prev_close": 30.99,
       "year_high": 49.05,
       "year_low": 22.25,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:53:57"
     },
     {
-      "symbol": "ZEEL",
-      "ltp": 68.06,
-      "p_change": 0.65,
-      "qty": 28312502,
-      "turnover_cr": 196.29,
-      "open": 67.7,
-      "day_high": 71.55,
-      "day_low": 67.2,
-      "prev_close": 67.62,
-      "year_high": 118.35,
-      "year_low": 60.6,
-      "updated": "2026-12-14 16:00:27"
+      "symbol": "VMM",
+      "ltp": 79.74,
+      "p_change": -4.14,
+      "qty": 29445521,
+      "turnover_cr": 265.07,
+      "open": 83.6,
+      "day_high": 83.75,
+      "day_low": 78.85,
+      "prev_close": 83.18,
+      "year_high": 139.5,
+      "year_low": 78.85,
+      "updated": "2026-12-15 14:54:00"
+    },
+    {
+      "symbol": "TRIDENT",
+      "ltp": 26.47,
+      "p_change": 0.27,
+      "qty": 83647625,
+      "turnover_cr": 239.09,
+      "open": 27.35,
+      "day_high": 28.5,
+      "day_low": 25.97,
+      "prev_close": 26.4,
+      "year_high": 30.94,
+      "year_low": 20.15,
+      "updated": "2026-12-15 14:54:00"
     },
     {
       "symbol": "SUZLON",
-      "ltp": 33.64,
-      "p_change": -1.06,
-      "qty": 54511878,
-      "turnover_cr": 183.49,
-      "open": 34.01,
-      "day_high": 34.43,
-      "day_low": 33.44,
-      "prev_close": 34.0,
+      "ltp": 33.88,
+      "p_change": 0.71,
+      "qty": 39449131,
+      "turnover_cr": 143.75,
+      "open": 33.9,
+      "day_high": 34.24,
+      "day_low": 33.43,
+      "prev_close": 33.64,
       "year_high": 60.45,
       "year_low": 33.15,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "PATELENG",
-      "ltp": 26.1,
-      "p_change": 1.16,
-      "qty": 67658770,
-      "turnover_cr": 181.93,
-      "open": 26.0,
-      "day_high": 27.95,
-      "day_low": 25.53,
-      "prev_close": 25.8,
-      "year_high": 35.95,
-      "year_low": 22.0,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "SYNCOMF",
-      "ltp": 28.2,
-      "p_change": 2.55,
-      "qty": 55064049,
-      "turnover_cr": 159.52,
-      "open": 27.86,
-      "day_high": 30.06,
-      "day_low": 27.32,
-      "prev_close": 27.5,
-      "year_high": 30.98,
-      "year_low": 10.21,
-      "updated": "2026-12-14 16:00:27"
-    },
-    {
-      "symbol": "SUBEXLTD",
-      "ltp": 21.97,
-      "p_change": 11.81,
-      "qty": 71769323,
-      "turnover_cr": 156.6,
-      "open": 19.91,
-      "day_high": 22.39,
-      "day_low": 19.6,
-      "prev_close": 19.65,
-      "year_high": 22.8,
-      "year_low": 6.61,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:54:00"
     },
     {
       "symbol": "YESBANK",
-      "ltp": 17.97,
-      "p_change": -0.5,
-      "qty": 68809765,
-      "turnover_cr": 124.2,
-      "open": 18.1,
-      "day_high": 18.27,
-      "day_low": 17.9,
-      "prev_close": 18.06,
+      "ltp": 17.95,
+      "p_change": -0.11,
+      "qty": 51528001,
+      "turnover_cr": 126.78,
+      "open": 18.13,
+      "day_high": 18.13,
+      "day_low": 17.78,
+      "prev_close": 17.97,
       "year_high": 25.78,
       "year_low": 15.1,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:53:59"
+    },
+    {
+      "symbol": "MOTISONS",
+      "ltp": 12.96,
+      "p_change": 7.28,
+      "qty": 32604974,
+      "turnover_cr": 49.35,
+      "open": 12.21,
+      "day_high": 13.58,
+      "day_low": 12.21,
+      "prev_close": 12.08,
+      "year_high": 19.78,
+      "year_low": 10.62,
+      "updated": "2026-12-15 14:54:01"
     },
     {
       "symbol": "TATAGOLD",
-      "ltp": 12.16,
-      "p_change": -1.22,
-      "qty": 52953161,
-      "turnover_cr": 64.6,
-      "open": 12.26,
-      "day_high": 12.26,
-      "day_low": 12.15,
-      "prev_close": 12.31,
+      "ltp": 12.18,
+      "p_change": 0.08,
+      "qty": 31053792,
+      "turnover_cr": 42.11,
+      "open": 12.18,
+      "day_high": 12.21,
+      "day_low": 12.13,
+      "prev_close": 12.17,
       "year_high": 17.7,
       "year_low": 10.33,
-      "updated": "2026-12-14 16:00:27"
+      "updated": "2026-12-15 14:53:59"
     },
     {
-      "symbol": "TATSILV",
-      "ltp": 14.47,
-      "p_change": -1.77,
-      "qty": 34073517,
-      "turnover_cr": 49.54,
-      "open": 14.56,
-      "day_high": 14.65,
-      "day_low": 14.43,
-      "prev_close": 14.73,
-      "year_high": 35.1,
-      "year_low": 14.05,
-      "updated": "2026-12-14 16:00:27"
+      "symbol": "JPPOWER",
+      "ltp": 12.08,
+      "p_change": -1.31,
+      "qty": 26475524,
+      "turnover_cr": 34.47,
+      "open": 12.3,
+      "day_high": 12.3,
+      "day_low": 12.01,
+      "prev_close": 12.24,
+      "year_high": 24.5,
+      "year_low": 12.01,
+      "updated": "2026-12-15 14:53:57"
+    },
+    {
+      "symbol": "GTLINFRA",
+      "ltp": 1.07,
+      "p_change": 7.0,
+      "qty": 147731071,
+      "turnover_cr": 16.63,
+      "open": 1.01,
+      "day_high": 1.12,
+      "day_low": 1.0,
+      "prev_close": 1.0,
+      "year_high": 1.67,
+      "year_low": 0.96,
+      "updated": "2026-12-15 14:53:57"
     },
     {
       "symbol": "DHARAN",
-      "ltp": 0.08,
-      "p_change": 0.0,
-      "qty": 109425927,
-      "turnover_cr": 0.77,
-      "open": 0.08,
-      "day_high": 0.08,
-      "day_low": 0.07,
-      "prev_close": 0.08,
+      "ltp": 0.06,
+      "p_change": -14.29,
+      "qty": 119033713,
+      "turnover_cr": 0.71,
+      "open": 0.07,
+      "day_high": 0.07,
+      "day_low": 0.06,
+      "prev_close": 0.07,
       "year_high": 0.31,
-      "year_low": 0.07,
-      "updated": "2026-12-14 16:00:27"
+      "year_low": 0.06,
+      "updated": "2026-12-15 14:53:57"
     }
   ],
   "short_deals": [
     {
-      "date": "11-Dec-2026",
-      "symbol": "ABCAPITAL",
-      "company_name": "ADITYA BIRLA CAPITAL LIMITED",
-      "qty": 50,
+      "date": "14-Dec-2026",
+      "symbol": "ABLBL",
+      "company_name": "ADITYA BIRLA LIFES BRAN L",
+      "qty": 5000,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "ADANIGREEN",
-      "company_name": "ADANI GREEN ENERGY LTD",
-      "qty": 2,
+      "date": "14-Dec-2026",
+      "symbol": "ACI",
+      "company_name": "ARCHEAN CHEMICAL IND LTD",
+      "qty": 1,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "AMBUJACEM",
-      "company_name": "AMBUJA CEMENTS LTD",
-      "qty": 1000,
+      "date": "14-Dec-2026",
+      "symbol": "ADANIPOWER",
+      "company_name": "ADANI POWER LTD",
+      "qty": 400,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
+      "symbol": "ADFFOODS",
+      "company_name": "ADF FOODS LIMITED",
+      "qty": 120,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "ANGELONE",
+      "company_name": "ANGEL ONE LTD",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "APLLTD",
+      "company_name": "ALEMBIC PHARMA LTD",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
       "symbol": "APOLLOTYRE",
       "company_name": "APOLLO TYRES LTD",
       "qty": 1,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "AXISBANK",
-      "company_name": "AXIS BANK LIMITED",
-      "qty": 30,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "BAJAJ-AUTO",
-      "company_name": "BAJAJ AUTO LIMITED",
-      "qty": 85,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "BAJFINANCE",
-      "company_name": "BAJAJ FINANCE LIMITED",
-      "qty": 9,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "BANCOINDIA",
-      "company_name": "BANCO PRODUCTS (I) LTD",
-      "qty": 208,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "BANKBARODA",
-      "company_name": "BANK OF BARODA",
+      "date": "14-Dec-2026",
+      "symbol": "ASIANPAINT",
+      "company_name": "ASIAN PAINTS LIMITED",
       "qty": 1,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "BEL",
-      "company_name": "BHARAT ELECTRONICS LTD",
-      "qty": 101,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "BHARTIARTL",
-      "company_name": "BHARTI AIRTEL LIMITED",
-      "qty": 5,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "BHEL",
-      "company_name": "BHEL",
-      "qty": 1,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "BPCL",
-      "company_name": "BHARAT PETROLEUM CORP  LT",
-      "qty": 912,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "CANBK",
-      "company_name": "CANARA BANK",
-      "qty": 260,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "CARBORUNIV",
-      "company_name": "CARBORUNDUM UNIVERSAL LTD",
-      "qty": 3,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "COFORGE",
-      "company_name": "COFORGE LIMITED",
-      "qty": 27590,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "COROMANDEL",
-      "company_name": "COROMANDEL INTERNTL. LTD",
-      "qty": 280,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "CROMPTON",
-      "company_name": "CROMPT GREA CON ELEC LTD",
-      "qty": 7000,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "DIVISLAB",
-      "company_name": "DIVI'S LABORATORIES LTD",
-      "qty": 1,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "DIXON",
-      "company_name": "DIXON TECHNO (INDIA) LTD",
-      "qty": 4,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "ENRIN",
-      "company_name": "SIEMENS ENERGY INDIA LTD",
+      "date": "14-Dec-2026",
+      "symbol": "AVALON",
+      "company_name": "AVALON TECHNOLOGIES LTD",
       "qty": 50,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "FRACTAL",
-      "company_name": "FRACTAL ANALYTICS LIMITED",
-      "qty": 500,
+      "date": "14-Dec-2026",
+      "symbol": "AVANTIFEED",
+      "company_name": "AVANTI FEEDS LIMITED",
+      "qty": 20,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "GMRAIRPORT",
-      "company_name": "GMR AIRPORTS LIMITED",
-      "qty": 41211,
+      "date": "14-Dec-2026",
+      "symbol": "BAJAJ-AUTO",
+      "company_name": "BAJAJ AUTO LIMITED",
+      "qty": 2781,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "GVT&D",
-      "company_name": "GE VERNOVA T&D INDIA LTD",
+      "date": "14-Dec-2026",
+      "symbol": "BALUFORGE",
+      "company_name": "BALU FORGE INDUSTRIES LTD",
       "qty": 5,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "HDFCAMC",
-      "company_name": "HDFC AMC LIMITED",
-      "qty": 270,
+      "date": "14-Dec-2026",
+      "symbol": "BANCOINDIA",
+      "company_name": "BANCO PRODUCTS (I) LTD",
+      "qty": 25,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "HDFCBANK",
-      "company_name": "HDFC BANK LTD",
-      "qty": 320,
+      "date": "14-Dec-2026",
+      "symbol": "BANDHANBNK",
+      "company_name": "BANDHAN BANK LIMITED",
+      "qty": 5,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "HINDPETRO",
-      "company_name": "HINDUSTAN PETROLEUM CORP",
-      "qty": 900,
+      "date": "14-Dec-2026",
+      "symbol": "BEL",
+      "company_name": "BHARAT ELECTRONICS LTD",
+      "qty": 50,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "ICICIBANK",
-      "company_name": "ICICI BANK LTD.",
-      "qty": 40,
+      "date": "14-Dec-2026",
+      "symbol": "BELRISE",
+      "company_name": "BELRISE INDUSTRIES LTD",
+      "qty": 1,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "IDFCFIRSTB",
-      "company_name": "IDFC FIRST BANK LIMI",
+      "date": "14-Dec-2026",
+      "symbol": "BPCL",
+      "company_name": "BHARAT PETROLEUM CORP  LT",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "CDSL",
+      "company_name": "CENTRAL DEPOSITORY SERVICES (INDIA) LIMITED",
+      "qty": 10,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "CGCL",
+      "company_name": "CGCL",
       "qty": 2,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
+      "symbol": "CMSINFO",
+      "company_name": "CMS INFO SYSTEMS LIMITED",
+      "qty": 2,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "COCKERILL",
+      "company_name": "JOHN COCKERILL INDIA LTD.",
+      "qty": 10,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "COFORGE",
+      "company_name": "COFORGE LIMITED",
+      "qty": 3325,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "CROMPTON",
+      "company_name": "CROMPT GREA CON ELEC LTD",
+      "qty": 41,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "DIXON",
+      "company_name": "DIXON TECHNO (INDIA) LTD",
+      "qty": 40,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "DLF",
+      "company_name": "DLF LIMITED",
+      "qty": 188,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "ELECON",
+      "company_name": "ELECON ENG. CO. LTD",
+      "qty": 99,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "EMUDHRA",
+      "company_name": "EMUDHRA LIMITED",
+      "qty": 101,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "ETERNAL",
+      "company_name": "ETERNAL LIMITED",
+      "qty": 200,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "EXIDEIND",
+      "company_name": "EXIDE INDUSTRIES LTD",
+      "qty": 500,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "FORCEMOT",
+      "company_name": "FORCE MOTORS LIMITED",
+      "qty": 10,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "GREAVESCOT",
+      "company_name": "GREAVES COTTON LTD",
+      "qty": 401,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "HBLENGINE",
+      "company_name": "HBL ENGINEERING LTD",
+      "qty": 50,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "HEROMOTOCO",
+      "company_name": "HERO MOTOCORP LTD",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "HINDALCO",
+      "company_name": "HINDALCO  INDUSTRIES  LTD",
+      "qty": 25,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "HINDPETRO",
+      "company_name": "HINDUSTAN PETROLEUM CORP",
+      "qty": 889,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "HUBTOWN",
+      "company_name": "HUBTOWN LIMITED",
+      "qty": 100,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "ICICIBANK",
+      "company_name": "ICICI BANK LTD.",
+      "qty": 76,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "ICICILIFE",
+      "company_name": "ICICI LIFE INSURANCE LTD",
+      "qty": 1850,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "IDEA",
+      "company_name": "Vodafone Idea Limited",
+      "qty": 100303,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "IGL",
+      "company_name": "INDRAPRASTHA GAS LTD",
+      "qty": 3,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "IIFLCAPS",
+      "company_name": "IIFL CAPITAL SERVICES LTD",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "INDHOTEL",
+      "company_name": "THE INDIAN HOTELS CO. LTD",
+      "qty": 10,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "INDIANB",
+      "company_name": "INDIAN BANK",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
       "symbol": "INDIGO",
       "company_name": "INTERGLOBE AVIATION LTD",
       "qty": 1,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "INDUSTOWER",
-      "company_name": "INDUS",
-      "qty": 1,
+      "date": "14-Dec-2026",
+      "symbol": "INFY",
+      "company_name": "INFOSYS TECHNOLOGIES LTD",
+      "qty": 249,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
       "symbol": "IRFC",
       "company_name": "IRFC",
-      "qty": 1,
+      "qty": 6450,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "KEC",
-      "company_name": "KEC INTL. LIMITED",
-      "qty": 1,
+      "date": "14-Dec-2026",
+      "symbol": "ITCHOTELS",
+      "company_name": "ITC HOTELS LIMITED",
+      "qty": 194,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "KOTAKBANK",
-      "company_name": "KOTAK MAHINDRA BANK LTD",
-      "qty": 10,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "LODHA",
-      "company_name": "LODHA",
-      "qty": 10,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "MAHABANK",
-      "company_name": "MAHABANK",
-      "qty": 600,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "MANAPPURAM",
-      "company_name": "MANAPPURAM FINANCE LTD",
-      "qty": 3,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "MARKSANS",
-      "company_name": "MARKSANS PHARMA LIMITED",
-      "qty": 1,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "NAM-INDIA",
-      "company_name": "NIPPON L I A M LTD",
-      "qty": 200,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "NATIONALUM",
-      "company_name": "NATIONAL ALUMINIUM CO LTD",
-      "qty": 3750,
-      "remarks": "-"
-    },
-    {
-      "date": "11-Dec-2026",
-      "symbol": "PCJEWELLER",
-      "company_name": "PC JEWELLER LTD",
+      "date": "14-Dec-2026",
+      "symbol": "JUSTDIAL",
+      "company_name": "JUST DIAL LIMITED",
       "qty": 2,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
+      "symbol": "KALYANKJIL",
+      "company_name": "KALYAN JEWELLERS IND LTD",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "KITEX",
+      "company_name": "KITEX GARMENTS LTD",
+      "qty": 45,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "LUMAXTECH",
+      "company_name": "LUMAX AUTO TECH LTD",
+      "qty": 20,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "M&M",
+      "company_name": "MAHINDRA & MAHINDRA LTD",
+      "qty": 5,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "MAHABANK",
+      "company_name": "MAHABANK",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "MCX",
+      "company_name": "MULTI COMMODITY EXCHANGE OF INDIA LIMITED",
+      "qty": 9,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "MINDACORP",
+      "company_name": "MINDA CORPORATION LIMITED",
+      "qty": 5,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "NAVINFLUOR",
+      "company_name": "NAVIN FLUORINE INT. LTD",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "NESTLEIND",
+      "company_name": "NESTLE INDIA LIMITED",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "NH",
+      "company_name": "NARAYANA HRUDAYALAYA LTD.",
+      "qty": 3,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "NHPC",
+      "company_name": "NHPC LTD",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
       "symbol": "PETRONET",
       "company_name": "PETRONET LNG LIMITED",
       "qty": 1,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "PNB",
-      "company_name": "PUNJAB NATIONAL BANK",
-      "qty": 100,
+      "date": "14-Dec-2026",
+      "symbol": "POWERMECH",
+      "company_name": "POWER MECH PROJECTS LTD.",
+      "qty": 35,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
       "symbol": "RAYMOND",
       "company_name": "RAYMOND LIMITED",
-      "qty": 12,
+      "qty": 428,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
+      "symbol": "ROLEXRINGS",
+      "company_name": "ROLEX RINGS LIMITED",
+      "qty": 4,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
       "symbol": "SAIL",
       "company_name": "STEEL AUTHORITY OF INDIA",
-      "qty": 5,
+      "qty": 31500,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
       "symbol": "SAMHI",
       "company_name": "SAMHI HOTELS LIMITED",
       "qty": 1,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "SAPPHIRE",
-      "company_name": "SAPPHIRE FOODS INDIA LTD",
-      "qty": 169,
+      "date": "14-Dec-2026",
+      "symbol": "SBINIFTY50",
+      "company_name": "SBI NIFTY 50 ETF",
+      "qty": 625,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
+      "symbol": "SHILPAMED",
+      "company_name": "SHILPA MEDICARE LTD",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
       "symbol": "SMLMAH",
       "company_name": "SML Mahindra Limited",
-      "qty": 130,
+      "qty": 192,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "SUZLON",
-      "company_name": "SUZLON ENERGY LIMITED",
-      "qty": 45,
+      "date": "14-Dec-2026",
+      "symbol": "SUNPHARMA",
+      "company_name": "SUN PHARMACEUTICALS IND.",
+      "qty": 30,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
+      "symbol": "SUPRAJIT",
+      "company_name": "SUPRAJIT ENGINEERING LTD",
+      "qty": 2,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
       "symbol": "SWANCORP",
       "company_name": "SWAN CORP LIMITED",
       "qty": 1,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
       "symbol": "SWIGGY",
       "company_name": "SWIGGY LIMITED",
-      "qty": 208,
+      "qty": 323,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
+      "symbol": "TATACOMM",
+      "company_name": "TATA COMMUNICATIONS LTD",
+      "qty": 200,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
       "symbol": "TATAELXSI",
       "company_name": "TATA ELXSI LIMITED",
-      "qty": 50,
+      "qty": 3750,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
       "symbol": "TATASTEEL",
       "company_name": "TATA STEEL LIMITED",
-      "qty": 300,
+      "qty": 66,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "TMPV",
-      "company_name": "TATA MOTORS PASS VEH LTD",
-      "qty": 22,
+      "date": "14-Dec-2026",
+      "symbol": "TIINDIA",
+      "company_name": "TUBE INVEST OF INDIA LTD",
+      "qty": 60,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "TRENT",
-      "company_name": "TRENT LIMITED",
-      "qty": 4,
+      "date": "14-Dec-2026",
+      "symbol": "TIMETECHNO",
+      "company_name": "TIME TECHNOPLAST LIMITED",
+      "qty": 1,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
+      "date": "14-Dec-2026",
+      "symbol": "UNITDSPR",
+      "company_name": "UNITED SPIRITS LIMITED",
+      "qty": 400,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "URBANCO",
+      "company_name": "URBAN COMPANY LIMITED",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "V2RETAIL",
+      "company_name": "V2 RETAIL LIMITED",
+      "qty": 5000,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
+      "symbol": "VIKRAMSOLR",
+      "company_name": "VIKRAM SOLAR LIMITED",
+      "qty": 1,
+      "remarks": "-"
+    },
+    {
+      "date": "14-Dec-2026",
       "symbol": "VMM",
       "company_name": "VISHAL MEGA MART LIMITED",
-      "qty": 100,
+      "qty": 29,
       "remarks": "-"
     },
     {
-      "date": "11-Dec-2026",
-      "symbol": "YESBANK",
-      "company_name": "YES BANK LIMITED",
-      "qty": 848,
+      "date": "14-Dec-2026",
+      "symbol": "ZENTEC",
+      "company_name": "ZEN TECHNOLOGIES LIMITED",
+      "qty": 100,
       "remarks": "-"
     }
   ],
@@ -10644,22 +10798,6 @@
     {
       "symbol": "NCLIND",
       "company_name": "NCL Industries Limited",
-      "acquirer_name": "Kakatiya Industies Private Ltd",
-      "entity_code": "CORP_HNI",
-      "entity_label": "Corp / HNI / Desk",
-      "is_institution": false,
-      "side": "BUY",
-      "mode": "Open Market",
-      "qty": 2829,
-      "pct_transacted": "0",
-      "pct_after": "1.5",
-      "promoter": true,
-      "date": "23-NOV-2026 to 23-NOV-2026",
-      "reported_at": "10-Dec-2026 19:20"
-    },
-    {
-      "symbol": "NCLIND",
-      "company_name": "NCL Industries Limited",
       "acquirer_name": "NCL HOLDINGS (A&S) LTD",
       "entity_code": "CORP_HNI",
       "entity_label": "Corp / HNI / Desk",
@@ -10669,6 +10807,22 @@
       "qty": 4108,
       "pct_transacted": "0",
       "pct_after": "1.43",
+      "promoter": true,
+      "date": "23-NOV-2026 to 23-NOV-2026",
+      "reported_at": "10-Dec-2026 19:20"
+    },
+    {
+      "symbol": "NCLIND",
+      "company_name": "NCL Industries Limited",
+      "acquirer_name": "Kakatiya Industies Private Ltd",
+      "entity_code": "CORP_HNI",
+      "entity_label": "Corp / HNI / Desk",
+      "is_institution": false,
+      "side": "BUY",
+      "mode": "Open Market",
+      "qty": 2829,
+      "pct_transacted": "0",
+      "pct_after": "1.5",
       "promoter": true,
       "date": "23-NOV-2026 to 23-NOV-2026",
       "reported_at": "10-Dec-2026 19:20"
@@ -10773,8 +10927,8 @@
         "entity_label": "FPI / Global Fund",
         "is_institution": true,
         "deals_count": 36,
-        "cmp": 2401.0,
-        "spread_vs_deal_pct": -2.0
+        "cmp": 2518.7,
+        "spread_vs_deal_pct": 2.8
       },
       {
         "symbol": "544603",
@@ -10875,8 +11029,8 @@
         "entity_label": "FPI / Global Fund",
         "is_institution": true,
         "deals_count": 3,
-        "cmp": 1653.5,
-        "spread_vs_deal_pct": -3.26
+        "cmp": null,
+        "spread_vs_deal_pct": null
       }
     ],
     "top_insiders": [

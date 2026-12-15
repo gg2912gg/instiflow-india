@@ -1,6 +1,156 @@
 {
   "alerts": [
     {
+      "alert_id": "VOL:15-Dec-2026:CMPDI:BUY",
+      "category": "VOLUME_SPIKE",
+      "exchange": "NSE",
+      "symbol": "CMPDI",
+      "company_name": "Central Mine Planning & Design Institute Limited",
+      "side": "BUY",
+      "price": 207.98,
+      "cmp": 207.98,
+      "spread_vs_deal_pct": 0.0,
+      "qty": 18609000,
+      "value_cr": 381.76,
+      "deal_date": "15-Dec-2026",
+      "client_name": "Intraday Volume 24.5x 1W Avg",
+      "entity_label": "Intraday Footprint",
+      "is_institution": false,
+      "in_watchlist": false,
+      "headline": "NSE VOLUME SPIKE (24.5x) BUY: CMPDI @ Rs 207.98 (+8.22%) | Turnover Rs 381.76 Cr",
+      "triggered_at": "15 Dec, 14:55:41 IST",
+      "triggered_epoch": 1797326741.1561828,
+      "read": false,
+      "deliveries": {
+        "dashboard": "OK"
+      }
+    },
+    {
+      "alert_id": "VOL:15-Dec-2026:RICOAUTO:BUY",
+      "category": "VOLUME_SPIKE",
+      "exchange": "NSE",
+      "symbol": "RICOAUTO",
+      "company_name": "Rico Auto Industries Limited",
+      "side": "BUY",
+      "price": 97.25,
+      "cmp": 97.25,
+      "spread_vs_deal_pct": 0.0,
+      "qty": 42247000,
+      "value_cr": 410.81,
+      "deal_date": "15-Dec-2026",
+      "client_name": "Intraday Volume 115.5x 1W Avg",
+      "entity_label": "Intraday Footprint",
+      "is_institution": false,
+      "in_watchlist": false,
+      "headline": "NSE VOLUME SPIKE (115.5x) BUY: RICOAUTO @ Rs 97.25 (+10.50%) | Turnover Rs 410.81 Cr",
+      "triggered_at": "15 Dec, 14:55:41 IST",
+      "triggered_epoch": 1797326741.1561797,
+      "read": false,
+      "deliveries": {
+        "dashboard": "OK"
+      }
+    },
+    {
+      "alert_id": "VOL:15-Dec-2026:GALAPREC:BUY",
+      "category": "VOLUME_SPIKE",
+      "exchange": "NSE",
+      "symbol": "GALAPREC",
+      "company_name": "Gala Precision Engineering Limited",
+      "side": "BUY",
+      "price": 1342.8,
+      "cmp": 1342.8,
+      "spread_vs_deal_pct": 0.0,
+      "qty": 3826000,
+      "value_cr": 517.23,
+      "deal_date": "15-Dec-2026",
+      "client_name": "Intraday Volume 104.5x 1W Avg",
+      "entity_label": "Intraday Footprint",
+      "is_institution": false,
+      "in_watchlist": false,
+      "headline": "NSE VOLUME SPIKE (104.5x) BUY: GALAPREC @ Rs 1,342.80 (+12.18%) | Turnover Rs 517.23 Cr",
+      "triggered_at": "15 Dec, 14:55:41 IST",
+      "triggered_epoch": 1797326741.1561768,
+      "read": false,
+      "deliveries": {
+        "dashboard": "OK"
+      }
+    },
+    {
+      "alert_id": "VOL:15-Dec-2026:GOLDIAM:BUY",
+      "category": "VOLUME_SPIKE",
+      "exchange": "NSE",
+      "symbol": "GOLDIAM",
+      "company_name": "Goldiam International Limited",
+      "side": "BUY",
+      "price": 302.85,
+      "cmp": 302.85,
+      "spread_vs_deal_pct": 0.0,
+      "qty": 19195000,
+      "value_cr": 590.23,
+      "deal_date": "15-Dec-2026",
+      "client_name": "Intraday Volume 52.6x 1W Avg",
+      "entity_label": "Intraday Footprint",
+      "is_institution": false,
+      "in_watchlist": false,
+      "headline": "NSE VOLUME SPIKE (52.6x) BUY: GOLDIAM @ Rs 302.85 (+7.99%) | Turnover Rs 590.23 Cr",
+      "triggered_at": "15 Dec, 14:55:41 IST",
+      "triggered_epoch": 1797326741.1561742,
+      "read": false,
+      "deliveries": {
+        "dashboard": "OK"
+      }
+    },
+    {
+      "alert_id": "VOL:15-Dec-2026:VAIBHAVGBL:BUY",
+      "category": "VOLUME_SPIKE",
+      "exchange": "NSE",
+      "symbol": "VAIBHAVGBL",
+      "company_name": "Vaibhav Global Limited",
+      "side": "BUY",
+      "price": 158.68,
+      "cmp": 158.68,
+      "spread_vs_deal_pct": 0.0,
+      "qty": 50375000,
+      "value_cr": 831.64,
+      "deal_date": "15-Dec-2026",
+      "client_name": "Intraday Volume 83.6x 1W Avg",
+      "entity_label": "Intraday Footprint",
+      "is_institution": false,
+      "in_watchlist": false,
+      "headline": "NSE VOLUME SPIKE (83.6x) BUY: VAIBHAVGBL @ Rs 158.68 (+6.80%) | Turnover Rs 831.64 Cr",
+      "triggered_at": "15 Dec, 14:55:41 IST",
+      "triggered_epoch": 1797326741.156171,
+      "read": false,
+      "deliveries": {
+        "dashboard": "OK"
+      }
+    },
+    {
+      "alert_id": "VOL:15-Dec-2026:SJVN:BUY",
+      "category": "VOLUME_SPIKE",
+      "exchange": "NSE",
+      "symbol": "SJVN",
+      "company_name": "SJVN Limited",
+      "side": "BUY",
+      "price": 55.37,
+      "cmp": 55.37,
+      "spread_vs_deal_pct": 0.0,
+      "qty": 160278000,
+      "value_cr": 906.37,
+      "deal_date": "15-Dec-2026",
+      "client_name": "Intraday Volume 95.5x 1W Avg",
+      "entity_label": "Intraday Footprint",
+      "is_institution": false,
+      "in_watchlist": false,
+      "headline": "NSE VOLUME SPIKE (95.5x) BUY: SJVN @ Rs 55.37 (+6.56%) | Turnover Rs 906.37 Cr",
+      "triggered_at": "15 Dec, 14:55:41 IST",
+      "triggered_epoch": 1797326741.1561656,
+      "read": false,
+      "deliveries": {
+        "dashboard": "OK"
+      }
+    },
+    {
       "alert_id": "VOL:14-Dec-2026:BAJAJHCARE:BUY",
       "category": "VOLUME_SPIKE",
       "exchange": "NSE",
@@ -760,6 +910,6 @@
       }
     }
   ],
-  "unread_count": 30,
-  "total_count": 30
+  "unread_count": 36,
+  "total_count": 36
 }
