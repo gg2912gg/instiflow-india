@@ -1,6 +1,81 @@
 {
   "alerts": [
     {
+      "alert_id": "VOL:16-Dec-2026:JAIBALAJI:BUY",
+      "category": "VOLUME_SPIKE",
+      "exchange": "NSE",
+      "symbol": "JAIBALAJI",
+      "company_name": "Jai Balaji Industries Limited",
+      "side": "BUY",
+      "price": 63.24,
+      "cmp": 63.24,
+      "spread_vs_deal_pct": 0.0,
+      "qty": 46678000,
+      "value_cr": 296.68,
+      "deal_date": "16-Dec-2026",
+      "client_name": "Intraday Volume 74.2x 1W Avg",
+      "entity_label": "Intraday Footprint",
+      "is_institution": false,
+      "in_watchlist": false,
+      "headline": "NSE VOLUME SPIKE (74.2x) BUY: JAIBALAJI @ Rs 63.24 (+11.55%) | Turnover Rs 296.68 Cr",
+      "triggered_at": "16 Dec, 11:01:29 IST",
+      "triggered_epoch": 1797399089.7608483,
+      "read": false,
+      "deliveries": {
+        "dashboard": "OK"
+      }
+    },
+    {
+      "alert_id": "VOL:16-Dec-2026:BLS:BUY",
+      "category": "VOLUME_SPIKE",
+      "exchange": "NSE",
+      "symbol": "BLS",
+      "company_name": "BLS International Services Limited",
+      "side": "BUY",
+      "price": 255.11,
+      "cmp": 255.11,
+      "spread_vs_deal_pct": 0.0,
+      "qty": 11760000,
+      "value_cr": 297.24,
+      "deal_date": "16-Dec-2026",
+      "client_name": "Intraday Volume 16.4x 1W Avg",
+      "entity_label": "Intraday Footprint",
+      "is_institution": false,
+      "in_watchlist": false,
+      "headline": "NSE VOLUME SPIKE (16.4x) BUY: BLS @ Rs 255.11 (+8.07%) | Turnover Rs 297.24 Cr",
+      "triggered_at": "16 Dec, 11:01:29 IST",
+      "triggered_epoch": 1797399089.7608442,
+      "read": false,
+      "deliveries": {
+        "dashboard": "OK"
+      }
+    },
+    {
+      "alert_id": "VOL:16-Dec-2026:BAJAJHCARE:BUY",
+      "category": "VOLUME_SPIKE",
+      "exchange": "NSE",
+      "symbol": "BAJAJHCARE",
+      "company_name": "Bajaj Healthcare Limited",
+      "side": "BUY",
+      "price": 455.0,
+      "cmp": 455.0,
+      "spread_vs_deal_pct": 0.0,
+      "qty": 12344000,
+      "value_cr": 557.53,
+      "deal_date": "16-Dec-2026",
+      "client_name": "Intraday Volume 4.8x 1W Avg",
+      "entity_label": "Intraday Footprint",
+      "is_institution": false,
+      "in_watchlist": false,
+      "headline": "NSE VOLUME SPIKE (4.8x) BUY: BAJAJHCARE @ Rs 455.00 (+9.89%) | Turnover Rs 557.53 Cr",
+      "triggered_at": "16 Dec, 11:01:29 IST",
+      "triggered_epoch": 1797399089.7608378,
+      "read": false,
+      "deliveries": {
+        "dashboard": "OK"
+      }
+    },
+    {
       "alert_id": "DEAL:NSE:BULK:15-Dec-2026:YATRA:BUY:ALPHA ALTERNATIVES EQUITY ABSOLUTE RETURN FUND",
       "category": "BULK_DEAL",
       "exchange": "NSE",
@@ -1185,6 +1260,6 @@
       }
     }
   ],
-  "unread_count": 47,
-  "total_count": 47
+  "unread_count": 50,
+  "total_count": 50
 }
