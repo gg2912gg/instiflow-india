@@ -8,7 +8,7 @@ const state = {
   chartsCache: null,
   cloudMode: false,
   mobileView: "feeds",
-  activeTab: "directional",
+  activeTab: "today",
   railFilter: "ALL",
   search: "",
   side: "ALL",
@@ -111,7 +111,7 @@ function showLiveBanner(alert) {
 }
 
 async function apiGet(url) {
-  const r = await fetch(url);
+  const r = await fetch(url, { cache: "no-store" });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return r.json();
 }
@@ -136,9 +136,10 @@ function renderHeaderAndKpis() {
   document.getElementById("marketPhaseText").textContent = state.cloudMode
     ? `☁ Cloud 24/7 · ${mkt.label || "Live"}`
     : mkt.label || "Ready";
+  document.getElementById("liveDateText").textContent = snap.volume_timestamp || snap.fetched_at || snap.live_date || "Live";
   document.getElementById("asOnDate").textContent = snap.as_on_date || "Latest";
   if (state.cloudMode) {
-    document.getElementById("nextScanText").textContent = snap.fetched_at ? `Updated ${snap.fetched_at}` : "Cloud Sync";
+    document.getElementById("nextScanText").textContent = snap.fetched_at ? `Synced ${snap.fetched_at}` : "Cloud Sync";
     document.getElementById("scanNowBtn").innerHTML = `<span class="btn-icon">↻</span> Refresh Cloud`;
   }
 
@@ -170,7 +171,12 @@ function renderHeaderAndKpis() {
 
   const net = Number(s.directional_net_cr || 0);
   document.getElementById("kpiNetCr").textContent = `${net >= 0 ? "+" : ""}₹${net.toLocaleString("en-IN", { minimumFractionDigits: 2 })} Cr`;
-  document.getElementById("kpiBlockMeta").textContent = `${s.block_count || 0} Block · ${s.bulk_count || 0} Bulk · ${s.churn_filtered_count || 0} HFT churn hidden`;
+  const liveBlockSuffix =
+    (s.live_block_count || 0) > 0
+      ? ` · Live Blocks Today: ₹${Number(s.live_block_cr || 0).toLocaleString("en-IN")} Cr (${s.live_block_count})`
+      : "";
+  document.getElementById("kpiBlockMeta").textContent =
+    `${s.block_count || 0} Block · ${s.bulk_count || 0} Bulk · ${s.churn_filtered_count || 0} HFT hidden${liveBlockSuffix}`;
 
   document.getElementById("kpiAlertCount").textContent = String(state.alerts.length);
   const latest = state.alerts[0];
@@ -179,9 +185,10 @@ function renderHeaderAndKpis() {
     : "No alerts triggered yet";
 
   // Tab counts
+  const todayCnt = (snap.live_block_deals || []).length + (snap.volume_shockers || []).length;
+  document.getElementById("cntToday").textContent = todayCnt;
   document.getElementById("cntDirectional").textContent = (snap.directional_deals || []).length;
   document.getElementById("cntConsensus").textContent = (snap.consensus || []).length;
-  document.getElementById("cntVolume").textContent = (snap.volume_shockers || []).length;
   const wk = snap.weekly_highlights || {};
   const wkCnt = (wk.top_deals || []).length + (wk.top_investors || []).length + (snap.sast_filings || []).length;
   document.getElementById("cntWeekly").textContent = wkCnt;
@@ -322,15 +329,56 @@ function renderConsensusTable() {
   </table>`;
 }
 
-function renderVolumeTable() {
+function renderTodayLiveTab() {
   const q = state.search.trim().toLowerCase();
+  const wl = new Set((state.config && state.config.watchlist) || []);
+
+  const liveBlocks = (state.snapshot?.live_block_deals || []).filter((b) => {
+    if (q && !`${b.symbol} ${b.company_name} ${b.note}`.toLowerCase().includes(q)) return false;
+    if (state.entity === "WATCHLIST" && !wl.has(b.symbol)) return false;
+    if (Number(b.value_cr || 0) < state.minValueCr) return false;
+    return true;
+  });
+
   const shockers = (state.snapshot?.volume_shockers || []).filter((v) => {
     if (q && !`${v.symbol} ${v.company_name}`.toLowerCase().includes(q)) return false;
     if (state.side === "BUY" && v.p_change < 0) return false;
     if (state.side === "SELL" && v.p_change >= 0) return false;
+    if (state.entity === "WATCHLIST" && !wl.has(v.symbol)) return false;
     return true;
   });
   const active = (state.snapshot?.most_active || []).slice(0, 15);
+
+  const blockRows = liveBlocks
+    .map((b) => {
+      const starred = wl.has(b.symbol);
+      const spread = b.spread_vs_deal_pct;
+      const spreadHtml =
+        spread === null || spread === undefined
+          ? `<span class="muted-txt">—</span>`
+          : `<span class="${spread >= 0 ? "pos-txt" : "neg-txt"} num">${spread >= 0 ? "+" : ""}${spread.toFixed(2)}%</span>`;
+      return `<tr data-symbol="${esc(b.symbol)}">
+        <td>
+          <div class="sym-cell">
+            <button class="star-btn ${starred ? "starred" : ""}" data-star="${esc(b.symbol)}" title="Toggle priority watchlist">${starred ? "★" : "☆"}</button>
+            <div>
+              <div class="sym-name">${esc(b.symbol)}</div>
+              <div class="comp-name">${esc(b.company_name)}</div>
+            </div>
+          </div>
+        </td>
+        <td>
+          <span class="badge badge-block">${esc(b.exchange)} ${esc(b.session || "BLOCK")}</span>
+          <div class="muted-txt" style="margin-top:3px;">${esc(b.date)}</div>
+        </td>
+        <td><span class="price-pill">${fmtINR(b.price)}</span></td>
+        <td class="num">${b.cmp ? fmtINR(b.cmp) : "—"}<div>${spreadHtml}</div></td>
+        <td class="num">${fmtQty(b.qty)}</td>
+        <td class="val-cr">₹${Number(b.value_cr).toLocaleString("en-IN", { minimumFractionDigits: 2 })} Cr</td>
+        <td class="muted-txt">${esc(b.note)}</td>
+      </tr>`;
+    })
+    .join("");
 
   const shockerRows = shockers
     .map(
@@ -360,7 +408,14 @@ function renderVolumeTable() {
     .join("");
 
   return `
-    <div style="padding:10px 12px;font-weight:700;color:#38bdf8;border-bottom:1px solid var(--border);">
+    <div style="padding:10px 12px;font-weight:700;color:#34d399;border-bottom:1px solid var(--border);background:rgba(16,185,129,0.06);">
+      ⚡ Live Same-Day Block Deal Windows (NSE &amp; BSE · ${esc(state.snapshot?.live_date || "Today")} · ${liveBlocks.length} print(s))
+    </div>
+    <table>
+      <thead><tr><th>Stock</th><th>Exchange / Window</th><th>Block Price</th><th>CMP / vs Block</th><th>Quantity</th><th>Value (₹ Cr)</th><th>Notes</th></tr></thead>
+      <tbody>${blockRows || '<tr><td colspan="7" class="empty-state">No live Block Window deals printed today yet (NSE windows: 08:45–09:00 &amp; 14:05–14:20 IST).</td></tr>'}</tbody>
+    </table>
+    <div style="padding:10px 12px;font-weight:700;color:#38bdf8;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin-top:8px;">
       Intraday Volume Shockers (Live NSE Unusual Quantity Multipliers · ${esc(state.snapshot?.volume_timestamp || "")})
     </div>
     <table>
@@ -433,12 +488,18 @@ function renderActiveTab() {
   const showFilterBar = state.activeTab !== "weekly";
   document.getElementById("filterBar").style.display = showFilterBar ? "flex" : "none";
 
-  if (state.activeTab === "directional") {
-    wrap.innerHTML = renderDealsTable(state.snapshot.directional_deals || [], false);
+  if (state.activeTab === "today") {
+    wrap.innerHTML = renderTodayLiveTab();
+  } else if (state.activeTab === "directional") {
+    const asOn = state.snapshot.as_on_date || "";
+    const liveDt = state.snapshot.live_date || "";
+    const note =
+      asOn && liveDt && asOn !== liveDt
+        ? `<div style="padding:8px 12px;font-size:11px;background:rgba(245,158,11,0.1);color:#fcd34d;border-bottom:1px solid var(--border);">Showing official EOD named client Bulk &amp; Block Deals from <strong>${esc(asOn)}</strong>. Today's (${esc(liveDt)}) named bulk/block clients publish after 6:00 PM IST — check <strong>⚡ Today Live</strong> for today's live Block Windows &amp; Volume Shockers.</div>`
+        : "";
+    wrap.innerHTML = note + renderDealsTable(state.snapshot.directional_deals || [], false);
   } else if (state.activeTab === "consensus") {
     wrap.innerHTML = renderConsensusTable();
-  } else if (state.activeTab === "volume") {
-    wrap.innerHTML = renderVolumeTable();
   } else if (state.activeTab === "weekly") {
     wrap.innerHTML = renderWeeklyAndSast();
   } else if (state.activeTab === "raw") {
@@ -583,12 +644,14 @@ async function openStockModal(symbol) {
         }
       }
       const deals = (state.snapshot?.all_aggregated_deals || []).filter((d) => d.symbol === symbol);
+      const liveBlocks = (state.snapshot?.live_block_deals || []).filter((b) => b.symbol === symbol);
       const volItem = (state.snapshot?.volume_shockers || []).find((v) => v.symbol === symbol);
       const wl = new Set((state.config && state.config.watchlist) || []);
       data = {
         symbol,
         history: (state.chartsCache && state.chartsCache[symbol]) || [],
         deals,
+        live_blocks: liveBlocks,
         volume_shocker: volItem || null,
         in_watchlist: wl.has(symbol),
       };
@@ -600,10 +663,22 @@ async function openStockModal(symbol) {
     btn.classList.toggle("active", data.in_watchlist);
 
     const deals = data.deals || [];
-    const comp = deals[0]?.company_name || data.volume_shocker?.company_name || symbol;
+    const liveBlocks = (data.live_blocks || []).map((b) => ({
+      side: b.side_hint || "BUY",
+      exchange: b.exchange,
+      deal_type: b.session || "BLOCK WINDOW",
+      price: b.price,
+      qty: b.qty,
+      value_cr: b.value_cr,
+      client_name: b.note || "Exchange Block Window",
+      entity_label: "Live Block Window",
+      company_name: b.company_name,
+    }));
+    const allDeals = [...liveBlocks, ...deals];
+    const comp = allDeals[0]?.company_name || data.volume_shocker?.company_name || symbol;
     document.getElementById("stockModalSub").textContent = `${comp} · Institutional Buy/Sell Price Levels vs 1M Price Action`;
 
-    const dealRows = deals
+    const dealRows = allDeals
       .map(
         (d) => `<tr>
           <td><span class="badge ${d.side === "BUY" ? "badge-buy" : "badge-sell"}">${esc(d.side)}</span></td>
@@ -617,7 +692,7 @@ async function openStockModal(symbol) {
       .join("");
 
     body.innerHTML = `
-      <div class="chart-box">${buildStockChartSvg(data.history, deals)}</div>
+      <div class="chart-box">${buildStockChartSvg(data.history, allDeals)}</div>
       <div style="font-weight:700;margin-bottom:8px;color:#38bdf8;">Institutional &amp; Large Deals on ${esc(symbol)}</div>
       <table>
         <thead><tr><th>Side</th><th>Type</th><th>Deal Price</th><th>Quantity</th><th>Value</th><th>Client / Institution</th></tr></thead>

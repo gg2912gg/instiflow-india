@@ -186,6 +186,7 @@ async def get_stock_detail(symbol: str) -> JSONResponse:
     history = await asyncio.to_thread(data_engine.get_stock_history, sym)
     snap = await asyncio.to_thread(data_engine.fetch_snapshot, False)
     deals = [d for d in (snap.get("all_aggregated_deals") or []) if d["symbol"] == sym]
+    live_blocks = [b for b in (snap.get("live_block_deals") or []) if b["symbol"] == sym]
     raw = [d for d in (snap.get("raw_deals") or []) if d["symbol"] == sym]
     consensus = next((c for c in (snap.get("consensus") or []) if c["symbol"] == sym), None)
     vol_item = next((v for v in (snap.get("volume_shockers") or []) if v["symbol"] == sym), None)
@@ -194,6 +195,7 @@ async def get_stock_detail(symbol: str) -> JSONResponse:
             "symbol": sym,
             "history": history.get("candles") or [],
             "deals": deals,
+            "live_blocks": live_blocks,
             "raw_deals": raw,
             "consensus": consensus,
             "volume_shocker": vol_item,

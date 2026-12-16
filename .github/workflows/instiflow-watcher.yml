@@ -2,10 +2,11 @@ name: InstiFlow India 24x7 Watcher
 
 on:
   schedule:
-    # Mon-Fri every 15 min from 03:00-10:59 UTC (08:30 AM - 04:29 PM IST)
-    - cron: '*/15 3-10 * * 1-5'
-    # Mon-Fri every 20 min from 12:00-15:59 UTC (05:30 PM - 09:29 PM IST EOD bulk/block disclosures)
-    - cron: '0,20,40 12-15 * * 1-5'
+    # Off-peak minutes avoid GitHub Actions :00/:15/:30/:45 cron throttling.
+    # Market hours & Block Windows (03:23-10:53 UTC == 08:53 AM - 04:23 PM IST Mon-Fri)
+    - cron: '7,23,41,53 3-10 * * 1-5'
+    # Post-market EOD Bulk/Block & SAST disclosures (12:11-15:51 UTC == 05:41 PM - 09:21 PM IST Mon-Fri)
+    - cron: '11,33,51 12-15 * * 1-5'
   workflow_dispatch:
 
 permissions:

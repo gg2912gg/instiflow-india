@@ -284,6 +284,39 @@ class AlertEngine:
                 }
             )
 
+        for b in snapshot.get("live_block_deals") or []:
+            if b.get("value_cr", 0.0) < min_val:
+                continue
+            if wl_only and b["symbol"] not in watchlist_set:
+                continue
+            side = b.get("side_hint") or "BUY"
+            qty_lakh = b["qty"] / 1e5
+            headline = (
+                f"{b['exchange']} LIVE BLOCK WINDOW ({b['session']}): {b['symbol']} @ Rs {b['price']:,.2f} | "
+                f"{qty_lakh:.2f}L qty (Rs {b['value_cr']:,.2f} Cr)"
+            )
+            candidates.append(
+                {
+                    "alert_id": f"LIVEBLOCK:{b['id']}",
+                    "category": "BLOCK_WINDOW",
+                    "exchange": b["exchange"],
+                    "symbol": b["symbol"],
+                    "company_name": b.get("company_name") or b["symbol"],
+                    "side": side,
+                    "price": b["price"],
+                    "cmp": b.get("cmp"),
+                    "spread_vs_deal_pct": b.get("spread_vs_deal_pct"),
+                    "qty": b["qty"],
+                    "value_cr": b["value_cr"],
+                    "deal_date": b.get("date") or snapshot.get("live_date", ""),
+                    "client_name": b.get("note") or f"{b['exchange']} {b['session']} Block Print",
+                    "entity_label": "Live Block Window",
+                    "is_institution": True,
+                    "in_watchlist": b["symbol"] in watchlist_set,
+                    "headline": headline,
+                }
+            )
+
         if cfg.get("alert_on_volume_spikes", True):
             min_mult = float(cfg.get("min_vol_mult", 4.0))
             min_turn = float(cfg.get("min_vol_turnover_cr", 250.0))

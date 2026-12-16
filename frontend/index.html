@@ -27,8 +27,11 @@
         <span class="dot"></span>
         <span id="marketPhaseText">Connecting...</span>
       </div>
-      <div class="meta-chip" title="Latest exchange disclosure date">
-        Session: <strong id="asOnDate">—</strong>
+      <div class="meta-chip" title="Latest intraday volume &amp; block window timestamp">
+        Live Intraday: <strong id="liveDateText">—</strong>
+      </div>
+      <div class="meta-chip" title="Official named client Bulk/Block disclosures update after market close (~6:30 PM IST)">
+        EOD Bulk/Block: <strong id="asOnDate">—</strong>
       </div>
       <div class="meta-chip" title="Next automatic background scan">
         Auto-Scan: <strong id="nextScanText">—</strong>
@@ -106,14 +109,14 @@
       <div class="panel main-panel">
         <div class="panel-header">
           <div class="tabs" id="mainTabs">
-            <button class="tab active" data-tab="directional">
-              Directional Deals <span class="tab-count" id="cntDirectional">0</span>
+            <button class="tab active" data-tab="today">
+              ⚡ Today Live <span class="tab-count" id="cntToday">0</span>
+            </button>
+            <button class="tab" data-tab="directional">
+              EOD Bulk &amp; Block <span class="tab-count" id="cntDirectional">0</span>
             </button>
             <button class="tab" data-tab="consensus">
               Stock Consensus <span class="tab-count" id="cntConsensus">0</span>
-            </button>
-            <button class="tab" data-tab="volume">
-              Intraday Volume Shockers <span class="tab-count" id="cntVolume">0</span>
             </button>
             <button class="tab" data-tab="weekly">
               BSE / Weekly &amp; SAST <span class="tab-count" id="cntWeekly">0</span>

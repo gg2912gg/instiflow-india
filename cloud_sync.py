@@ -42,6 +42,8 @@ def _build_charts_bundle(engine: MarketDataEngine, snapshot: dict[str, Any]) -> 
         prev_charts = {}
 
     symbols: list[str] = []
+    for b in snapshot.get("live_block_deals") or []:
+        symbols.append(b["symbol"])
     for d in snapshot.get("directional_deals") or []:
         symbols.append(d["symbol"])
     for v in (snapshot.get("volume_shockers") or [])[:12]:

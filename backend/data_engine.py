@@ -26,6 +26,8 @@ IST = ZoneInfo("Asia/Kolkata")
 NSE_HOME = "https://www.nseindia.com/"
 NSE_LARGE_DEAL_PAGE = "https://www.nseindia.com/market-data/large-deals"
 NSE_LARGE_DEAL_API = "https://www.nseindia.com/api/snapshot-capital-market-largedeal"
+NSE_LIVE_BLOCK_PAGE = "https://www.nseindia.com/market-data/block-deal"
+NSE_LIVE_BLOCK_API = "https://www.nseindia.com/api/block-deal"
 NSE_BULK_CSV = "https://nsearchives.nseindia.com/content/equities/bulk.csv"
 NSE_BLOCK_CSV = "https://nsearchives.nseindia.com/content/equities/block.csv"
 NSE_FIIDII_API = "https://www.nseindia.com/api/fiidiiTradeReact"
@@ -236,9 +238,50 @@ class MarketDataEngine:
                 errors.append(f"NSE CSV {deal_type} fallback error: {exc}")
         return rows
 
-    def _fetch_bse_live_deals(self) -> list[dict[str, Any]]:
-        """Fetch live BSE HomeBulkblockDealNew feed when populated on trading days."""
+    def _fetch_nse_live_block_deals(self) -> tuple[str, list[dict[str, Any]]]:
+        """Fetch live same-day NSE Block Window deals (08:45-09:00 and 14:05-14:20 IST)."""
         deals: list[dict[str, Any]] = []
+        ts = ""
+        try:
+            payload = self._nse_get_json(NSE_LIVE_BLOCK_API, referer=NSE_LIVE_BLOCK_PAGE)
+            ts = str(payload.get("timestamp") or "")
+            for r in payload.get("data") or []:
+                sym = str(r.get("symbol") or "").strip().upper()
+                qty = _to_int(r.get("totalTradedVolume"))
+                price = round(_to_float(r.get("lastPrice") or r.get("open")), 2)
+                if not sym or qty <= 0 or price <= 0:
+                    continue
+                val_inr = _to_float(r.get("totalTradedValue"))
+                val_cr = round(val_inr / 1e7, 2) if val_inr > 0 else round((qty * price) / 1e7, 2)
+                session = str(r.get("session") or "Session 1").strip()
+                upd = str(r.get("lastUpdateTime") or ts).strip()
+                pchange = round(_to_float(r.get("pchange")), 2)
+                deals.append(
+                    {
+                        "id": f"NSE:BLOCK_WINDOW:{upd.split(' ')[0]}:{session}:{sym}:{qty}:{price}",
+                        "exchange": "NSE",
+                        "deal_type": "BLOCK_WINDOW",
+                        "session": session,
+                        "date": upd or ts,
+                        "symbol": sym,
+                        "company_name": sym,
+                        "price": price,
+                        "prev_close": round(_to_float(r.get("previousClose")), 2),
+                        "p_change": pchange,
+                        "qty": qty,
+                        "value_cr": val_cr,
+                        "side_hint": "BUY" if pchange >= 0 else "SELL",
+                        "note": f"NSE {session} Block Window Print (client disclosed EOD)",
+                    }
+                )
+        except Exception:
+            pass
+        return ts, deals
+
+    def _fetch_bse_live_deals(self) -> list[dict[str, Any]]:
+        """Fetch live same-day BSE Block Window prints from HomeBulkblockDealNew."""
+        deals: list[dict[str, Any]] = []
+        seen_keys: set[tuple[str, str, int, float]] = set()
         try:
             s = self._get_session(warm_nse=False)
             r = s.get(
@@ -249,36 +292,54 @@ class MarketDataEngine:
             if r.status_code != 200:
                 return deals
             data = r.json()
-            for table_key, deal_type in (("Table", "BLOCK"), ("Table1", "BULK"), ("Table2", "BULK")):
+            for table_key in ("Table", "Table1", "Table2"):
                 for row in data.get(table_key) or []:
-                    sym = str(row.get("scrip_cd") or row.get("Scrip_Code") or row.get("Symbol") or "").strip().upper()
-                    comp = str(row.get("short_name") or row.get("Security_Name") or row.get("Company") or sym).strip()
-                    cli = str(row.get("Client_Name") or row.get("clientname") or "").strip()
-                    side = str(row.get("Deal_Type") or row.get("BuySell") or "").strip().upper()
-                    if side in ("B", "BUY", "PURCHASE"):
-                        side = "BUY"
-                    elif side in ("S", "SELL", "SALE"):
-                        side = "SELL"
-                    qty = _to_int(row.get("Quantity") or row.get("Qty"))
-                    price = _to_float(row.get("Trade_Price") or row.get("Price") or row.get("WATP"))
-                    dt = str(row.get("Deal_Date") or row.get("DT_TM") or "").strip()
-                    if sym and cli and side in ("BUY", "SELL") and qty > 0 and price > 0:
-                        deals.append(
-                            {
-                                "id": f"BSE:{deal_type}:{dt}:{sym}:{side}:{cli[:40]}:{qty}",
-                                "exchange": "BSE",
-                                "deal_type": deal_type,
-                                "date": dt or datetime.now(IST).strftime("%d-%b-%Y"),
-                                "symbol": sym,
-                                "company_name": comp,
-                                "side": side,
-                                "qty": qty,
-                                "price": round(price, 2),
-                                "value_cr": round((qty * price) / 1e7, 2),
-                                "client_name": cli,
-                                "remarks": "-",
-                            }
-                        )
+                    scrip = str(row.get("SCRIPCODE") or row.get("ScripCode") or row.get("scrip_cd") or "").strip()
+                    comp = str(row.get("Security_Name") or row.get("short_name") or scrip).strip()
+                    qty = _to_int(row.get("volume") or row.get("QTY") or row.get("Quantity"))
+                    price = round(_to_float(row.get("price") or row.get("Rate") or row.get("Trade_Price")), 2)
+                    if not scrip or qty <= 0 or price <= 0:
+                        continue
+                    session_num = str(row.get("Session") or row.get("SessionNO") or "1").strip()
+                    key = (scrip, session_num, qty, price)
+                    if key in seen_keys:
+                        continue
+                    seen_keys.add(key)
+
+                    # Extract short symbol slug from BSE stock URL when available
+                    sym = scrip
+                    img_url = str(row.get("IMAGE") or "").strip("/")
+                    if img_url:
+                        parts = img_url.split("/")
+                        if len(parts) >= 2 and parts[-2] and not parts[-2].isdigit():
+                            sym = parts[-2].upper()
+
+                    val_cr = round(_to_float(row.get("Turnover") or row.get("TurnOver")), 2)
+                    if val_cr <= 0:
+                        val_cr = round((qty * price) / 1e7, 2)
+
+                    raw_dt = str(row.get("InstDttm") or row.get("PostGre_TimeStamp") or row.get("TRANDATE") or "").strip()
+                    date_str = raw_dt[:19].replace("T", " ") if raw_dt else datetime.now(IST).strftime("%d-%b-%Y")
+                    pchange = round(_to_float(row.get("PreChange") or row.get("change")), 2)
+                    deals.append(
+                        {
+                            "id": f"BSE:BLOCK_WINDOW:{date_str[:10]}:S{session_num}:{scrip}:{qty}:{price}",
+                            "exchange": "BSE",
+                            "deal_type": "BLOCK_WINDOW",
+                            "session": f"Session {session_num}",
+                            "date": date_str,
+                            "symbol": sym,
+                            "scrip_code": scrip,
+                            "company_name": comp,
+                            "price": price,
+                            "prev_close": round(_to_float(row.get("preccloserate")), 2),
+                            "p_change": pchange,
+                            "qty": qty,
+                            "value_cr": val_cr,
+                            "side_hint": "BUY" if pchange >= 0 else "SELL",
+                            "note": f"BSE Session {session_num} Block Window Print (Scrip {scrip})",
+                        }
+                    )
         except Exception:
             pass
         return deals
@@ -562,10 +623,11 @@ class MarketDataEngine:
             return snap
 
         as_on_date, nse_raw, short_deals, errors = self._fetch_nse_large_deals()
-        bse_raw = self._fetch_bse_live_deals()
-        combined_raw = nse_raw + bse_raw
+        live_block_ts, nse_live_blocks = self._fetch_nse_live_block_deals()
+        bse_live_blocks = self._fetch_bse_live_deals()
+        live_block_deals = sorted(nse_live_blocks + bse_live_blocks, key=lambda x: x["value_cr"], reverse=True)
 
-        enriched_raw, aggregated_deals = analyze_deals_directional(combined_raw)
+        enriched_raw, aggregated_deals = analyze_deals_directional(nse_raw)
         fii_dii = self._fetch_fii_dii()
         vol_shockers, vol_ts = self._fetch_volume_shockers()
         most_active = self._fetch_most_active()
@@ -577,6 +639,9 @@ class MarketDataEngine:
         for d in aggregated_deals:
             if not d["is_roundtrip_churn"] or d["deal_type"] == "BLOCK":
                 top_syms.append(d["symbol"])
+        for b in live_block_deals:
+            top_syms.append(b.get("scrip_code") or b["symbol"])
+            top_syms.append(b["symbol"])
         for d in weekly_highlights.get("top_deals", []):
             top_syms.append(d["symbol"])
         cmp_ttl = 120 if mkt["is_live"] else 1800
@@ -587,6 +652,18 @@ class MarketDataEngine:
             cmp_map.setdefault(ma["symbol"], {"cmp": ma["ltp"], "cmp_change_pct": ma["p_change"]})
         for vs in vol_shockers:
             cmp_map.setdefault(vs["symbol"], {"cmp": vs["ltp"], "cmp_change_pct": vs["p_change"]})
+
+        for b in live_block_deals:
+            cinfo = cmp_map.get(b["symbol"]) or cmp_map.get(b.get("scrip_code", ""))
+            if cinfo and cinfo.get("cmp"):
+                cmp_val = cinfo["cmp"]
+                b["cmp"] = cmp_val
+                b["cmp_change_pct"] = cinfo.get("cmp_change_pct")
+                b["spread_vs_deal_pct"] = round(((cmp_val - b["price"]) / b["price"]) * 100, 2) if b["price"] else None
+            else:
+                b["cmp"] = None
+                b["cmp_change_pct"] = None
+                b["spread_vs_deal_pct"] = None
 
         for collection in (aggregated_deals, enriched_raw):
             for d in collection:
@@ -624,7 +701,9 @@ class MarketDataEngine:
         snapshot = {
             "fetched_at": datetime.now(IST).strftime("%d %b %Y, %H:%M:%S IST"),
             "fetched_epoch": time.time(),
-            "as_on_date": as_on_date or (bse_raw[0]["date"] if bse_raw else ""),
+            "as_on_date": as_on_date,
+            "live_date": datetime.now(IST).strftime("%d-%b-%Y"),
+            "live_block_timestamp": live_block_ts,
             "market_status": mkt,
             "errors": errors,
             "summary": {
@@ -634,11 +713,14 @@ class MarketDataEngine:
                 "directional_count": len(directional_deals),
                 "block_count": block_count,
                 "bulk_count": bulk_count,
+                "live_block_count": len(live_block_deals),
+                "live_block_cr": round(sum(b["value_cr"] for b in live_block_deals), 2),
                 "raw_count": len(enriched_raw),
                 "churn_filtered_count": churn_filtered_count,
                 "volume_shocker_count": len(vol_shockers),
             },
             "fii_dii": fii_dii,
+            "live_block_deals": live_block_deals,
             "directional_deals": directional_deals,
             "all_aggregated_deals": aggregated_deals,
             "raw_deals": enriched_raw,
