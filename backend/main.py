@@ -190,6 +190,7 @@ async def get_stock_detail(symbol: str) -> JSONResponse:
     raw = [d for d in (snap.get("raw_deals") or []) if d["symbol"] == sym]
     consensus = next((c for c in (snap.get("consensus") or []) if c["symbol"] == sym), None)
     vol_item = next((v for v in (snap.get("volume_shockers") or []) if v["symbol"] == sym), None)
+    acc_item = next((p for p in ((snap.get("accumulation") or {}).get("picks") or []) if p["symbol"] == sym), None)
     return JSONResponse(
         {
             "symbol": sym,
@@ -199,6 +200,7 @@ async def get_stock_detail(symbol: str) -> JSONResponse:
             "raw_deals": raw,
             "consensus": consensus,
             "volume_shocker": vol_item,
+            "accumulation": acc_item,
             "in_watchlist": sym in (alert_engine.config.get("watchlist") or []),
         }
     )

@@ -19,6 +19,7 @@ import yfinance as yf
 
 logging.getLogger("yfinance").setLevel(logging.CRITICAL)
 
+from backend.accumulation import AccumulationAnalyzer
 from backend.classifier import analyze_deals_directional, build_stock_consensus, classify_entity
 
 IST = ZoneInfo("Asia/Kolkata")
@@ -34,6 +35,7 @@ NSE_FIIDII_API = "https://www.nseindia.com/api/fiidiiTradeReact"
 NSE_VOL_GAINERS_API = "https://www.nseindia.com/api/live-analysis-volume-gainers"
 NSE_ACTIVE_VAL_API = "https://www.nseindia.com/api/live-analysis-most-active-securities?index=value"
 NSE_ACTIVE_VOL_API = "https://www.nseindia.com/api/live-analysis-most-active-securities?index=volume"
+NSE_OI_SPURTS_API = "https://www.nseindia.com/api/live-analysis-oi-spurts-underlyings"
 NSE_SAST_API = "https://www.nseindia.com/api/corporate-sast-reg29"
 
 BSE_HOME_DEALS_API = "https://api.bseindia.com/BseIndiaAPI/api/HomeBulkblockDealNew/w?scripcode="
@@ -120,6 +122,7 @@ class MarketDataEngine:
         self._snapshot_at: float = 0.0
         self._cmp_cache: dict[str, tuple[float, dict[str, Any]]] = {}
         self._history_cache: dict[str, tuple[float, list[dict[str, Any]]]] = {}
+        self._accumulation = AccumulationAnalyzer()
 
     def _get_session(self, warm_nse: bool = False) -> cffi_requests.Session:
         with self._lock:
@@ -430,6 +433,28 @@ class MarketDataEngine:
         out.sort(key=lambda x: x["turnover_cr"], reverse=True)
         return out
 
+    def _fetch_oi_spurts(self) -> list[dict[str, Any]]:
+        try:
+            payload = self._nse_get_json(NSE_OI_SPURTS_API)
+            out = []
+            for r in (payload.get("data") or [])[:40]:
+                sym = str(r.get("symbol") or "").strip().upper()
+                if not sym:
+                    continue
+                out.append(
+                    {
+                        "symbol": sym,
+                        "latest_oi": _to_int(r.get("latestOI")),
+                        "change_oi": _to_int(r.get("changeInOI")),
+                        "avg_oi_chg_pct": round(_to_float(r.get("avgInOI")), 2),
+                        "volume": _to_int(r.get("volume")),
+                        "underlying": round(_to_float(r.get("underlyingValue")), 2),
+                    }
+                )
+            return out
+        except Exception:
+            return []
+
     def _fetch_sast_filings(self) -> list[dict[str, Any]]:
         try:
             payload = self._nse_get_json(NSE_SAST_API)
@@ -631,6 +656,7 @@ class MarketDataEngine:
         fii_dii = self._fetch_fii_dii()
         vol_shockers, vol_ts = self._fetch_volume_shockers()
         most_active = self._fetch_most_active()
+        oi_spurts = self._fetch_oi_spurts()
         sast_filings = self._fetch_sast_filings()
         weekly_highlights = self._fetch_moneycontrol_highlights()
 
@@ -691,12 +717,22 @@ class MarketDataEngine:
 
         consensus = build_stock_consensus(aggregated_deals)
         directional_deals = [d for d in aggregated_deals if not d["is_roundtrip_churn"]]
+        accumulation = self._accumulation.analyze(
+            session=self._get_session(warm_nse=True),
+            directional_deals=directional_deals,
+            live_block_deals=live_block_deals,
+            volume_shockers=vol_shockers,
+            oi_spurts=oi_spurts,
+            is_live=mkt["is_live"],
+        )
 
         buy_total_cr = round(sum(d["value_cr"] for d in directional_deals if d["side"] == "BUY"), 2)
         sell_total_cr = round(sum(d["value_cr"] for d in directional_deals if d["side"] == "SELL"), 2)
         block_count = sum(1 for d in directional_deals if d["deal_type"] == "BLOCK")
         bulk_count = sum(1 for d in directional_deals if d["deal_type"] == "BULK")
         churn_filtered_count = len(aggregated_deals) - len(directional_deals)
+        acc_picks = accumulation.get("picks") or []
+        prime_buy_count = sum(1 for p in acc_picks if p["stage_code"] in ("PRIME_BUY", "STEALTH"))
 
         snapshot = {
             "fetched_at": datetime.now(IST).strftime("%d %b %Y, %H:%M:%S IST"),
@@ -718,6 +754,8 @@ class MarketDataEngine:
                 "raw_count": len(enriched_raw),
                 "churn_filtered_count": churn_filtered_count,
                 "volume_shocker_count": len(vol_shockers),
+                "accumulation_count": len(acc_picks),
+                "prime_buy_count": prime_buy_count,
             },
             "fii_dii": fii_dii,
             "live_block_deals": live_block_deals,
@@ -725,6 +763,8 @@ class MarketDataEngine:
             "all_aggregated_deals": aggregated_deals,
             "raw_deals": enriched_raw,
             "consensus": consensus,
+            "accumulation": accumulation,
+            "oi_spurts": oi_spurts,
             "volume_shockers": vol_shockers,
             "volume_timestamp": vol_ts,
             "most_active": most_active,

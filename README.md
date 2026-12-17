@@ -1,26 +1,22 @@
-# InstiFlow India · 24/7 Institutional Flow & Price Alert Terminal
+# InstiFlow India · 24/7 Institutional Flow & Accumulation Terminal
 
-A real-time Indian equity market (NSE & BSE) institutional watcher, mobile-friendly PWA dashboard, and multi-channel price alert engine — runs **both locally on Windows** and **24/7 in the cloud via GitHub Actions + GitHub Pages** even when your PC is completely turned off.
+A live Indian equity market (NSE & BSE) institutional watcher, **Accumulation Buy-Candidate Screener**, mobile PWA dashboard, and multi-channel price alert terminal.
 
-## Key Capabilities
-- **Live NSE & BSE Institutional Deals:** Official **Block Deals**, **Bulk Deals**, and **Short Deals** (`snapshot-capital-market-largedeal` + `nsearchives` CSV fallback + BSE `HomeBulkblockDealNew` + weekly institutional highlights + SEBI **SAST Reg 29**).
-- **HFT / Prop-Desk Churn Filter:** Pairs same-day `(Symbol, Client)` buys & sells to isolate genuine directional institutional accumulation/distribution from intraday HFT round-trips.
-- **Entity Classification:** Classifies `FPI / Global Fund`, `Domestic MF / Ins`, `PE / VC / AIF`, `Marquee Investor`, `Corp / HNI / Desk`, and `HFT / Prop / Arb`.
-- **Execution Price vs Current CMP:** Displays **Deal Price (₹)** alongside live **CMP (₹)**, **% Spread vs Deal Price**, and a 1-month daily chart with deal price lines overlaid.
-- **Intraday Heavy Volume Shockers:** Tracks NSE `live-analysis-volume-gainers` (`3x–15x+` volume spikes) and Most Active stocks by ₹ turnover during market hours (`09:15–15:30 IST`).
-- **Mobile PWA + 24/7 Alerts:** Installable on iOS/Android home screens (`Add to Home Screen`) and sends alerts via **Gmail SMTP**, **Telegram Bot**, **ntfy.sh Mobile Push**, **Discord/Slack Webhook**, or **Windows Toast** (locally).
+## Features
+- **🎯 Institutional Accumulation Analyzer (`backend/accumulation.py`):** Scans 1,200+ liquid NSE `EQ` stocks across the last 5 NSE Bhavcopy files (`DELIV_PER`, `DELIV_QTY`, turnover), combines them with 3-month `yfinance` technicals (`EMA20`, `EMA50`, `RSI14`, 20D Up/Down Volume Ratio, OBV slope), F&O Open Interest spurts (`live-analysis-oi-spurts-underlyings`), live intraday Volume Shockers, and institutional Bulk/Block deals to score (`0–100`) and classify stocks into `PRIME BUY ZONE`, `INSTI BUY ZONE`, `STEALTH ACCUMULATION`, `ACCUMULATING`, or `EXTENDED (WAIT PULLBACK)` with reference buy zones and invalidation levels.
+- **⚡ Live NSE & BSE Block Windows + Volume Shockers:** Real-time same-day block prints (`nseindia.com/api/block-deal` and BSE `HomeBulkblockDealNew/w`), intraday `live-analysis-volume-gainers`, and Most Active stocks by ₹ turnover.
+- **EOD Named Client Bulk & Block Deals:** Filters out intraday HFT/prop round-trips to isolate genuine directional FPI/MF/PE/Marquee buying and selling with execution prices vs CMP.
 
-## 24/7 Cloud Setup (Works with PC Completely Off)
-GitHub Actions (`.github/workflows/instiflow-watcher.yml`) runs Mon–Fri every 15 minutes during IST market hours (`08:30–16:29 IST`) and every 20 minutes during EOD disclosure hours (`17:30–21:29 IST`), refreshing the mobile dashboard (`docs/`) and dispatching alerts for newly detected trades.
+## Running Live 24/7 (Even With PC Completely Off)
 
-Add any of these **GitHub Repository Secrets** (`Settings → Secrets and variables → Actions`):
-1. **Email Alerts:** `GMAIL_SENDER`, `GMAIL_APP_PASSWORD`, and optionally `RECIPIENT_EMAIL`
-2. **Mobile Instant Push (Zero-Bot Setup via [ntfy](https://ntfy.sh)):** `NTFY_TOPIC` (install the free `ntfy` iOS/Android app and subscribe to your private topic)
-3. **Telegram Alerts:** `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`
-4. **Webhook Alerts:** `WEBHOOK_URL`
-
-## Local Desktop Mode
-```powershell
-python run.py
-```
-Open `http://127.0.0.1:8055` (API docs at `http://127.0.0.1:8055/docs`). One-shot CLI check: `python run.py --check`.
+1. **GitHub Pages Mobile PWA + Instant `raw.githubusercontent.com` Sync:**
+   - Open `https://gg2912gg.github.io/instiflow-india/` on mobile (supports *Add to Home Screen*).
+   - Paste a fine-grained GitHub Token (`Actions: Read & Write` on `gg2912gg/instiflow-india`) inside **⚙ Rules & Alerts** to enable **1-Tap Live Scan Now** directly from your phone.
+   - To guarantee reliable 10-minute automated scans all day Mon–Fri (bypassing GitHub's daytime `schedule:` cron delays), paste [scripts/google_apps_script_trigger.js](scripts/google_apps_script_trigger.js) into `https://script.google.com` with a 10-minute time trigger.
+2. **Always-Live Python Web Server (`Dockerfile` + `render.yaml`):**
+   - Deploy `gg2912gg/instiflow-india` directly to **Render.com** (Blueprint / Docker) or **Hugging Face Spaces (Docker)** to run `uvicorn backend.main:app` live 24/7 with zero static lag.
+3. **Local Desktop Live Server:**
+   ```powershell
+   python run.py
+   ```
+   Opens `http://127.0.0.1:8055` with automatic 90s live polling and Windows Toast alerts.

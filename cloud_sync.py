@@ -42,6 +42,8 @@ def _build_charts_bundle(engine: MarketDataEngine, snapshot: dict[str, Any]) -> 
         prev_charts = {}
 
     symbols: list[str] = []
+    for p in ((snapshot.get("accumulation") or {}).get("picks") or [])[:25]:
+        symbols.append(p["symbol"])
     for b in snapshot.get("live_block_deals") or []:
         symbols.append(b["symbol"])
     for d in snapshot.get("directional_deals") or []:
@@ -51,7 +53,7 @@ def _build_charts_bundle(engine: MarketDataEngine, snapshot: dict[str, Any]) -> 
     for item in (snapshot.get("weekly_highlights") or {}).get("top_deals", []):
         symbols.append(item["symbol"])
 
-    unique_syms = list(dict.fromkeys(symbols))[:35]
+    unique_syms = list(dict.fromkeys(symbols))[:55]
     charts: dict[str, list[dict[str, Any]]] = {}
     for sym in unique_syms:
         hist = engine.get_stock_history(sym).get("candles") or []

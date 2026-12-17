@@ -109,7 +109,10 @@
       <div class="panel main-panel">
         <div class="panel-header">
           <div class="tabs" id="mainTabs">
-            <button class="tab active" data-tab="today">
+            <button class="tab active" data-tab="accumulation">
+              🎯 Accumulation Picks <span class="tab-count" id="cntAccum">0</span>
+            </button>
+            <button class="tab" data-tab="today">
               ⚡ Today Live <span class="tab-count" id="cntToday">0</span>
             </button>
             <button class="tab" data-tab="directional">
@@ -320,11 +323,15 @@
             </label>
             <label class="field">
               <span>ntfy.sh Topic <small id="secNtfyStatus" class="sec-badge"></small></span>
-              <input type="password" id="cfgNtfyTopic" placeholder="Private topic name (e.g. mukund-instiflow-9x)" />
+              <input type="password" id="cfgNtfyTopic" placeholder="Private topic name (e.g. instiflow-alerts-9x)" />
             </label>
             <label class="field">
               <span>Webhook URL <small id="secWebhookStatus" class="sec-badge"></small></span>
               <input type="password" id="cfgWebhookUrl" placeholder="https://discord.com/api/webhooks/..." />
+            </label>
+            <label class="field full">
+              <span>Mobile 1-Tap Live Scan Token (Optional GitHub PAT · stored only in this browser) <small id="secGhPatStatus" class="sec-badge"></small></span>
+              <input type="password" id="cfgGhPat" placeholder="Fine-grained PAT with Actions: Read/Write on gg2912gg/instiflow-india" />
             </label>
           </div>
           <div id="cloudNoticeBox" class="cloud-notice hidden"></div>

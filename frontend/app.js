@@ -7,8 +7,10 @@ const state = {
   config: null,
   chartsCache: null,
   cloudMode: false,
+  cloudDataBase: "./data",
   mobileView: "feeds",
-  activeTab: "today",
+  activeTab: "accumulation",
+  accumStage: "ALL",
   railFilter: "ALL",
   search: "",
   side: "ALL",
@@ -23,6 +25,8 @@ const state = {
 
 const STORAGE_WL_KEY = "instiflow_mobile_watchlist_v1";
 const STORAGE_READ_KEY = "instiflow_mobile_read_v1";
+const STORAGE_PAT_KEY = "instiflow_gh_pat_v1";
+const RAW_CLOUD_BASE = "https://raw.githubusercontent.com/gg2912gg/instiflow-india/main/docs/data";
 
 function loadLocalWatchlist() {
   try {
@@ -140,7 +144,7 @@ function renderHeaderAndKpis() {
   document.getElementById("asOnDate").textContent = snap.as_on_date || "Latest";
   if (state.cloudMode) {
     document.getElementById("nextScanText").textContent = snap.fetched_at ? `Synced ${snap.fetched_at}` : "Cloud Sync";
-    document.getElementById("scanNowBtn").innerHTML = `<span class="btn-icon">↻</span> Refresh Cloud`;
+    document.getElementById("scanNowBtn").innerHTML = `<span class="btn-icon">↻</span> ${localStorage.getItem(STORAGE_PAT_KEY) ? "Live Scan Now" : "Refresh Cloud"}`;
   }
 
   // FII / DII macro badges
@@ -185,6 +189,8 @@ function renderHeaderAndKpis() {
     : "No alerts triggered yet";
 
   // Tab counts
+  const accPicks = (snap.accumulation && snap.accumulation.picks) || [];
+  document.getElementById("cntAccum").textContent = accPicks.length;
   const todayCnt = (snap.live_block_deals || []).length + (snap.volume_shockers || []).length;
   document.getElementById("cntToday").textContent = todayCnt;
   document.getElementById("cntDirectional").textContent = (snap.directional_deals || []).length;
@@ -481,6 +487,97 @@ function renderWeeklyAndSast() {
     </table>`;
 }
 
+function renderAccumulationTab() {
+  const acc = state.snapshot?.accumulation || {};
+  const picks = acc.picks || [];
+  const bhavDates = acc.bhav_dates || [];
+  const q = state.search.trim().toLowerCase();
+  const wl = new Set((state.config && state.config.watchlist) || []);
+
+  const filtered = picks.filter((p) => {
+    if (q && !`${p.symbol} ${p.stage} ${(p.reasons || []).join(" ")} ${(p.inst_deals || []).join(" ")}`.toLowerCase().includes(q)) return false;
+    if (state.entity === "WATCHLIST" && !wl.has(p.symbol)) return false;
+    if (state.accumStage === "PRIME_BUY" && p.stage_code !== "PRIME_BUY") return false;
+    if (state.accumStage === "STEALTH" && p.stage_code !== "STEALTH") return false;
+    if (state.accumStage === "CATALYST" && !(p.inst_deals && p.inst_deals.length) && !(p.reasons || []).some((r) => r.includes("Live Vol") || r.includes("F&O OI"))) return false;
+    return true;
+  });
+
+  const stageBadgeClass = (code) => {
+    if (code === "PRIME_BUY") return "stage-prime";
+    if (code === "STEALTH") return "stage-stealth";
+    if (code === "EXTENDED") return "stage-extended";
+    return "stage-watch";
+  };
+
+  const scoreClass = (sc) => (sc >= 68 ? "score-high" : sc >= 55 ? "score-mid" : "score-low");
+
+  const rows = filtered
+    .map((p) => {
+      const starred = wl.has(p.symbol);
+      const chips = (p.reasons || []).map((r) => `<span class="reason-chip">${esc(r)}</span>`).join("");
+      const instLine = (p.inst_deals || []).length
+        ? `<div class="muted-txt" style="color:#c4b5fd;margin-top:3px;">${esc(p.inst_deals[0])}</div>`
+        : "";
+      return `<tr data-symbol="${esc(p.symbol)}">
+        <td>
+          <div class="sym-cell">
+            <button class="star-btn ${starred ? "starred" : ""}" data-star="${esc(p.symbol)}" title="Toggle priority watchlist">${starred ? "★" : "☆"}</button>
+            <span class="score-pill ${scoreClass(p.score)}">${p.score}</span>
+            <div>
+              <div class="sym-name">${esc(p.symbol)}</div>
+              <span class="badge ${stageBadgeClass(p.stage_code)}">${esc(p.stage)}</span>
+            </div>
+          </div>
+        </td>
+        <td class="num">
+          <div style="font-weight:700;color:#f8fafc;">${fmtINR(p.cmp)}</div>
+          <div class="${p.chg_1d_pct >= 0 ? "pos-txt" : "neg-txt"}" style="font-size:11px;">1D ${p.chg_1d_pct >= 0 ? "+" : ""}${p.chg_1d_pct}% · 5D ${p.chg_5d_pct >= 0 ? "+" : ""}${p.chg_5d_pct}%</div>
+        </td>
+        <td class="num">
+          <div><strong style="color:#7dd3fc;">${p.latest_deliv_pct}%</strong> <span class="muted-txt">(5D avg ${p.avg_5d_deliv_pct}%)</span></div>
+          <div style="font-size:11px;color:#fcd34d;font-weight:600;">Surge ${p.deliv_surge_x}x · ${p.high_deliv_days}/5 high days</div>
+        </td>
+        <td>
+          <span class="buyzone-pill">${esc(p.buy_zone)}</span>
+          <div class="muted-txt" style="margin-top:3px;">Stop: ₹${Number(p.invalidation).toLocaleString("en-IN")} · RSI ${p.rsi14 ?? "—"}</div>
+        </td>
+        <td>
+          <div class="reason-list">${chips}</div>
+          ${instLine}
+        </td>
+      </tr>`;
+    })
+    .join("");
+
+  const latestBhav = bhavDates.length ? bhavDates[bhavDates.length - 1] : "—";
+  return `
+    <div class="accum-header-bar">
+      <div>
+        <div style="font-weight:700;color:#34d399;">🎯 Institutional Accumulation Watchlist (${acc.universe_scanned || 0} NSE EQ Stocks Analyzed · Bhavcopy through ${esc(latestBhav)} + Live Today)</div>
+        <div class="muted-txt">Scores combine 5-day NSE Delivery % &amp; Surge, 20D Up/Down Volume &amp; OBV, EMA20/50 trend, F&amp;O Long OI, and Bulk/Block buys. Click any row for 5-day delivery &amp; chart.</div>
+      </div>
+      <div class="accum-filters" id="accumStageFilters">
+        <button class="pill ${state.accumStage === "ALL" ? "active" : ""}" data-astage="ALL">All (${picks.length})</button>
+        <button class="pill ${state.accumStage === "PRIME_BUY" ? "active" : ""}" data-astage="PRIME_BUY">🟢 Prime Buy Zone</button>
+        <button class="pill ${state.accumStage === "STEALTH" ? "active" : ""}" data-astage="STEALTH">🕵️ Stealth 55%+ Deliv</button>
+        <button class="pill ${state.accumStage === "CATALYST" ? "active" : ""}" data-astage="CATALYST">🔥 Insti / Block / Vol</button>
+      </div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Score / Stock / Stage</th>
+          <th>CMP &amp; Trend</th>
+          <th>Delivery Conviction</th>
+          <th>Buy Zone &amp; Risk Level</th>
+          <th>Accumulation Signals</th>
+        </tr>
+      </thead>
+      <tbody>${rows || '<tr><td colspan="5" class="empty-state">No accumulation stocks match this filter.</td></tr>'}</tbody>
+    </table>`;
+}
+
 function renderActiveTab() {
   const wrap = document.getElementById("tableWrap");
   if (!state.snapshot) return;
@@ -488,7 +585,9 @@ function renderActiveTab() {
   const showFilterBar = state.activeTab !== "weekly";
   document.getElementById("filterBar").style.display = showFilterBar ? "flex" : "none";
 
-  if (state.activeTab === "today") {
+  if (state.activeTab === "accumulation") {
+    wrap.innerHTML = renderAccumulationTab();
+  } else if (state.activeTab === "today") {
     wrap.innerHTML = renderTodayLiveTab();
   } else if (state.activeTab === "directional") {
     const asOn = state.snapshot.as_on_date || "";
@@ -638,7 +737,7 @@ async function openStockModal(symbol) {
     if (state.cloudMode) {
       if (!state.chartsCache) {
         try {
-          state.chartsCache = await apiGet(`./data/charts.json?ts=${Date.now()}`);
+          state.chartsCache = await apiGet(`${state.cloudDataBase}/charts.json?ts=${Date.now()}`);
         } catch (_) {
           state.chartsCache = {};
         }
@@ -646,6 +745,7 @@ async function openStockModal(symbol) {
       const deals = (state.snapshot?.all_aggregated_deals || []).filter((d) => d.symbol === symbol);
       const liveBlocks = (state.snapshot?.live_block_deals || []).filter((b) => b.symbol === symbol);
       const volItem = (state.snapshot?.volume_shockers || []).find((v) => v.symbol === symbol);
+      const accItem = ((state.snapshot?.accumulation || {}).picks || []).find((p) => p.symbol === symbol);
       const wl = new Set((state.config && state.config.watchlist) || []);
       data = {
         symbol,
@@ -653,6 +753,7 @@ async function openStockModal(symbol) {
         deals,
         live_blocks: liveBlocks,
         volume_shocker: volItem || null,
+        accumulation: accItem || null,
         in_watchlist: wl.has(symbol),
       };
     } else {
@@ -691,7 +792,37 @@ async function openStockModal(symbol) {
       )
       .join("");
 
+    let accHtml = "";
+    if (data.accumulation) {
+      const a = data.accumulation;
+      const delivRows = (a.deliv_history || [])
+        .map(
+          (dh) => `<tr>
+            <td>${esc(dh.date)}</td>
+            <td class="num">${fmtINR(dh.close)}</td>
+            <td class="num ${dh.chg_pct >= 0 ? "pos-txt" : "neg-txt"}">${dh.chg_pct >= 0 ? "+" : ""}${dh.chg_pct}%</td>
+            <td class="num" style="color:#7dd3fc;font-weight:700;">${dh.deliv_pct}%</td>
+            <td class="num">${fmtQty(dh.deliv_qty)}</td>
+            <td class="val-cr">₹${Number(dh.turnover_cr).toFixed(2)} Cr</td>
+          </tr>`
+        )
+        .join("");
+      accHtml = `
+        <div class="verdict-card">
+          <div class="verdict-item"><div class="v-lbl">Accumulation Score</div><div class="v-val" style="color:#34d399;">${a.score}/100 · ${esc(a.stage)}</div></div>
+          <div class="verdict-item"><div class="v-lbl">Reference Buy Zone</div><div class="v-val" style="color:#6ee7b7;">${esc(a.buy_zone)}</div></div>
+          <div class="verdict-item"><div class="v-lbl">Invalidation / Stop</div><div class="v-val" style="color:#fb7185;">₹${Number(a.invalidation).toLocaleString("en-IN")}</div></div>
+          <div class="verdict-item"><div class="v-lbl">RSI(14) · Up/Dn Vol</div><div class="v-val">${a.rsi14 ?? "—"} · ${a.up_dn_vol_ratio ?? "—"}x</div></div>
+        </div>
+        <div style="font-weight:700;margin-bottom:6px;color:#34d399;">5-Day NSE Delivery Accumulation History</div>
+        <table style="margin-bottom:14px;">
+          <thead><tr><th>Date</th><th>Close</th><th>Chg %</th><th>Delivery %</th><th>Delivered Qty</th><th>Turnover</th></tr></thead>
+          <tbody>${delivRows}</tbody>
+        </table>`;
+    }
+
     body.innerHTML = `
+      ${accHtml}
       <div class="chart-box">${buildStockChartSvg(data.history, allDeals)}</div>
       <div style="font-weight:700;margin-bottom:8px;color:#38bdf8;">Institutional &amp; Large Deals on ${esc(symbol)}</div>
       <table>
@@ -733,14 +864,18 @@ function populateSettingsForm() {
   document.getElementById("secWebhookStatus").textContent = sec.webhook ? "Configured ✓" : "";
   document.getElementById("settingsSaveMsg").textContent = "";
 
+  const hasPat = !!localStorage.getItem(STORAGE_PAT_KEY);
+  document.getElementById("secGhPatStatus").textContent = hasPat ? "Saved in browser ✓" : "";
+  document.getElementById("cfgGhPat").value = "";
+
   const cloudNotice = document.getElementById("cloudNoticeBox");
   const submitBtn = document.querySelector("#settingsForm button[type='submit']");
   if (state.cloudMode) {
     cloudNotice.classList.remove("hidden");
     cloudNotice.innerHTML =
-      "<strong>☁ Running in 24/7 GitHub Cloud Mode:</strong> Threshold rules &amp; GitHub Secrets (<code>GMAIL_APP_PASSWORD</code>, <code>TELEGRAM_BOT_TOKEN</code>, <code>NTFY_TOPIC</code>) are managed in your GitHub repository Settings → Secrets and <code>cloud_state/config.json</code>. Watchlist stars you tap on mobile save locally in your browser.";
-    submitBtn.disabled = true;
-    submitBtn.textContent = "Managed in GitHub Cloud";
+      "<strong>☁ Running in 24/7 GitHub Cloud Mode:</strong> Threshold rules &amp; alert secrets are stored in your GitHub repo Settings → Secrets. To enable <strong>1-Tap Live Scan</strong> directly from your phone, paste a fine-grained GitHub Token (<code>Actions: Read &amp; Write</code> on <code>instiflow-india</code>) above and click Save.";
+    submitBtn.disabled = false;
+    submitBtn.textContent = "Save Mobile Token";
   } else {
     cloudNotice.classList.add("hidden");
     submitBtn.disabled = false;
@@ -781,10 +916,20 @@ function applyPayload(data, triggerNewFeedback = false) {
 
 async function loadCloudSnapshot(triggerNewFeedback = false) {
   const ts = Date.now();
-  const [snapshot, alerts, config] = await Promise.all([
-    apiGet(`./data/snapshot.json?ts=${ts}`),
-    apiGet(`./data/alerts.json?ts=${ts}`),
-    apiGet(`./data/config.json?ts=${ts}`).catch(() => ({
+  const [localSnap, rawSnap] = await Promise.all([
+    apiGet(`./data/snapshot.json?ts=${ts}`).catch(() => null),
+    apiGet(`${RAW_CLOUD_BASE}/snapshot.json?ts=${ts}`).catch(() => null),
+  ]);
+  const useRaw =
+    rawSnap && (!localSnap || Number(rawSnap.fetched_epoch || 0) >= Number(localSnap.fetched_epoch || 0));
+  const base = useRaw ? RAW_CLOUD_BASE : "./data";
+  state.cloudDataBase = base;
+  const snapshot = useRaw ? rawSnap : localSnap;
+  if (!snapshot) throw new Error("Unable to fetch cloud snapshot");
+
+  const [alerts, config] = await Promise.all([
+    apiGet(`${base}/alerts.json?ts=${ts}`),
+    apiGet(`${base}/config.json?ts=${ts}`).catch(() => ({
       min_value_cr: 10,
       exclude_churn: true,
       institutions_only: false,
@@ -792,6 +937,7 @@ async function loadCloudSnapshot(triggerNewFeedback = false) {
       channels: { dashboard: true },
     })),
   ]);
+  state.chartsCache = null;
   const localWl = loadLocalWatchlist();
   config.watchlist = Array.from(new Set([...(config.watchlist || []), ...localWl])).sort();
   const readIds = loadLocalReadIds();
@@ -805,6 +951,40 @@ async function loadCloudSnapshot(triggerNewFeedback = false) {
     },
     triggerNewFeedback
   );
+}
+
+async function triggerLiveCloudScan(btn) {
+  const pat = localStorage.getItem(STORAGE_PAT_KEY);
+  if (!pat) {
+    await loadCloudSnapshot(true);
+    return;
+  }
+  const hdrs = {
+    Authorization: `Bearer ${pat}`,
+    Accept: "application/vnd.github+json",
+    "Content-Type": "application/json",
+  };
+  const disp = await fetch(
+    "https://api.github.com/repos/gg2912gg/instiflow-india/actions/workflows/instiflow-watcher.yml/dispatches",
+    { method: "POST", headers: hdrs, body: JSON.stringify({ ref: "main" }) }
+  );
+  if (!disp.ok) {
+    await loadCloudSnapshot(true);
+    return;
+  }
+  const prevEpoch = Number(state.snapshot?.fetched_epoch || 0);
+  for (let i = 0; i < 18; i += 1) {
+    btn.textContent = `Live Scanning (${(i + 1) * 3}s)...`;
+    await new Promise((r) => setTimeout(r, 3000));
+    try {
+      const rawSnap = await apiGet(`${RAW_CLOUD_BASE}/snapshot.json?ts=${Date.now()}`);
+      if (Number(rawSnap?.fetched_epoch || 0) > prevEpoch) {
+        await loadCloudSnapshot(true);
+        return;
+      }
+    } catch (_) {}
+  }
+  await loadCloudSnapshot(true);
 }
 
 async function loadInitial() {
@@ -901,6 +1081,12 @@ document.getElementById("mobileViewBar").addEventListener("click", (e) => {
 });
 
 document.getElementById("tableWrap").addEventListener("click", async (e) => {
+  const astageBtn = e.target.closest("[data-astage]");
+  if (astageBtn) {
+    state.accumStage = astageBtn.dataset.astage;
+    renderActiveTab();
+    return;
+  }
   const starBtn = e.target.closest("[data-star]");
   if (starBtn) {
     e.stopPropagation();
@@ -931,17 +1117,19 @@ document.getElementById("modalWatchBtn").addEventListener("click", async () => {
 document.getElementById("scanNowBtn").addEventListener("click", async () => {
   const btn = document.getElementById("scanNowBtn");
   btn.disabled = true;
-  btn.textContent = state.cloudMode ? "Refreshing..." : "Scanning...";
+  btn.textContent = state.cloudMode ? "Live Syncing..." : "Scanning...";
   try {
     if (state.cloudMode) {
-      await loadCloudSnapshot(true);
+      await triggerLiveCloudScan(btn);
     } else {
       const data = await apiPost("/api/scan");
       applyPayload(data, true);
     }
   } finally {
     btn.disabled = false;
-    btn.innerHTML = state.cloudMode ? `<span class="btn-icon">↻</span> Refresh Cloud` : `<span class="btn-icon">↻</span> Scan Now`;
+    btn.innerHTML = state.cloudMode
+      ? `<span class="btn-icon">↻</span> ${localStorage.getItem(STORAGE_PAT_KEY) ? "Live Scan Now" : "Refresh Cloud"}`
+      : `<span class="btn-icon">↻</span> Scan Now`;
   }
 });
 
@@ -1069,6 +1257,16 @@ document.querySelectorAll("[data-close]").forEach((el) => {
 
 document.getElementById("settingsForm").addEventListener("submit", async (e) => {
   e.preventDefault();
+  const ghPat = document.getElementById("cfgGhPat").value.trim();
+  if (ghPat) {
+    localStorage.setItem(STORAGE_PAT_KEY, ghPat);
+  }
+  if (state.cloudMode) {
+    document.getElementById("settingsSaveMsg").textContent = ghPat ? "Mobile Live Token saved ✓" : "Nothing changed";
+    renderHeaderAndKpis();
+    setTimeout(() => document.getElementById("settingsModal").classList.add("hidden"), 550);
+    return;
+  }
   const payload = {
     min_value_cr: Number(document.getElementById("cfgMinVal").value || 10),
     poll_interval_sec: Number(document.getElementById("cfgPollSec").value || 90),
