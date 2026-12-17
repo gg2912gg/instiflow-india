@@ -722,6 +722,82 @@ tbody td {
   line-height: 1.45;
 }
 
+/* Accumulation Picks Styles */
+.accum-header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  background: rgba(16, 185, 129, 0.06);
+  border-bottom: 1px solid var(--border);
+}
+.accum-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.score-pill {
+  display: inline-grid;
+  place-items: center;
+  min-width: 36px;
+  padding: 3px 7px;
+  border-radius: 6px;
+  font-family: var(--mono);
+  font-weight: 800;
+  font-size: 12px;
+}
+.score-high { background: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.45); }
+.score-mid { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.4); }
+.score-low { background: var(--surface-3); color: var(--muted); border: 1px solid var(--border); }
+
+.stage-prime { background: var(--buy-soft); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.4); }
+.stage-stealth { background: var(--purple-soft); color: #c4b5fd; border: 1px solid rgba(167, 139, 250, 0.4); }
+.stage-watch { background: var(--cyan-soft); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.35); }
+.stage-extended { background: var(--amber-soft); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.45); }
+
+.buyzone-pill {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #6ee7b7;
+  white-space: nowrap;
+}
+
+.reason-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  max-width: 310px;
+}
+.reason-chip {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: #cbd5e1;
+  white-space: nowrap;
+}
+.verdict-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+.verdict-item .v-lbl { font-size: 10px; color: var(--muted); text-transform: uppercase; }
+.verdict-item .v-val { font-size: 13px; font-weight: 700; margin-top: 2px; }
+
 .mobile-view-bar {
   display: none;
   gap: 8px;
