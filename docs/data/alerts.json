@@ -1,6 +1,31 @@
 {
   "alerts": [
     {
+      "alert_id": "VOL:18-Dec-2026:LENSKART:BUY",
+      "category": "VOLUME_SPIKE",
+      "exchange": "NSE",
+      "symbol": "LENSKART",
+      "company_name": "Lenskart Solutions Limited",
+      "side": "BUY",
+      "price": 728.15,
+      "cmp": 728.15,
+      "spread_vs_deal_pct": 0.0,
+      "qty": 26432000,
+      "value_cr": 1002.55,
+      "deal_date": "18-Dec-2026",
+      "client_name": "Intraday Volume 5.2x 1W Avg",
+      "entity_label": "Intraday Footprint",
+      "is_institution": false,
+      "in_watchlist": false,
+      "headline": "NSE VOLUME SPIKE (5.2x) BUY: LENSKART @ Rs 728.15 (+0.09%) | Turnover Rs 1,002.55 Cr",
+      "triggered_at": "18 Dec, 23:10:29 IST",
+      "triggered_epoch": 1797615629.0857203,
+      "read": false,
+      "deliveries": {
+        "dashboard": "OK"
+      }
+    },
+    {
       "alert_id": "VOL:18-Dec-2026:ITDC:BUY",
       "category": "VOLUME_SPIKE",
       "exchange": "NSE",
@@ -3724,33 +3749,8 @@
       "deliveries": {
         "dashboard": "OK"
       }
-    },
-    {
-      "alert_id": "DEAL:NSE:BLOCK:14-Dec-2026:POONAWALLA:BUY:SAGEONE-FLAGSHIP GROWTH OE FUND",
-      "category": "BLOCK_DEAL",
-      "exchange": "NSE",
-      "symbol": "POONAWALLA",
-      "company_name": "Poonawalla Fincorp Ltd",
-      "side": "BUY",
-      "price": 505.0,
-      "cmp": 508.1,
-      "spread_vs_deal_pct": 0.61,
-      "qty": 594059,
-      "value_cr": 30.0,
-      "deal_date": "14-Dec-2026",
-      "client_name": "SAGEONE-FLAGSHIP GROWTH OE FUND",
-      "entity_label": "PE / VC / AIF",
-      "is_institution": true,
-      "in_watchlist": false,
-      "headline": "NSE BLOCK BUY: POONAWALLA @ Rs 505.00 | 5.94L qty (Rs 30.00 Cr) — SAGEONE-FLAGSHIP GROWTH OE FUND",
-      "triggered_at": "15 Dec, 07:03:05 IST",
-      "triggered_epoch": 1797298385.3066127,
-      "read": false,
-      "deliveries": {
-        "dashboard": "OK"
-      }
     }
   ],
-  "unread_count": 164,
-  "total_count": 164
+  "unread_count": 165,
+  "total_count": 165
 }
