@@ -1,6 +1,6 @@
 {
-  "fetched_at": "22 Dec 2026, 01:27:04 IST",
-  "fetched_epoch": 1797883024.0762105,
+  "fetched_at": "22 Dec 2026, 02:31:04 IST",
+  "fetched_epoch": 1797886864.0377905,
   "as_on_date": "21-Dec-2026",
   "live_date": "22-Dec-2026",
   "live_block_timestamp": "-",
@@ -8,8 +8,8 @@
     "phase": "CLOSED",
     "label": "After Hours · Latest Session Data",
     "is_live": false,
-    "ist_time": "22 Dec 2026, 01:26:47 IST",
-    "ist_iso": "2026-12-22T01:26:47.886860+05:30"
+    "ist_time": "22 Dec 2026, 02:30:48 IST",
+    "ist_iso": "2026-12-22T02:30:48.833146+05:30"
   },
   "errors": [],
   "summary": {
@@ -795,9 +795,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 53.55,
-      "cmp_change_pct": -0.41,
-      "spread_vs_deal_pct": 0.09
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:21-Dec-2026:JSIPL:BUY:NEOMILE GROWTH FUND - SERIES I",
@@ -2201,9 +2201,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 53.55,
-      "cmp_change_pct": -0.41,
-      "spread_vs_deal_pct": 0.09
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:21-Dec-2026:JSIPL:BUY:NEOMILE GROWTH FUND - SERIES I",
@@ -4093,9 +4093,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 53.55,
-      "cmp_change_pct": -0.41,
-      "spread_vs_deal_pct": 0.09
+      "cmp": null,
+      "cmp_change_pct": null,
+      "spread_vs_deal_pct": null
     },
     {
       "id": "NSE:BULK:21-Dec-2026:GUJVICTORY:BUY:HRTI PRIVATE LIMITED:590520",
@@ -6621,8 +6621,8 @@
       "total_cr": 5.48,
       "avg_buy_price": 53.5,
       "avg_sell_price": null,
-      "cmp": 53.55,
-      "pct_change": -0.41,
+      "cmp": null,
+      "pct_change": null,
       "buyer_count": 1,
       "seller_count": 0,
       "buyers": [
