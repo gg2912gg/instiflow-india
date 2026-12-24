@@ -1,15 +1,15 @@
 {
-  "fetched_at": "24 Dec 2026, 22:52:05 IST",
-  "fetched_epoch": 1798132925.7139404,
+  "fetched_at": "25 Dec 2026, 00:10:35 IST",
+  "fetched_epoch": 1798137635.5104666,
   "as_on_date": "24-Dec-2026",
-  "live_date": "24-Dec-2026",
+  "live_date": "25-Dec-2026",
   "live_block_timestamp": "24-Dec-2026 14:07:12",
   "market_status": {
     "phase": "CLOSED",
     "label": "After Hours · Latest Session Data",
     "is_live": false,
-    "ist_time": "24 Dec 2026, 22:51:54 IST",
-    "ist_iso": "2026-12-24T22:51:54.552734+05:30"
+    "ist_time": "25 Dec 2026, 00:10:22 IST",
+    "ist_iso": "2026-12-25T00:10:22.744426+05:30"
   },
   "errors": [],
   "summary": {
@@ -25,7 +25,7 @@
     "churn_filtered_count": 66,
     "volume_shocker_count": 25,
     "accumulation_count": 30,
-    "prime_buy_count": 24
+    "prime_buy_count": 25
   },
   "fii_dii": [
     {
@@ -60,9 +60,9 @@
       "value_cr": 524.8,
       "side_hint": "SELL",
       "note": "BSE Session 1 Block Window Print (Scrip 544889)",
-      "cmp": 1817.9,
-      "cmp_change_pct": 7.61,
-      "spread_vs_deal_pct": 10.85
+      "cmp": 1689.3,
+      "cmp_change_pct": -0.74,
+      "spread_vs_deal_pct": 3.01
     },
     {
       "id": "NSE:BLOCK_WINDOW:24-Dec-2026:Session 2:DIVISLAB:68025:12888.0",
@@ -79,9 +79,9 @@
       "value_cr": 87.67,
       "side_hint": "BUY",
       "note": "NSE Session 2 Block Window Print (client disclosed EOD)",
-      "cmp": 12929.0,
-      "cmp_change_pct": 0.33,
-      "spread_vs_deal_pct": 0.32
+      "cmp": 12887.0,
+      "cmp_change_pct": -0.29,
+      "spread_vs_deal_pct": -0.01
     },
     {
       "id": "NSE:BLOCK_WINDOW:24-Dec-2026:Session 2:ZOTA:489571:1371.6",
@@ -98,9 +98,9 @@
       "value_cr": 67.15,
       "side_hint": "BUY",
       "note": "NSE Session 2 Block Window Print (client disclosed EOD)",
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BLOCK_WINDOW:24-Dec-2026:Session 2:TITAN:108905:4802.9",
@@ -117,9 +117,9 @@
       "value_cr": 52.31,
       "side_hint": "SELL",
       "note": "NSE Session 2 Block Window Print (client disclosed EOD)",
-      "cmp": 4776.0,
-      "cmp_change_pct": -1.42,
-      "spread_vs_deal_pct": -0.56
+      "cmp": 4845.0,
+      "cmp_change_pct": 0.94,
+      "spread_vs_deal_pct": 0.88
     },
     {
       "id": "NSE:BLOCK_WINDOW:24-Dec-2026:Session 2:RELIANCE:337692:1225.2",
@@ -136,9 +136,9 @@
       "value_cr": 41.37,
       "side_hint": "SELL",
       "note": "NSE Session 2 Block Window Print (client disclosed EOD)",
-      "cmp": 1228.8,
-      "cmp_change_pct": -0.5,
-      "spread_vs_deal_pct": 0.29
+      "cmp": 1235.0,
+      "cmp_change_pct": 0.0,
+      "spread_vs_deal_pct": 0.8
     },
     {
       "id": "NSE:BLOCK_WINDOW:24-Dec-2026:Session 2:M&MFIN:1273502:254.05",
@@ -155,9 +155,9 @@
       "value_cr": 32.35,
       "side_hint": "SELL",
       "note": "NSE Session 2 Block Window Print (client disclosed EOD)",
-      "cmp": 255.3,
-      "cmp_change_pct": -0.82,
-      "spread_vs_deal_pct": 0.49
+      "cmp": 257.4,
+      "cmp_change_pct": 0.45,
+      "spread_vs_deal_pct": 1.32
     },
     {
       "id": "NSE:BLOCK_WINDOW:24-Dec-2026:Session 2:DMART:91382:3414.0",
@@ -174,9 +174,9 @@
       "value_cr": 31.2,
       "side_hint": "SELL",
       "note": "NSE Session 2 Block Window Print (client disclosed EOD)",
-      "cmp": 3430.0,
-      "cmp_change_pct": -1.04,
-      "spread_vs_deal_pct": 0.47
+      "cmp": 3466.0,
+      "cmp_change_pct": 0.2,
+      "spread_vs_deal_pct": 1.52
     }
   ],
   "directional_deals": [
@@ -202,9 +202,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 12929.0,
-      "cmp_change_pct": 0.33,
-      "spread_vs_deal_pct": 0.32
+      "cmp": 12887.0,
+      "cmp_change_pct": -0.29,
+      "spread_vs_deal_pct": -0.01
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:DIVISLAB:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -228,9 +228,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 12929.0,
-      "cmp_change_pct": 0.33,
-      "spread_vs_deal_pct": 0.32
+      "cmp": 12887.0,
+      "cmp_change_pct": -0.29,
+      "spread_vs_deal_pct": -0.01
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:ZOTA:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -254,9 +254,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:ZOTA:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -280,9 +280,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:TITAN:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -306,9 +306,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 4776.0,
-      "cmp_change_pct": -1.42,
-      "spread_vs_deal_pct": -0.56
+      "cmp": 4845.0,
+      "cmp_change_pct": 0.94,
+      "spread_vs_deal_pct": 0.88
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:TITAN:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -332,9 +332,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 4776.0,
-      "cmp_change_pct": -1.42,
-      "spread_vs_deal_pct": -0.56
+      "cmp": 4845.0,
+      "cmp_change_pct": 0.94,
+      "spread_vs_deal_pct": 0.88
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:RELIANCE:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -358,9 +358,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1228.8,
-      "cmp_change_pct": -0.5,
-      "spread_vs_deal_pct": 0.29
+      "cmp": 1235.0,
+      "cmp_change_pct": 0.0,
+      "spread_vs_deal_pct": 0.8
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:RELIANCE:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -384,9 +384,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1228.8,
-      "cmp_change_pct": -0.5,
-      "spread_vs_deal_pct": 0.29
+      "cmp": 1235.0,
+      "cmp_change_pct": 0.0,
+      "spread_vs_deal_pct": 0.8
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:M&MFIN:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -410,9 +410,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 255.3,
-      "cmp_change_pct": -0.82,
-      "spread_vs_deal_pct": 0.49
+      "cmp": 257.4,
+      "cmp_change_pct": 0.45,
+      "spread_vs_deal_pct": 1.32
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:M&MFIN:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -436,9 +436,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 255.3,
-      "cmp_change_pct": -0.82,
-      "spread_vs_deal_pct": 0.49
+      "cmp": 257.4,
+      "cmp_change_pct": 0.45,
+      "spread_vs_deal_pct": 1.32
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:DMART:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -462,9 +462,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 3430.0,
-      "cmp_change_pct": -1.04,
-      "spread_vs_deal_pct": 0.47
+      "cmp": 3466.0,
+      "cmp_change_pct": 0.2,
+      "spread_vs_deal_pct": 1.52
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:DMART:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -488,9 +488,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 3430.0,
-      "cmp_change_pct": -1.04,
-      "spread_vs_deal_pct": 0.47
+      "cmp": 3466.0,
+      "cmp_change_pct": 0.2,
+      "spread_vs_deal_pct": 1.52
     },
     {
       "id": "NSE:BULK:24-Dec-2026:TVSSCS:SELL:MAHOGANY SINGAPORE COMPANY PTE. LIMITED",
@@ -514,9 +514,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 107.38,
-      "cmp_change_pct": -6.36,
-      "spread_vs_deal_pct": 4.43
+      "cmp": 114.67,
+      "cmp_change_pct": 2.82,
+      "spread_vs_deal_pct": 11.52
     },
     {
       "id": "NSE:BULK:24-Dec-2026:ZOTA:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -540,9 +540,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BULK:24-Dec-2026:ZOTA:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -566,9 +566,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BULK:24-Dec-2026:TVSSCS:BUY:PELICAN PORTFOLIO SERVICES PRIVATE LIMITED",
@@ -592,9 +592,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 107.38,
-      "cmp_change_pct": -6.36,
-      "spread_vs_deal_pct": 3.44
+      "cmp": 114.67,
+      "cmp_change_pct": 2.82,
+      "spread_vs_deal_pct": 10.46
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SILLVERTON:BUY:FINQORA ENTERPRISES PRIVATE LIMITED",
@@ -644,9 +644,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.39
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.69
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:L7 HITECH PRIVATE LIMITED",
@@ -670,9 +670,9 @@
       "directional_ratio": 97.8,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.54
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.51
     },
     {
       "id": "NSE:BULK:24-Dec-2026:APPLCONTNR:SELL:RGSL INVESTMENT LVF 1",
@@ -800,9 +800,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 143.03,
-      "cmp_change_pct": 6.47,
-      "spread_vs_deal_pct": 1.93
+      "cmp": 134.34,
+      "cmp_change_pct": -16.21,
+      "spread_vs_deal_pct": -4.26
     },
     {
       "id": "NSE:BULK:24-Dec-2026:HARITIND:BUY:ZEAL GLOBAL OPPORTUNITIES FUND",
@@ -852,9 +852,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 120.2,
-      "cmp_change_pct": -0.9,
-      "spread_vs_deal_pct": 0.1
+      "cmp": 121.29,
+      "cmp_change_pct": -2.61,
+      "spread_vs_deal_pct": 1.01
     },
     {
       "id": "NSE:BULK:24-Dec-2026:UJINPHARMA:BUY:SANJAY POPATLAL JAIN",
@@ -930,9 +930,9 @@
       "directional_ratio": 78.6,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 177.77,
-      "cmp_change_pct": -1.53,
-      "spread_vs_deal_pct": 1.96
+      "cmp": 180.54,
+      "cmp_change_pct": -0.96,
+      "spread_vs_deal_pct": 3.54
     },
     {
       "id": "NSE:BULK:24-Dec-2026:HARITIND:BUY:GENZ INVESTMENT ADVISORS PRIVATE LIMITED",
@@ -982,9 +982,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": 0.03
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 23.44
     },
     {
       "id": "NSE:BULK:24-Dec-2026:UJINPHARMA:BUY:GLOBAL MERCANTILE PRIVATE LIMITED",
@@ -1060,9 +1060,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": -0.14
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 10.88
     },
     {
       "id": "NSE:BULK:24-Dec-2026:VASCONEQ:BUY:NAVRATRI SHARE TRADING PRIVATE LIMITED",
@@ -1086,9 +1086,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 32.5,
-      "cmp_change_pct": 7.47,
-      "spread_vs_deal_pct": 0.28
+      "cmp": 30.24,
+      "cmp_change_pct": 0.27,
+      "spread_vs_deal_pct": -6.7
     },
     {
       "id": "NSE:BULK:24-Dec-2026:HARITIND:BUY:M7 GLOBAL FUND PCC - CELL DEWCAP FUND",
@@ -1138,9 +1138,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 3.42
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 10.69
     },
     {
       "id": "NSE:BULK:24-Dec-2026:HARITIND:BUY:BARRACKS RETAIL INDIA PRIVATE LIMITED",
@@ -1268,9 +1268,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 7.27,
-      "cmp_change_pct": 0.55,
-      "spread_vs_deal_pct": -0.95
+      "cmp": 7.23,
+      "cmp_change_pct": -14.23,
+      "spread_vs_deal_pct": -1.5
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SFABTECH:BUY:AMIT RAJENDRA PRASAD AGARWAL",
@@ -1346,9 +1346,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 68.08,
-      "cmp_change_pct": 4.0,
-      "spread_vs_deal_pct": -0.03
+      "cmp": 65.46,
+      "cmp_change_pct": -0.79,
+      "spread_vs_deal_pct": -3.88
     },
     {
       "id": "NSE:BULK:24-Dec-2026:FWSTC:BUY:ROBUST KNIGHTS FUND PCC-CELL 1",
@@ -1502,9 +1502,9 @@
       "directional_ratio": 76.3,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 15.71,
-      "cmp_change_pct": 7.9,
-      "spread_vs_deal_pct": 0.71
+      "cmp": 14.56,
+      "cmp_change_pct": 0.14,
+      "spread_vs_deal_pct": -6.67
     }
   ],
   "all_aggregated_deals": [
@@ -1530,9 +1530,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 12929.0,
-      "cmp_change_pct": 0.33,
-      "spread_vs_deal_pct": 0.32
+      "cmp": 12887.0,
+      "cmp_change_pct": -0.29,
+      "spread_vs_deal_pct": -0.01
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:DIVISLAB:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -1556,9 +1556,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 12929.0,
-      "cmp_change_pct": 0.33,
-      "spread_vs_deal_pct": 0.32
+      "cmp": 12887.0,
+      "cmp_change_pct": -0.29,
+      "spread_vs_deal_pct": -0.01
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:ZOTA:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -1582,9 +1582,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:ZOTA:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -1608,9 +1608,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:TITAN:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -1634,9 +1634,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 4776.0,
-      "cmp_change_pct": -1.42,
-      "spread_vs_deal_pct": -0.56
+      "cmp": 4845.0,
+      "cmp_change_pct": 0.94,
+      "spread_vs_deal_pct": 0.88
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:TITAN:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -1660,9 +1660,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 4776.0,
-      "cmp_change_pct": -1.42,
-      "spread_vs_deal_pct": -0.56
+      "cmp": 4845.0,
+      "cmp_change_pct": 0.94,
+      "spread_vs_deal_pct": 0.88
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:RELIANCE:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -1686,9 +1686,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1228.8,
-      "cmp_change_pct": -0.5,
-      "spread_vs_deal_pct": 0.29
+      "cmp": 1235.0,
+      "cmp_change_pct": 0.0,
+      "spread_vs_deal_pct": 0.8
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:RELIANCE:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -1712,9 +1712,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1228.8,
-      "cmp_change_pct": -0.5,
-      "spread_vs_deal_pct": 0.29
+      "cmp": 1235.0,
+      "cmp_change_pct": 0.0,
+      "spread_vs_deal_pct": 0.8
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:M&MFIN:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -1738,9 +1738,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 255.3,
-      "cmp_change_pct": -0.82,
-      "spread_vs_deal_pct": 0.49
+      "cmp": 257.4,
+      "cmp_change_pct": 0.45,
+      "spread_vs_deal_pct": 1.32
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:M&MFIN:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -1764,9 +1764,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 255.3,
-      "cmp_change_pct": -0.82,
-      "spread_vs_deal_pct": 0.49
+      "cmp": 257.4,
+      "cmp_change_pct": 0.45,
+      "spread_vs_deal_pct": 1.32
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:DMART:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -1790,9 +1790,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 3430.0,
-      "cmp_change_pct": -1.04,
-      "spread_vs_deal_pct": 0.47
+      "cmp": 3466.0,
+      "cmp_change_pct": 0.2,
+      "spread_vs_deal_pct": 1.52
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:DMART:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -1816,9 +1816,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 3430.0,
-      "cmp_change_pct": -1.04,
-      "spread_vs_deal_pct": 0.47
+      "cmp": 3466.0,
+      "cmp_change_pct": 0.2,
+      "spread_vs_deal_pct": 1.52
     },
     {
       "id": "NSE:BULK:24-Dec-2026:TVSSCS:SELL:MAHOGANY SINGAPORE COMPANY PTE. LIMITED",
@@ -1842,9 +1842,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 107.38,
-      "cmp_change_pct": -6.36,
-      "spread_vs_deal_pct": 4.43
+      "cmp": 114.67,
+      "cmp_change_pct": 2.82,
+      "spread_vs_deal_pct": 11.52
     },
     {
       "id": "NSE:BULK:24-Dec-2026:ZOTA:BUY:VALIANT CAPITAL MASTER FUND L P",
@@ -1868,9 +1868,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BULK:24-Dec-2026:ZOTA:SELL:VALIANT MAURITIUS PARTNERS LIMITED",
@@ -1894,9 +1894,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BULK:24-Dec-2026:TVSSCS:BUY:PELICAN PORTFOLIO SERVICES PRIVATE LIMITED",
@@ -1920,9 +1920,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 107.38,
-      "cmp_change_pct": -6.36,
-      "spread_vs_deal_pct": 3.44
+      "cmp": 114.67,
+      "cmp_change_pct": 2.82,
+      "spread_vs_deal_pct": 10.46
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SILLVERTON:BUY:FINQORA ENTERPRISES PRIVATE LIMITED",
@@ -1972,9 +1972,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.39
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.69
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:L7 HITECH PRIVATE LIMITED",
@@ -1998,9 +1998,9 @@
       "directional_ratio": 97.8,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.54
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.51
     },
     {
       "id": "NSE:BULK:24-Dec-2026:APPLCONTNR:SELL:RGSL INVESTMENT LVF 1",
@@ -2128,9 +2128,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 143.03,
-      "cmp_change_pct": 6.47,
-      "spread_vs_deal_pct": 1.93
+      "cmp": 134.34,
+      "cmp_change_pct": -16.21,
+      "spread_vs_deal_pct": -4.26
     },
     {
       "id": "NSE:BULK:24-Dec-2026:HARITIND:BUY:ZEAL GLOBAL OPPORTUNITIES FUND",
@@ -2180,9 +2180,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 120.2,
-      "cmp_change_pct": -0.9,
-      "spread_vs_deal_pct": 0.1
+      "cmp": 121.29,
+      "cmp_change_pct": -2.61,
+      "spread_vs_deal_pct": 1.01
     },
     {
       "id": "NSE:BULK:24-Dec-2026:UJINPHARMA:BUY:SANJAY POPATLAL JAIN",
@@ -2258,9 +2258,9 @@
       "directional_ratio": 78.6,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 177.77,
-      "cmp_change_pct": -1.53,
-      "spread_vs_deal_pct": 1.96
+      "cmp": 180.54,
+      "cmp_change_pct": -0.96,
+      "spread_vs_deal_pct": 3.54
     },
     {
       "id": "NSE:BULK:24-Dec-2026:HARITIND:BUY:GENZ INVESTMENT ADVISORS PRIVATE LIMITED",
@@ -2310,9 +2310,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": 0.03
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 23.44
     },
     {
       "id": "NSE:BULK:24-Dec-2026:UJINPHARMA:BUY:GLOBAL MERCANTILE PRIVATE LIMITED",
@@ -2362,9 +2362,9 @@
       "directional_ratio": 12.5,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -3.41
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 19.19
     },
     {
       "id": "NSE:BULK:24-Dec-2026:HARITIND:BUY:NOVA GLOBAL OPPORTUNITIES FUND PCC - TOUCHSTONE",
@@ -2414,9 +2414,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": -0.14
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 10.88
     },
     {
       "id": "NSE:BULK:24-Dec-2026:UJINPHARMA:BUY:MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
@@ -2466,9 +2466,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 32.5,
-      "cmp_change_pct": 7.47,
-      "spread_vs_deal_pct": 0.28
+      "cmp": 30.24,
+      "cmp_change_pct": 0.27,
+      "spread_vs_deal_pct": -6.7
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:FIELDKRAFT TRADING PRIVATE LIMITED",
@@ -2492,9 +2492,9 @@
       "directional_ratio": 3.9,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.7
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.3
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:SELL:KUNVARJI FINSTOCK PRIVATE LIMITED",
@@ -2518,9 +2518,9 @@
       "directional_ratio": 55.6,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.36
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.72
     },
     {
       "id": "NSE:BULK:24-Dec-2026:APPLCONTNR:SELL:IRAGE BROKING SERVICES LLP",
@@ -2596,9 +2596,9 @@
       "directional_ratio": 12.9,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": 0.0
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 11.03
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOMSBELIEF:BUY:RUSHABH VINAY NISAR HUF",
@@ -2622,9 +2622,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 3.42
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 10.69
     },
     {
       "id": "NSE:BULK:24-Dec-2026:UJINPHARMA:BUY:MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVAT",
@@ -2804,9 +2804,9 @@
       "directional_ratio": 19.1,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": 0.0
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 11.03
     },
     {
       "id": "NSE:BULK:24-Dec-2026:AFIL:BUY:STELLANT SECURITIES (INDIA) LIMITED",
@@ -2830,9 +2830,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 7.27,
-      "cmp_change_pct": 0.55,
-      "spread_vs_deal_pct": -0.95
+      "cmp": 7.23,
+      "cmp_change_pct": -14.23,
+      "spread_vs_deal_pct": -1.5
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SFABTECH:BUY:AMIT RAJENDRA PRASAD AGARWAL",
@@ -2908,9 +2908,9 @@
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 68.08,
-      "cmp_change_pct": 4.0,
-      "spread_vs_deal_pct": -0.03
+      "cmp": 65.46,
+      "cmp_change_pct": -0.79,
+      "spread_vs_deal_pct": -3.88
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:INVENTURE GROWTH & SECURITIES LTD",
@@ -2934,9 +2934,9 @@
       "directional_ratio": 5.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -0.68
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 22.56
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOMSBELIEF:BUY:SETU SECURITIES PVT LTD",
@@ -2960,9 +2960,9 @@
       "directional_ratio": 18.9,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 3.64
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 10.92
     },
     {
       "id": "NSE:BULK:24-Dec-2026:APPLCONTNR:BUY:ARHAM SHARE PRIVATE LIMITED",
@@ -3038,9 +3038,9 @@
       "directional_ratio": 11.1,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": 0.0
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 11.03
     },
     {
       "id": "NSE:BULK:24-Dec-2026:UJINPHARMA:BUY:LAXMI TRADE SOLUTIONS",
@@ -3168,9 +3168,9 @@
       "directional_ratio": 3.3,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": -0.98
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 9.94
     },
     {
       "id": "NSE:BULK:24-Dec-2026:UJINPHARMA:BUY:IRAGE BROKING SERVICES LLP",
@@ -3246,9 +3246,9 @@
       "directional_ratio": 0.6,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -3.19
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 19.47
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOMSBELIEF:BUY:HRTI PRIVATE LIMITED",
@@ -3272,9 +3272,9 @@
       "directional_ratio": 12.9,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 0.86
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 7.94
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MARKOLINES:BUY:VISTAAR TRADING SERVICE PRIVATE LIMITED",
@@ -3558,9 +3558,9 @@
       "directional_ratio": 76.3,
       "is_roundtrip_churn": false,
       "remarks": "-",
-      "cmp": 15.71,
-      "cmp_change_pct": 7.9,
-      "spread_vs_deal_pct": 0.71
+      "cmp": 14.56,
+      "cmp_change_pct": 0.14,
+      "spread_vs_deal_pct": -6.67
     },
     {
       "id": "NSE:BULK:24-Dec-2026:APPLCONTNR:BUY:DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
@@ -3688,9 +3688,9 @@
       "directional_ratio": 0.1,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": 0.13
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 23.57
     },
     {
       "id": "NSE:BULK:24-Dec-2026:WALCHANNAG:BUY:QE SECURITIES LLP",
@@ -3974,9 +3974,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 2.65
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 9.85
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:BUY:MICROCURVES TRADING PRIVATE LIMITED",
@@ -4000,9 +4000,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": -3.02
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 7.68
     },
     {
       "id": "NSE:BULK:24-Dec-2026:REGAAL:BUY:JUNOMONETA FINSOL PRIVATE LIMITED",
@@ -4052,9 +4052,9 @@
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
       "remarks": "-",
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": 0.66
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 24.22
     },
     {
       "id": "NSE:BULK:24-Dec-2026:UJINPHARMA:BUY:PLUTUS WEALTH MANAGEMENT LLP",
@@ -4570,9 +4570,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 12929.0,
-      "cmp_change_pct": 0.33,
-      "spread_vs_deal_pct": 0.32
+      "cmp": 12887.0,
+      "cmp_change_pct": -0.29,
+      "spread_vs_deal_pct": -0.01
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:DMART:BUY:VALIANT CAPITAL MASTER FUND L P:91382",
@@ -4592,9 +4592,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 3430.0,
-      "cmp_change_pct": -1.04,
-      "spread_vs_deal_pct": 0.47
+      "cmp": 3466.0,
+      "cmp_change_pct": 0.2,
+      "spread_vs_deal_pct": 1.52
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:M&MFIN:BUY:VALIANT CAPITAL MASTER FUND L P:1273502",
@@ -4614,9 +4614,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 255.3,
-      "cmp_change_pct": -0.82,
-      "spread_vs_deal_pct": 0.49
+      "cmp": 257.4,
+      "cmp_change_pct": 0.45,
+      "spread_vs_deal_pct": 1.32
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:RELIANCE:BUY:VALIANT CAPITAL MASTER FUND L P:337692",
@@ -4636,9 +4636,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 1228.8,
-      "cmp_change_pct": -0.5,
-      "spread_vs_deal_pct": 0.29
+      "cmp": 1235.0,
+      "cmp_change_pct": 0.0,
+      "spread_vs_deal_pct": 0.8
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:TITAN:BUY:VALIANT CAPITAL MASTER FUND L P:108905",
@@ -4658,9 +4658,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 4776.0,
-      "cmp_change_pct": -1.42,
-      "spread_vs_deal_pct": -0.56
+      "cmp": 4845.0,
+      "cmp_change_pct": 0.94,
+      "spread_vs_deal_pct": 0.88
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:ZOTA:BUY:VALIANT CAPITAL MASTER FUND L P:489571",
@@ -4680,9 +4680,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:DIVISLAB:SELL:VALIANT MAURITIUS PARTNERS LIMITED:68025",
@@ -4702,9 +4702,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 12929.0,
-      "cmp_change_pct": 0.33,
-      "spread_vs_deal_pct": 0.32
+      "cmp": 12887.0,
+      "cmp_change_pct": -0.29,
+      "spread_vs_deal_pct": -0.01
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:DMART:SELL:VALIANT MAURITIUS PARTNERS LIMITED:91382",
@@ -4724,9 +4724,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 3430.0,
-      "cmp_change_pct": -1.04,
-      "spread_vs_deal_pct": 0.47
+      "cmp": 3466.0,
+      "cmp_change_pct": 0.2,
+      "spread_vs_deal_pct": 1.52
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:M&MFIN:SELL:VALIANT MAURITIUS PARTNERS LIMITED:1273502",
@@ -4746,9 +4746,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 255.3,
-      "cmp_change_pct": -0.82,
-      "spread_vs_deal_pct": 0.49
+      "cmp": 257.4,
+      "cmp_change_pct": 0.45,
+      "spread_vs_deal_pct": 1.32
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:RELIANCE:SELL:VALIANT MAURITIUS PARTNERS LIMITED:337692",
@@ -4768,9 +4768,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 1228.8,
-      "cmp_change_pct": -0.5,
-      "spread_vs_deal_pct": 0.29
+      "cmp": 1235.0,
+      "cmp_change_pct": 0.0,
+      "spread_vs_deal_pct": 0.8
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:TITAN:SELL:VALIANT MAURITIUS PARTNERS LIMITED:108905",
@@ -4790,9 +4790,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 4776.0,
-      "cmp_change_pct": -1.42,
-      "spread_vs_deal_pct": -0.56
+      "cmp": 4845.0,
+      "cmp_change_pct": 0.94,
+      "spread_vs_deal_pct": 0.88
     },
     {
       "id": "NSE:BLOCK:24-Dec-2026:ZOTA:SELL:VALIANT MAURITIUS PARTNERS LIMITED:489571",
@@ -4812,9 +4812,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BULK:24-Dec-2026:AFIL:BUY:STELLANT SECURITIES (INDIA) LIMITED:3487671",
@@ -4834,9 +4834,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 7.27,
-      "cmp_change_pct": 0.55,
-      "spread_vs_deal_pct": -0.95
+      "cmp": 7.23,
+      "cmp_change_pct": -14.23,
+      "spread_vs_deal_pct": -1.5
     },
     {
       "id": "NSE:BULK:24-Dec-2026:AIRPRO:BUY:KAMLADEVI N GANNA:123600",
@@ -5494,9 +5494,9 @@
       "is_institution": true,
       "directional_ratio": 78.6,
       "is_roundtrip_churn": false,
-      "cmp": 177.77,
-      "cmp_change_pct": -1.53,
-      "spread_vs_deal_pct": -0.79
+      "cmp": 180.54,
+      "cmp_change_pct": -0.96,
+      "spread_vs_deal_pct": 0.76
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MANAKCOAT:BUY:CAPRI GLOBAL VENTURES PRIVATE LIMITED:1030000",
@@ -5516,9 +5516,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 143.03,
-      "cmp_change_pct": 6.47,
-      "spread_vs_deal_pct": 1.93
+      "cmp": 134.34,
+      "cmp_change_pct": -16.21,
+      "spread_vs_deal_pct": -4.26
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MARKOLINES:BUY:VISTAAR TRADING SERVICE PRIVATE LIMITED:114096",
@@ -5604,9 +5604,9 @@
       "is_institution": false,
       "directional_ratio": 12.9,
       "is_roundtrip_churn": true,
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 0.86
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 7.94
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOMSBELIEF:BUY:SETU SECURITIES PVT LTD:160716",
@@ -5626,9 +5626,9 @@
       "is_institution": false,
       "directional_ratio": 18.9,
       "is_roundtrip_churn": true,
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 3.64
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 10.92
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOMSBELIEF:BUY:DEALMONEY COMMODITIES PRIVATE LIMITED:157079",
@@ -5648,9 +5648,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 2.65
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 9.85
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOMSBELIEF:BUY:RUSHABH VINAY NISAR HUF:182500",
@@ -5670,9 +5670,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 3.42
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 10.69
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:BUY:SETU SECURITIES PVT LTD:11543022",
@@ -5692,9 +5692,9 @@
       "is_institution": false,
       "directional_ratio": 19.1,
       "is_roundtrip_churn": true,
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": 0.0
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 11.03
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:BUY:MANSI SHARE AND STOCK BROKING PRIVATE LI:12569231",
@@ -5714,9 +5714,9 @@
       "is_institution": false,
       "directional_ratio": 3.3,
       "is_roundtrip_churn": true,
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": 0.0
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 11.03
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:BUY:MICROCURVES TRADING PRIVATE LIMITED:6429453",
@@ -5736,9 +5736,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": -3.02
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 7.68
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:BUY:NEO APEX SHARE BROKING SERVICES LLP:22721817",
@@ -5758,9 +5758,9 @@
       "is_institution": false,
       "directional_ratio": 12.9,
       "is_roundtrip_churn": true,
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": 0.0
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 11.03
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:BUY:MULTIPLIER SHARE & STOCK ADVISORS PRIVAT:6250021",
@@ -5780,9 +5780,9 @@
       "is_institution": false,
       "directional_ratio": 11.1,
       "is_roundtrip_churn": true,
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": 0.0
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 11.03
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MUKANDLTD:BUY:MICROCURVES TRADING PRIVATE LIMITED:1178890",
@@ -5846,9 +5846,9 @@
       "is_institution": false,
       "directional_ratio": 76.3,
       "is_roundtrip_churn": false,
-      "cmp": 15.71,
-      "cmp_change_pct": 7.9,
-      "spread_vs_deal_pct": 0.51
+      "cmp": 14.56,
+      "cmp_change_pct": 0.14,
+      "spread_vs_deal_pct": -6.85
     },
     {
       "id": "NSE:BULK:24-Dec-2026:REGAAL:BUY:MICROCURVES TRADING PRIVATE LIMITED:2213163",
@@ -6022,9 +6022,9 @@
       "is_institution": false,
       "directional_ratio": 5.0,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -0.68
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 22.56
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:QE SECURITIES LLP:2178225",
@@ -6044,9 +6044,9 @@
       "is_institution": false,
       "directional_ratio": 0.6,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -3.19
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 19.47
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:FIELDKRAFT TRADING PRIVATE LIMITED:6614469",
@@ -6066,9 +6066,9 @@
       "is_institution": false,
       "directional_ratio": 3.9,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.7
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.3
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:HRTI PRIVATE LIMITED:2586398",
@@ -6088,9 +6088,9 @@
       "is_institution": false,
       "directional_ratio": 12.5,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.25
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.86
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:BULLPULSE MARKETEDGE PRIVATE LIMITED:874768",
@@ -6110,9 +6110,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": 0.66
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 24.22
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:KUNVARJI FINSTOCK PRIVATE LIMITED:200000",
@@ -6132,9 +6132,9 @@
       "is_institution": false,
       "directional_ratio": 55.6,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -0.05
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 23.34
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:L7 HITECH PRIVATE LIMITED:2020000",
@@ -6154,9 +6154,9 @@
       "is_institution": false,
       "directional_ratio": 97.8,
       "is_roundtrip_churn": false,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.54
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.51
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:SEJALBEN RAKESHKUMAR RATHOD:880000",
@@ -6176,9 +6176,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": 0.03
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 23.44
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:BUY:HJS SECURITIES PRIVATE LIMITED:1107451",
@@ -6198,9 +6198,9 @@
       "is_institution": false,
       "directional_ratio": 0.1,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": 0.3
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 23.77
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SILLVERTON:BUY:FINQORA ENTERPRISES PRIVATE LIMITED:3784251",
@@ -6242,9 +6242,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 68.08,
-      "cmp_change_pct": 4.0,
-      "spread_vs_deal_pct": -0.03
+      "cmp": 65.46,
+      "cmp_change_pct": -0.79,
+      "spread_vs_deal_pct": -3.88
     },
     {
       "id": "NSE:BULK:24-Dec-2026:TPLPLASTEH:BUY:MICROCURVES TRADING PRIVATE LIMITED:652612",
@@ -6308,9 +6308,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 107.38,
-      "cmp_change_pct": -6.36,
-      "spread_vs_deal_pct": 3.44
+      "cmp": 114.67,
+      "cmp_change_pct": 2.82,
+      "spread_vs_deal_pct": 10.46
     },
     {
       "id": "NSE:BULK:24-Dec-2026:UJINPHARMA:BUY:MANSI SHARE AND STOCK BROKING PRIVATE LI:732154",
@@ -6638,9 +6638,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 32.5,
-      "cmp_change_pct": 7.47,
-      "spread_vs_deal_pct": 0.28
+      "cmp": 30.24,
+      "cmp_change_pct": 0.27,
+      "spread_vs_deal_pct": -6.7
     },
     {
       "id": "NSE:BULK:24-Dec-2026:VEEFIN:BUY:SKA ASSET SOLUTIONS LLP:132285",
@@ -6880,9 +6880,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     },
     {
       "id": "NSE:BULK:24-Dec-2026:AIRPRO:SELL:NAVRATANMAL JEETMAL GANNA:123600",
@@ -7364,9 +7364,9 @@
       "is_institution": true,
       "directional_ratio": 78.6,
       "is_roundtrip_churn": false,
-      "cmp": 177.77,
-      "cmp_change_pct": -1.53,
-      "spread_vs_deal_pct": 1.96
+      "cmp": 180.54,
+      "cmp_change_pct": -0.96,
+      "spread_vs_deal_pct": 3.54
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MARKOLINES:SELL:VISTAAR TRADING SERVICE PRIVATE LIMITED:89123",
@@ -7452,9 +7452,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 3.15
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 10.39
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOMSBELIEF:SELL:SETU SECURITIES PVT LTD:109716",
@@ -7474,9 +7474,9 @@
       "is_institution": false,
       "directional_ratio": 18.9,
       "is_roundtrip_churn": true,
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 2.37
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 9.56
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOMSBELIEF:SELL:HRTI PRIVATE LIMITED:89685",
@@ -7496,9 +7496,9 @@
       "is_institution": false,
       "directional_ratio": 12.9,
       "is_roundtrip_churn": true,
-      "cmp": 190.85,
-      "cmp_change_pct": -6.56,
-      "spread_vs_deal_pct": 0.17
+      "cmp": 204.25,
+      "cmp_change_pct": -19.85,
+      "spread_vs_deal_pct": 7.2
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:SELL:MULTIPLIER SHARE & STOCK ADVISORS PRIVAT:5000021",
@@ -7518,9 +7518,9 @@
       "is_institution": false,
       "directional_ratio": 11.1,
       "is_roundtrip_churn": true,
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": -1.94
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 8.88
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:SELL:NEO APEX SHARE BROKING SERVICES LLP:17530955",
@@ -7540,9 +7540,9 @@
       "is_institution": false,
       "directional_ratio": 12.9,
       "is_roundtrip_churn": true,
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": -0.28
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 10.72
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:SELL:SETU SECURITIES PVT LTD:7843002",
@@ -7562,9 +7562,9 @@
       "is_institution": false,
       "directional_ratio": 19.1,
       "is_roundtrip_churn": true,
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": -0.7
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 10.25
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:SELL:MICROCURVES TRADING PRIVATE LIMITED:6429453",
@@ -7584,9 +7584,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": -2.88
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 7.83
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:SELL:TRADEXA NOVA PRIVATE LIMITED:9334999",
@@ -7606,9 +7606,9 @@
       "is_institution": false,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": -0.14
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 10.88
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MOTISONS:SELL:MANSI SHARE AND STOCK BROKING PRIVATE LI:13416496",
@@ -7628,9 +7628,9 @@
       "is_institution": false,
       "directional_ratio": 3.3,
       "is_roundtrip_churn": true,
-      "cmp": 7.07,
-      "cmp_change_pct": -9.94,
-      "spread_vs_deal_pct": -0.98
+      "cmp": 7.85,
+      "cmp_change_pct": -19.98,
+      "spread_vs_deal_pct": 9.94
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MUFIN:SELL:VELOCE OPPORTUNITIES FUND - II:1023451",
@@ -7650,9 +7650,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 120.2,
-      "cmp_change_pct": -0.9,
-      "spread_vs_deal_pct": 0.1
+      "cmp": 121.29,
+      "cmp_change_pct": -2.61,
+      "spread_vs_deal_pct": 1.01
     },
     {
       "id": "NSE:BULK:24-Dec-2026:MUKANDLTD:SELL:MICROCURVES TRADING PRIVATE LIMITED:1178890",
@@ -7716,9 +7716,9 @@
       "is_institution": false,
       "directional_ratio": 76.3,
       "is_roundtrip_churn": false,
-      "cmp": 15.71,
-      "cmp_change_pct": 7.9,
-      "spread_vs_deal_pct": 0.71
+      "cmp": 14.56,
+      "cmp_change_pct": 0.14,
+      "spread_vs_deal_pct": -6.67
     },
     {
       "id": "NSE:BULK:24-Dec-2026:REGAAL:SELL:NK SECURITIES RESEARCH PRIVATE LIMITED:603419",
@@ -7892,9 +7892,9 @@
       "is_institution": false,
       "directional_ratio": 3.9,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.29
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.81
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:SELL:INVENTURE GROWTH & SECURITIES LTD:1421128",
@@ -7914,9 +7914,9 @@
       "is_institution": false,
       "directional_ratio": 5.0,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -3.05
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 19.64
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:SELL:QE SECURITIES LLP:2151838",
@@ -7936,9 +7936,9 @@
       "is_institution": false,
       "directional_ratio": 0.6,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -2.22
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 20.67
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:SELL:HJS SECURITIES PRIVATE LIMITED:1110451",
@@ -7958,9 +7958,9 @@
       "is_institution": false,
       "directional_ratio": 0.1,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": 0.13
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 23.57
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:SELL:L7 HITECH PRIVATE LIMITED:22000",
@@ -7980,9 +7980,9 @@
       "is_institution": false,
       "directional_ratio": 97.8,
       "is_roundtrip_churn": false,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -2.22
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 20.67
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:SELL:HRTI PRIVATE LIMITED:3327982",
@@ -8002,9 +8002,9 @@
       "is_institution": false,
       "directional_ratio": 12.5,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -3.41
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 19.19
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:SELL:BULLPULSE MARKETEDGE PRIVATE LIMITED:874768",
@@ -8024,9 +8024,9 @@
       "is_institution": false,
       "directional_ratio": 0.0,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 24.15
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:SELL:VENUS INVESTMENTS VCC - VENUS STELLAR FU:2500000",
@@ -8046,9 +8046,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.39
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.69
     },
     {
       "id": "NSE:BULK:24-Dec-2026:SHALPAINTS:SELL:KUNVARJI FINSTOCK PRIVATE LIMITED:700000",
@@ -8068,9 +8068,9 @@
       "is_institution": false,
       "directional_ratio": 55.6,
       "is_roundtrip_churn": true,
-      "cmp": 105.03,
-      "cmp_change_pct": -18.96,
-      "spread_vs_deal_pct": -1.36
+      "cmp": 129.61,
+      "cmp_change_pct": 3.68,
+      "spread_vs_deal_pct": 21.72
     },
     {
       "id": "NSE:BULK:24-Dec-2026:TPLPLASTEH:SELL:J4S FINANCIAL SOLUTIONS LLP:412512",
@@ -8134,9 +8134,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 107.38,
-      "cmp_change_pct": -6.36,
-      "spread_vs_deal_pct": 4.43
+      "cmp": 114.67,
+      "cmp_change_pct": 2.82,
+      "spread_vs_deal_pct": 11.52
     },
     {
       "id": "NSE:BULK:24-Dec-2026:UJINPHARMA:SELL:MICROCURVES TRADING PRIVATE LIMITED:2141042",
@@ -8662,9 +8662,9 @@
       "is_institution": true,
       "directional_ratio": 100.0,
       "is_roundtrip_churn": false,
-      "cmp": 1379.8,
-      "cmp_change_pct": 2.6,
-      "spread_vs_deal_pct": 0.6
+      "cmp": 1344.8,
+      "cmp_change_pct": 0.95,
+      "spread_vs_deal_pct": -1.95
     }
   ],
   "consensus": [
@@ -8684,8 +8684,8 @@
       "total_cr": 268.6,
       "avg_buy_price": 1371.6,
       "avg_sell_price": 1371.6,
-      "cmp": 1379.8,
-      "pct_change": 2.6,
+      "cmp": 1344.8,
+      "pct_change": 0.95,
       "buyer_count": 2,
       "seller_count": 2,
       "buyers": [
@@ -8713,8 +8713,8 @@
       "total_cr": 216.37,
       "avg_buy_price": 103.81,
       "avg_sell_price": 102.82,
-      "cmp": 107.38,
-      "pct_change": -6.36,
+      "cmp": 114.67,
+      "pct_change": 2.82,
       "buyer_count": 1,
       "seller_count": 1,
       "buyers": [
@@ -8740,8 +8740,8 @@
       "total_cr": 175.34,
       "avg_buy_price": 12888.0,
       "avg_sell_price": 12888.0,
-      "cmp": 12929.0,
-      "pct_change": 0.33,
+      "cmp": 12887.0,
+      "pct_change": -0.29,
       "buyer_count": 1,
       "seller_count": 1,
       "buyers": [
@@ -8767,8 +8767,8 @@
       "total_cr": 104.62,
       "avg_buy_price": 4802.9,
       "avg_sell_price": 4802.9,
-      "cmp": 4776.0,
-      "pct_change": -1.42,
+      "cmp": 4845.0,
+      "pct_change": 0.94,
       "buyer_count": 1,
       "seller_count": 1,
       "buyers": [
@@ -8794,8 +8794,8 @@
       "total_cr": 82.74,
       "avg_buy_price": 1225.2,
       "avg_sell_price": 1225.2,
-      "cmp": 1228.8,
-      "pct_change": -0.5,
+      "cmp": 1235.0,
+      "pct_change": 0.0,
       "buyer_count": 1,
       "seller_count": 1,
       "buyers": [
@@ -8821,8 +8821,8 @@
       "total_cr": 64.7,
       "avg_buy_price": 254.05,
       "avg_sell_price": 254.05,
-      "cmp": 255.3,
-      "pct_change": -0.82,
+      "cmp": 257.4,
+      "pct_change": 0.45,
       "buyer_count": 1,
       "seller_count": 1,
       "buyers": [
@@ -8848,8 +8848,8 @@
       "total_cr": 62.4,
       "avg_buy_price": 3414.0,
       "avg_sell_price": 3414.0,
-      "cmp": 3430.0,
-      "pct_change": -1.04,
+      "cmp": 3466.0,
+      "pct_change": 0.2,
       "buyer_count": 1,
       "seller_count": 1,
       "buyers": [
@@ -8904,8 +8904,8 @@
       "total_cr": 57.18,
       "avg_buy_price": 106.16,
       "avg_sell_price": 106.51,
-      "cmp": 105.03,
-      "pct_change": -18.96,
+      "cmp": 129.61,
+      "pct_change": 3.68,
       "buyer_count": 2,
       "seller_count": 1,
       "buyers": [
@@ -9015,8 +9015,8 @@
       "total_cr": 14.45,
       "avg_buy_price": 140.32,
       "avg_sell_price": null,
-      "cmp": 143.03,
-      "pct_change": 6.47,
+      "cmp": 134.34,
+      "pct_change": -16.21,
       "buyer_count": 1,
       "seller_count": 0,
       "buyers": [
@@ -9040,8 +9040,8 @@
       "total_cr": 12.29,
       "avg_buy_price": null,
       "avg_sell_price": 120.08,
-      "cmp": 120.2,
-      "pct_change": -0.9,
+      "cmp": 121.29,
+      "pct_change": -2.61,
       "buyer_count": 0,
       "seller_count": 1,
       "buyers": [],
@@ -9065,8 +9065,8 @@
       "total_cr": 9.81,
       "avg_buy_price": null,
       "avg_sell_price": 174.36,
-      "cmp": 177.77,
-      "pct_change": -1.53,
+      "cmp": 180.54,
+      "pct_change": -0.96,
       "buyer_count": 0,
       "seller_count": 1,
       "buyers": [],
@@ -9090,8 +9090,8 @@
       "total_cr": 6.61,
       "avg_buy_price": null,
       "avg_sell_price": 7.08,
-      "cmp": 7.07,
-      "pct_change": -9.94,
+      "cmp": 7.85,
+      "pct_change": -19.98,
       "buyer_count": 0,
       "seller_count": 1,
       "buyers": [],
@@ -9142,8 +9142,8 @@
       "total_cr": 5.83,
       "avg_buy_price": 32.41,
       "avg_sell_price": null,
-      "cmp": 32.5,
-      "pct_change": 7.47,
+      "cmp": 30.24,
+      "pct_change": 0.27,
       "buyer_count": 1,
       "seller_count": 0,
       "buyers": [
@@ -9194,8 +9194,8 @@
       "total_cr": 3.37,
       "avg_buy_price": 184.53,
       "avg_sell_price": null,
-      "cmp": 190.85,
-      "pct_change": -6.56,
+      "cmp": 204.25,
+      "pct_change": -19.85,
       "buyer_count": 1,
       "seller_count": 0,
       "buyers": [
@@ -9219,8 +9219,8 @@
       "total_cr": 2.56,
       "avg_buy_price": 7.34,
       "avg_sell_price": null,
-      "cmp": 7.27,
-      "pct_change": 0.55,
+      "cmp": 7.23,
+      "pct_change": -14.23,
       "buyer_count": 1,
       "seller_count": 0,
       "buyers": [
@@ -9271,8 +9271,8 @@
       "total_cr": 1.31,
       "avg_buy_price": 68.1,
       "avg_sell_price": null,
-      "cmp": 68.08,
-      "pct_change": 4.0,
+      "cmp": 65.46,
+      "pct_change": -0.79,
       "buyer_count": 1,
       "seller_count": 0,
       "buyers": [
@@ -9348,8 +9348,8 @@
       "total_cr": 0.12,
       "avg_buy_price": null,
       "avg_sell_price": 15.6,
-      "cmp": 15.71,
-      "pct_change": 7.9,
+      "cmp": 14.56,
+      "pct_change": 0.14,
       "buyer_count": 0,
       "seller_count": 1,
       "buyers": [],
@@ -9374,21 +9374,21 @@
         "score": 85,
         "stage": "INSTI BUY ZONE",
         "stage_code": "PRIME_BUY",
-        "cmp": 1379.8,
-        "chg_1d_pct": 2.6,
-        "chg_5d_pct": 4.19,
+        "cmp": 1378.0,
+        "chg_1d_pct": 2.47,
+        "chg_5d_pct": 0.63,
         "latest_deliv_pct": 73.83,
         "avg_5d_deliv_pct": 73.8,
         "deliv_surge_x": 1.0,
         "high_deliv_days": 1,
         "avg_turnover_cr": 18.46,
-        "rsi14": 56.0,
-        "ema20": 1340.02,
-        "ema50": 1326.35,
-        "up_dn_vol_ratio": 3.36,
+        "rsi14": 54.3,
+        "ema20": 1335.83,
+        "ema50": 1324.17,
+        "up_dn_vol_ratio": 2.82,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -7.0,
-        "buy_zone": "₹1,333.32 – ₹1,400.50",
+        "dist_from_60d_high_pct": -9.36,
+        "buy_zone": "₹1,329.15 – ₹1,398.67",
         "invalidation": 1264.23,
         "inst_deals": [
           "VALIANT CAPITAL MASTER FUND L P (₹1,371.60, ₹67.2 Cr)",
@@ -9398,7 +9398,7 @@
         "reasons": [
           "5D Avg Delivery 73.8%",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 3.36x",
+          "20D Up/Down Vol 2.82x",
           "Rising OBV",
           "Direct Insti Buy ₹134.3 Cr @ ₹1,371.60",
           "Live Block Window ₹67.2 Cr"
@@ -9416,24 +9416,24 @@
       },
       {
         "symbol": "TITAN",
-        "score": 82,
+        "score": 74,
         "stage": "INSTI BUY ZONE",
         "stage_code": "PRIME_BUY",
-        "cmp": 4776.0,
-        "chg_1d_pct": -1.42,
-        "chg_5d_pct": 1.73,
+        "cmp": 4845.0,
+        "chg_1d_pct": 0.94,
+        "chg_5d_pct": 2.34,
         "latest_deliv_pct": 40.28,
         "avg_5d_deliv_pct": 56.6,
         "deliv_surge_x": 0.2,
         "high_deliv_days": 4,
         "avg_turnover_cr": 480.64,
-        "rsi14": 62.6,
-        "ema20": 4742.86,
-        "ema50": 4711.69,
-        "up_dn_vol_ratio": 1.35,
+        "rsi14": 65.2,
+        "ema20": 4739.37,
+        "ema50": 4709.07,
+        "up_dn_vol_ratio": 1.28,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -5.55,
-        "buy_zone": "₹4,719.15 – ₹4,847.64",
+        "dist_from_60d_high_pct": -4.18,
+        "buy_zone": "₹4,715.67 – ₹4,917.67",
         "invalidation": 4492.62,
         "inst_deals": [
           "VALIANT CAPITAL MASTER FUND L P (₹4,802.90, ₹52.3 Cr)",
@@ -9443,9 +9443,9 @@
           "5D Avg Delivery 56.6%",
           "3/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 1.35x",
           "Rising OBV",
-          "Direct Insti Buy ₹52.3 Cr @ ₹4,802.90"
+          "Direct Insti Buy ₹52.3 Cr @ ₹4,802.90",
+          "Live Block Window ₹52.3 Cr"
         ],
         "deliv_history": [
           {
@@ -9492,24 +9492,24 @@
       },
       {
         "symbol": "DIVISLAB",
-        "score": 77,
+        "score": 69,
         "stage": "INSTI BUY ZONE",
         "stage_code": "PRIME_BUY",
-        "cmp": 12929.0,
-        "chg_1d_pct": 0.33,
-        "chg_5d_pct": 1.53,
+        "cmp": 12887.0,
+        "chg_1d_pct": -0.29,
+        "chg_5d_pct": 2.26,
         "latest_deliv_pct": 57.45,
         "avg_5d_deliv_pct": 56.1,
         "deliv_surge_x": 0.87,
         "high_deliv_days": 4,
         "avg_turnover_cr": 567.71,
-        "rsi14": 52.8,
-        "ema20": 12478.2,
-        "ema50": 11582.04,
-        "up_dn_vol_ratio": 1.53,
+        "rsi14": 56.1,
+        "ema20": 12430.75,
+        "ema50": 11527.06,
+        "up_dn_vol_ratio": 1.28,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -0.85,
-        "buy_zone": "₹12,415.81 – ₹13,122.93",
+        "dist_from_60d_high_pct": -1.17,
+        "buy_zone": "₹12,368.60 – ₹13,080.30",
         "invalidation": 11373.12,
         "inst_deals": [
           "VALIANT CAPITAL MASTER FUND L P (₹12,888.00, ₹87.7 Cr)",
@@ -9518,10 +9518,10 @@
         "reasons": [
           "5D Avg Delivery 56.1%",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 1.53x",
           "Rising OBV",
           "Direct Insti Buy ₹87.7 Cr @ ₹12,888.00",
-          "Live Block Window ₹87.7 Cr"
+          "Live Block Window ₹87.7 Cr",
+          "RSI 56.1 (Buy Zone)"
         ],
         "deliv_history": [
           {
@@ -9567,180 +9567,34 @@
         ]
       },
       {
-        "symbol": "GRASIM",
-        "score": 68,
-        "stage": "STEALTH ACCUMULATION",
-        "stage_code": "STEALTH",
-        "cmp": 3123.4,
-        "chg_1d_pct": 0.66,
-        "chg_5d_pct": 0.5,
-        "latest_deliv_pct": 60.71,
-        "avg_5d_deliv_pct": 56.9,
-        "deliv_surge_x": 1.62,
-        "high_deliv_days": 4,
-        "avg_turnover_cr": 169.27,
-        "rsi14": 61.6,
-        "ema20": 3112.75,
-        "ema50": 3097.19,
-        "up_dn_vol_ratio": 1.36,
-        "obv_rising": true,
-        "dist_from_60d_high_pct": -3.57,
-        "buy_zone": "₹3,097.19 – ₹3,170.25",
-        "invalidation": 2976.14,
-        "inst_deals": [],
-        "reasons": [
-          "5D Avg Delivery 56.9%",
-          "Delivery Surge 1.62x",
-          "3/5 Green High-Deliv Days",
-          "Above EMA20 & EMA50",
-          "20D Up/Down Vol 1.36x",
-          "Rising OBV"
-        ],
-        "deliv_history": [
-          {
-            "date": "18-Dec-2026",
-            "close": 3136.8,
-            "chg_pct": 0.93,
-            "deliv_pct": 60.67,
-            "deliv_qty": 318147,
-            "turnover_cr": 164.74
-          },
-          {
-            "date": "21-Dec-2026",
-            "close": 3109.8,
-            "chg_pct": -0.86,
-            "deliv_pct": 48.03,
-            "deliv_qty": 108685,
-            "turnover_cr": 70.34
-          },
-          {
-            "date": "22-Dec-2026",
-            "close": 3061.5,
-            "chg_pct": -1.55,
-            "deliv_pct": 59.05,
-            "deliv_qty": 263831,
-            "turnover_cr": 136.85
-          },
-          {
-            "date": "23-Dec-2026",
-            "close": 3103.0,
-            "chg_pct": 1.36,
-            "deliv_pct": 55.87,
-            "deliv_qty": 436468,
-            "turnover_cr": 240.02
-          },
-          {
-            "date": "24-Dec-2026",
-            "close": 3123.4,
-            "chg_pct": 0.66,
-            "deliv_pct": 60.71,
-            "deliv_qty": 456657,
-            "turnover_cr": 234.39
-          }
-        ]
-      },
-      {
-        "symbol": "HINDPETRO",
-        "score": 65,
-        "stage": "STEALTH ACCUMULATION",
-        "stage_code": "STEALTH",
-        "cmp": 393.2,
-        "chg_1d_pct": 0.5,
-        "chg_5d_pct": 0.63,
-        "latest_deliv_pct": 64.05,
-        "avg_5d_deliv_pct": 56.0,
-        "deliv_surge_x": 0.56,
-        "high_deliv_days": 3,
-        "avg_turnover_cr": 131.73,
-        "rsi14": 64.3,
-        "ema20": 388.04,
-        "ema50": 377.6,
-        "up_dn_vol_ratio": 1.46,
-        "obv_rising": true,
-        "dist_from_60d_high_pct": -2.82,
-        "buy_zone": "₹386.10 – ₹399.10",
-        "invalidation": 365.95,
-        "inst_deals": [],
-        "reasons": [
-          "5D Avg Delivery 56.0%",
-          "3/5 Green High-Deliv Days",
-          "Above EMA20 & EMA50",
-          "20D Up/Down Vol 1.46x",
-          "Rising OBV",
-          "RSI 64.3 (Buy Zone)"
-        ],
-        "deliv_history": [
-          {
-            "date": "18-Dec-2026",
-            "close": 393.0,
-            "chg_pct": 0.58,
-            "deliv_pct": 65.01,
-            "deliv_qty": 4271949,
-            "turnover_cr": 257.81
-          },
-          {
-            "date": "21-Dec-2026",
-            "close": 390.25,
-            "chg_pct": -0.7,
-            "deliv_pct": 48.41,
-            "deliv_qty": 1115913,
-            "turnover_cr": 90.43
-          },
-          {
-            "date": "22-Dec-2026",
-            "close": 392.85,
-            "chg_pct": 0.67,
-            "deliv_pct": 49.26,
-            "deliv_qty": 1025152,
-            "turnover_cr": 81.55
-          },
-          {
-            "date": "23-Dec-2026",
-            "close": 391.25,
-            "chg_pct": -0.41,
-            "deliv_pct": 53.46,
-            "deliv_qty": 2126841,
-            "turnover_cr": 155.13
-          },
-          {
-            "date": "24-Dec-2026",
-            "close": 393.2,
-            "chg_pct": 0.5,
-            "deliv_pct": 64.05,
-            "deliv_qty": 1204092,
-            "turnover_cr": 73.75
-          }
-        ]
-      },
-      {
         "symbol": "MANIPALHOS",
         "score": 65,
         "stage": "PRIME BUY ZONE",
         "stage_code": "PRIME_BUY",
-        "cmp": 798.8,
-        "chg_1d_pct": 1.29,
-        "chg_5d_pct": 2.19,
+        "cmp": 788.65,
+        "chg_1d_pct": 1.47,
+        "chg_5d_pct": 1.01,
         "latest_deliv_pct": 60.19,
         "avg_5d_deliv_pct": 61.5,
         "deliv_surge_x": 0.97,
         "high_deliv_days": 5,
         "avg_turnover_cr": 48.45,
-        "rsi14": 62.6,
-        "ema20": 766.42,
-        "ema50": 735.07,
-        "up_dn_vol_ratio": 3.5,
+        "rsi14": 63.4,
+        "ema20": 763.01,
+        "ema50": 732.47,
+        "up_dn_vol_ratio": 3.4,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -5.01,
-        "buy_zone": "₹762.59 – ₹810.78",
+        "dist_from_60d_high_pct": -6.21,
+        "buy_zone": "₹759.19 – ₹800.48",
         "invalidation": 673.3,
         "inst_deals": [],
         "reasons": [
           "5D Avg Delivery 61.5%",
           "4/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 3.5x",
+          "20D Up/Down Vol 3.4x",
           "Rising OBV",
-          "RSI 62.6 (Buy Zone)"
+          "RSI 63.4 (Buy Zone)"
         ],
         "deliv_history": [
           {
@@ -9790,21 +9644,21 @@
         "score": 64,
         "stage": "STEALTH ACCUMULATION",
         "stage_code": "STEALTH",
-        "cmp": 232.44,
-        "chg_1d_pct": 0.67,
-        "chg_5d_pct": 5.02,
+        "cmp": 230.89,
+        "chg_1d_pct": 1.56,
+        "chg_5d_pct": 6.31,
         "latest_deliv_pct": 63.02,
         "avg_5d_deliv_pct": 58.1,
         "deliv_surge_x": 2.37,
         "high_deliv_days": 4,
         "avg_turnover_cr": 26.06,
-        "rsi14": 64.6,
-        "ema20": 225.1,
-        "ema50": 225.46,
-        "up_dn_vol_ratio": 1.01,
+        "rsi14": 61.4,
+        "ema20": 224.32,
+        "ema50": 225.17,
+        "up_dn_vol_ratio": 0.73,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -3.95,
-        "buy_zone": "₹223.97 – ₹235.93",
+        "dist_from_60d_high_pct": -5.49,
+        "buy_zone": "₹223.20 – ₹234.35",
         "invalidation": 213.17,
         "inst_deals": [],
         "reasons": [
@@ -9813,7 +9667,7 @@
           "4/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
           "Rising OBV",
-          "RSI 64.6 (Buy Zone)"
+          "RSI 61.4 (Buy Zone)"
         ],
         "deliv_history": [
           {
@@ -9859,269 +9713,295 @@
         ]
       },
       {
-        "symbol": "GMDCLTD",
+        "symbol": "SYMBIOTEC",
         "score": 62,
         "stage": "PRIME BUY ZONE",
         "stage_code": "PRIME_BUY",
-        "cmp": 452.5,
-        "chg_1d_pct": 5.28,
-        "chg_5d_pct": 6.49,
-        "latest_deliv_pct": 4.08,
-        "avg_5d_deliv_pct": 32.3,
-        "deliv_surge_x": 6.22,
+        "cmp": 1689.3,
+        "chg_1d_pct": -0.74,
+        "chg_5d_pct": 0.63,
+        "latest_deliv_pct": 22.41,
+        "avg_5d_deliv_pct": 37.6,
+        "deliv_surge_x": 2.99,
         "high_deliv_days": 0,
-        "avg_turnover_cr": 432.98,
-        "rsi14": 54.4,
-        "ema20": 442.25,
-        "ema50": 458.12,
-        "up_dn_vol_ratio": 10.33,
+        "avg_turnover_cr": 91.39,
+        "rsi14": 64.5,
+        "ema20": 1626.04,
+        "ema50": 1485.99,
+        "up_dn_vol_ratio": 2.19,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -13.71,
-        "buy_zone": "₹440.04 – ₹459.29",
-        "invalidation": 411.2,
-        "inst_deals": [],
+        "dist_from_60d_high_pct": -5.41,
+        "buy_zone": "₹1,617.91 – ₹1,714.64",
+        "invalidation": 1471.14,
+        "inst_deals": [
+          "BSE Block ₹1,640.00 (₹524.8 Cr)"
+        ],
         "reasons": [
-          "Delivery Surge 6.22x",
+          "Delivery Surge 2.99x",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 10.33x",
+          "20D Up/Down Vol 2.19x",
           "Rising OBV",
-          "Live Vol 61.3x (₹2047 Cr)",
-          "RSI 54.4 (Buy Zone)"
+          "Live Block Window ₹524.8 Cr",
+          "RSI 64.5 (Buy Zone)"
         ],
         "deliv_history": [
           {
             "date": "18-Dec-2026",
-            "close": 432.2,
-            "chg_pct": -0.35,
-            "deliv_pct": 33.07,
-            "deliv_qty": 146920,
-            "turnover_cr": 19.26
+            "close": 1750.9,
+            "chg_pct": 1.07,
+            "deliv_pct": 39.39,
+            "deliv_qty": 156890,
+            "turnover_cr": 69.83
           },
           {
             "date": "21-Dec-2026",
-            "close": 421.45,
-            "chg_pct": -2.49,
-            "deliv_pct": 45.43,
-            "deliv_qty": 140693,
-            "turnover_cr": 13.14
+            "close": 1695.8,
+            "chg_pct": -3.15,
+            "deliv_pct": 45.57,
+            "deliv_qty": 106774,
+            "turnover_cr": 40.07
           },
           {
             "date": "22-Dec-2026",
-            "close": 427.65,
-            "chg_pct": 1.47,
-            "deliv_pct": 29.79,
-            "deliv_qty": 197260,
-            "turnover_cr": 27.96
+            "close": 1701.9,
+            "chg_pct": 0.36,
+            "deliv_pct": 44.42,
+            "deliv_qty": 147516,
+            "turnover_cr": 55.43
           },
           {
             "date": "23-Dec-2026",
-            "close": 429.8,
-            "chg_pct": 0.5,
-            "deliv_pct": 48.96,
-            "deliv_qty": 647616,
-            "turnover_cr": 57.21
+            "close": 1689.3,
+            "chg_pct": -0.74,
+            "deliv_pct": 36.42,
+            "deliv_qty": 44030,
+            "turnover_cr": 20.55
           },
           {
             "date": "24-Dec-2026",
-            "close": 461.85,
-            "chg_pct": 7.46,
-            "deliv_pct": 4.08,
-            "deliv_qty": 1762310,
-            "turnover_cr": 2047.35
+            "close": 1817.9,
+            "chg_pct": 7.61,
+            "deliv_pct": 22.41,
+            "deliv_qty": 339876,
+            "turnover_cr": 271.09
           }
         ]
       },
       {
-        "symbol": "MANGLMCEM",
-        "score": 62,
-        "stage": "PRIME BUY ZONE",
-        "stage_code": "PRIME_BUY",
-        "cmp": 988.0,
-        "chg_1d_pct": 5.76,
-        "chg_5d_pct": 8.46,
-        "latest_deliv_pct": 40.9,
-        "avg_5d_deliv_pct": 57.5,
-        "deliv_surge_x": 3.78,
-        "high_deliv_days": 3,
-        "avg_turnover_cr": 20.01,
-        "rsi14": 67.2,
-        "ema20": 931.8,
-        "ema50": 934.65,
-        "up_dn_vol_ratio": 1.52,
+        "symbol": "GRASIM",
+        "score": 60,
+        "stage": "STEALTH ACCUMULATION",
+        "stage_code": "STEALTH",
+        "cmp": 3103.0,
+        "chg_1d_pct": 1.36,
+        "chg_5d_pct": -1.09,
+        "latest_deliv_pct": 60.71,
+        "avg_5d_deliv_pct": 56.9,
+        "deliv_surge_x": 1.62,
+        "high_deliv_days": 4,
+        "avg_turnover_cr": 169.27,
+        "rsi14": 58.0,
+        "ema20": 3111.63,
+        "ema50": 3096.12,
+        "up_dn_vol_ratio": 1.31,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -3.64,
-        "buy_zone": "₹927.14 – ₹1,002.82",
-        "invalidation": 870.66,
+        "dist_from_60d_high_pct": -4.2,
+        "buy_zone": "₹3,096.07 – ₹3,149.54",
+        "invalidation": 2976.14,
         "inst_deals": [],
         "reasons": [
-          "5D Avg Delivery 57.5%",
-          "Delivery Surge 3.78x",
+          "5D Avg Delivery 56.9%",
+          "Delivery Surge 1.62x",
+          "3/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 1.52x",
           "Rising OBV",
-          "RSI 67.2 (Buy Zone)"
+          "RSI 58.0 (Buy Zone)"
         ],
         "deliv_history": [
           {
             "date": "18-Dec-2026",
-            "close": 923.95,
-            "chg_pct": 1.43,
-            "deliv_pct": 66.26,
-            "deliv_qty": 46243,
-            "turnover_cr": 6.4
+            "close": 3136.8,
+            "chg_pct": 0.93,
+            "deliv_pct": 60.67,
+            "deliv_qty": 318147,
+            "turnover_cr": 164.74
           },
           {
             "date": "21-Dec-2026",
-            "close": 941.25,
-            "chg_pct": 1.87,
-            "deliv_pct": 62.28,
-            "deliv_qty": 75898,
-            "turnover_cr": 11.52
+            "close": 3109.8,
+            "chg_pct": -0.86,
+            "deliv_pct": 48.03,
+            "deliv_qty": 108685,
+            "turnover_cr": 70.34
           },
           {
             "date": "22-Dec-2026",
-            "close": 937.95,
-            "chg_pct": -0.35,
-            "deliv_pct": 60.46,
-            "deliv_qty": 55678,
-            "turnover_cr": 8.57
+            "close": 3061.5,
+            "chg_pct": -1.55,
+            "deliv_pct": 59.05,
+            "deliv_qty": 263831,
+            "turnover_cr": 136.85
+          },
+          {
+            "date": "23-Dec-2026",
+            "close": 3103.0,
+            "chg_pct": 1.36,
+            "deliv_pct": 55.87,
+            "deliv_qty": 436468,
+            "turnover_cr": 240.02
           },
           {
             "date": "24-Dec-2026",
-            "close": 988.0,
-            "chg_pct": 5.76,
-            "deliv_pct": 40.9,
-            "deliv_qty": 223791,
-            "turnover_cr": 53.55
+            "close": 3123.4,
+            "chg_pct": 0.66,
+            "deliv_pct": 60.71,
+            "deliv_qty": 456657,
+            "turnover_cr": 234.39
           }
         ]
       },
       {
-        "symbol": "RUSTOMJEE",
-        "score": 60,
-        "stage": "PRIME BUY ZONE",
-        "stage_code": "PRIME_BUY",
-        "cmp": 415.8,
-        "chg_1d_pct": -1.52,
-        "chg_5d_pct": 3.74,
-        "latest_deliv_pct": 75.74,
-        "avg_5d_deliv_pct": 78.4,
-        "deliv_surge_x": 0.54,
-        "high_deliv_days": 3,
-        "avg_turnover_cr": 21.54,
-        "rsi14": 62.5,
-        "ema20": 393.98,
-        "ema50": 378.41,
-        "up_dn_vol_ratio": 2.68,
-        "obv_rising": true,
-        "dist_from_60d_high_pct": -3.86,
-        "buy_zone": "₹392.01 – ₹422.04",
-        "invalidation": 359.37,
-        "inst_deals": [],
-        "reasons": [
-          "5D Avg Delivery 78.4%",
-          "Above EMA20 & EMA50",
-          "20D Up/Down Vol 2.68x",
-          "Rising OBV",
-          "RSI 62.5 (Buy Zone)"
-        ],
-        "deliv_history": [
-          {
-            "date": "18-Dec-2026",
-            "close": 413.0,
-            "chg_pct": 3.04,
-            "deliv_pct": 84.05,
-            "deliv_qty": 490043,
-            "turnover_cr": 23.4
-          },
-          {
-            "date": "21-Dec-2026",
-            "close": 418.9,
-            "chg_pct": 1.43,
-            "deliv_pct": 75.44,
-            "deliv_qty": 494263,
-            "turnover_cr": 26.65
-          },
-          {
-            "date": "24-Dec-2026",
-            "close": 415.8,
-            "chg_pct": -1.52,
-            "deliv_pct": 75.74,
-            "deliv_qty": 263961,
-            "turnover_cr": 14.56
-          }
-        ]
-      },
-      {
-        "symbol": "IOC",
+        "symbol": "HINDALCO",
         "score": 57,
         "stage": "STEALTH ACCUMULATION",
         "stage_code": "STEALTH",
-        "cmp": 146.69,
-        "chg_1d_pct": 0.38,
-        "chg_5d_pct": 3.0,
-        "latest_deliv_pct": 56.21,
-        "avg_5d_deliv_pct": 58.9,
-        "deliv_surge_x": 0.83,
+        "cmp": 917.75,
+        "chg_1d_pct": -0.41,
+        "chg_5d_pct": -0.78,
+        "latest_deliv_pct": 59.32,
+        "avg_5d_deliv_pct": 57.1,
+        "deliv_surge_x": 0.64,
         "high_deliv_days": 4,
-        "avg_turnover_cr": 138.64,
-        "rsi14": 56.2,
-        "ema20": 144.81,
-        "ema50": 142.14,
-        "up_dn_vol_ratio": 1.47,
+        "avg_turnover_cr": 414.88,
+        "rsi14": 51.6,
+        "ema20": 919.68,
+        "ema50": 924.34,
+        "up_dn_vol_ratio": 1.39,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -3.39,
-        "buy_zone": "₹144.09 – ₹148.89",
-        "invalidation": 139.1,
+        "dist_from_60d_high_pct": -6.68,
+        "buy_zone": "₹915.08 – ₹931.52",
+        "invalidation": 882.54,
         "inst_deals": [],
         "reasons": [
-          "5D Avg Delivery 58.9%",
-          "4/5 Green High-Deliv Days",
+          "5D Avg Delivery 57.1%",
+          "3/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 1.47x",
+          "20D Up/Down Vol 1.39x",
           "Rising OBV",
-          "RSI 56.2 (Buy Zone)"
+          "RSI 51.6 (Buy Zone)"
         ],
         "deliv_history": [
           {
             "date": "18-Dec-2026",
-            "close": 145.0,
-            "chg_pct": 1.81,
-            "deliv_pct": 60.54,
-            "deliv_qty": 7398540,
-            "turnover_cr": 176.52
+            "close": 925.6,
+            "chg_pct": 1.25,
+            "deliv_pct": 65.06,
+            "deliv_qty": 6031158,
+            "turnover_cr": 863.81
           },
           {
             "date": "21-Dec-2026",
-            "close": 144.0,
-            "chg_pct": -0.69,
-            "deliv_pct": 70.08,
-            "deliv_qty": 8092817,
-            "turnover_cr": 166.93
+            "close": 920.0,
+            "chg_pct": -0.61,
+            "deliv_pct": 56.37,
+            "deliv_qty": 2392738,
+            "turnover_cr": 392.77
           },
           {
             "date": "22-Dec-2026",
-            "close": 145.09,
-            "chg_pct": 0.76,
-            "deliv_pct": 57.66,
-            "deliv_qty": 3895115,
-            "turnover_cr": 97.44
+            "close": 921.5,
+            "chg_pct": 0.16,
+            "deliv_pct": 56.79,
+            "deliv_qty": 2189075,
+            "turnover_cr": 354.29
           },
           {
             "date": "23-Dec-2026",
-            "close": 146.14,
-            "chg_pct": 0.72,
-            "deliv_pct": 49.9,
-            "deliv_qty": 4255743,
-            "turnover_cr": 123.94
+            "close": 917.75,
+            "chg_pct": -0.41,
+            "deliv_pct": 48.09,
+            "deliv_qty": 935435,
+            "turnover_cr": 178.3
           },
           {
             "date": "24-Dec-2026",
-            "close": 146.69,
-            "chg_pct": 0.38,
-            "deliv_pct": 56.21,
-            "deliv_qty": 4934841,
-            "turnover_cr": 128.36
+            "close": 919.55,
+            "chg_pct": 0.2,
+            "deliv_pct": 59.32,
+            "deliv_qty": 1839673,
+            "turnover_cr": 285.25
+          }
+        ]
+      },
+      {
+        "symbol": "HINDPETRO",
+        "score": 57,
+        "stage": "STEALTH ACCUMULATION",
+        "stage_code": "STEALTH",
+        "cmp": 391.25,
+        "chg_1d_pct": -0.41,
+        "chg_5d_pct": 0.19,
+        "latest_deliv_pct": 64.05,
+        "avg_5d_deliv_pct": 56.0,
+        "deliv_surge_x": 0.56,
+        "high_deliv_days": 3,
+        "avg_turnover_cr": 131.73,
+        "rsi14": 66.9,
+        "ema20": 387.5,
+        "ema50": 376.96,
+        "up_dn_vol_ratio": 1.29,
+        "obv_rising": true,
+        "dist_from_60d_high_pct": -3.3,
+        "buy_zone": "₹385.56 – ₹397.12",
+        "invalidation": 365.95,
+        "inst_deals": [],
+        "reasons": [
+          "5D Avg Delivery 56.0%",
+          "3/5 Green High-Deliv Days",
+          "Above EMA20 & EMA50",
+          "Rising OBV",
+          "RSI 66.9 (Buy Zone)"
+        ],
+        "deliv_history": [
+          {
+            "date": "18-Dec-2026",
+            "close": 393.0,
+            "chg_pct": 0.58,
+            "deliv_pct": 65.01,
+            "deliv_qty": 4271949,
+            "turnover_cr": 257.81
+          },
+          {
+            "date": "21-Dec-2026",
+            "close": 390.25,
+            "chg_pct": -0.7,
+            "deliv_pct": 48.41,
+            "deliv_qty": 1115913,
+            "turnover_cr": 90.43
+          },
+          {
+            "date": "22-Dec-2026",
+            "close": 392.85,
+            "chg_pct": 0.67,
+            "deliv_pct": 49.26,
+            "deliv_qty": 1025152,
+            "turnover_cr": 81.55
+          },
+          {
+            "date": "23-Dec-2026",
+            "close": 391.25,
+            "chg_pct": -0.41,
+            "deliv_pct": 53.46,
+            "deliv_qty": 2126841,
+            "turnover_cr": 155.13
+          },
+          {
+            "date": "24-Dec-2026",
+            "close": 393.2,
+            "chg_pct": 0.5,
+            "deliv_pct": 64.05,
+            "deliv_qty": 1204092,
+            "turnover_cr": 73.75
           }
         ]
       },
@@ -10130,30 +10010,30 @@
         "score": 57,
         "stage": "STEALTH ACCUMULATION",
         "stage_code": "STEALTH",
-        "cmp": 1233.7,
-        "chg_1d_pct": -2.24,
-        "chg_5d_pct": -2.32,
+        "cmp": 1262.0,
+        "chg_1d_pct": 1.04,
+        "chg_5d_pct": 1.5,
         "latest_deliv_pct": 59.45,
         "avg_5d_deliv_pct": 55.9,
         "deliv_surge_x": 0.45,
         "high_deliv_days": 3,
         "avg_turnover_cr": 120.08,
-        "rsi14": 52.8,
-        "ema20": 1239.16,
-        "ema50": 1186.62,
-        "up_dn_vol_ratio": 1.66,
+        "rsi14": 62.5,
+        "ema20": 1239.73,
+        "ema50": 1184.7,
+        "up_dn_vol_ratio": 2.07,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -4.87,
-        "buy_zone": "₹1,232.96 – ₹1,252.21",
-        "invalidation": 1179.59,
+        "dist_from_60d_high_pct": -2.69,
+        "buy_zone": "₹1,233.53 – ₹1,280.93",
+        "invalidation": 1159.04,
         "inst_deals": [],
         "reasons": [
           "5D Avg Delivery 55.9%",
           "3/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 1.66x",
+          "20D Up/Down Vol 2.07x",
           "Rising OBV",
-          "RSI 52.8 (Buy Zone)"
+          "RSI 62.5 (Buy Zone)"
         ],
         "deliv_history": [
           {
@@ -10199,74 +10079,130 @@
         ]
       },
       {
-        "symbol": "STARHEALTH",
-        "score": 60,
-        "stage": "ACCUMULATING",
-        "stage_code": "WATCH",
-        "cmp": 639.75,
-        "chg_1d_pct": 0.61,
-        "chg_5d_pct": 3.65,
-        "latest_deliv_pct": 64.74,
-        "avg_5d_deliv_pct": 63.1,
-        "deliv_surge_x": 0.41,
+        "symbol": "ICICIAMC",
+        "score": 57,
+        "stage": "STEALTH ACCUMULATION",
+        "stage_code": "STEALTH",
+        "cmp": 2957.1,
+        "chg_1d_pct": -0.33,
+        "chg_5d_pct": 3.84,
+        "latest_deliv_pct": 65.66,
+        "avg_5d_deliv_pct": 66.2,
+        "deliv_surge_x": 0.42,
         "high_deliv_days": 5,
-        "avg_turnover_cr": 46.51,
-        "rsi14": 74.5,
-        "ema20": 610.79,
-        "ema50": 585.2,
-        "up_dn_vol_ratio": 2.13,
+        "avg_turnover_cr": 50.87,
+        "rsi14": 64.6,
+        "ema20": 2912.35,
+        "ema50": 2939.58,
+        "up_dn_vol_ratio": 1.09,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -0.97,
-        "buy_zone": "₹607.74 – ₹649.35",
-        "invalidation": 554.1,
+        "dist_from_60d_high_pct": -9.43,
+        "buy_zone": "₹2,897.79 – ₹3,001.46",
+        "invalidation": 2802.29,
         "inst_deals": [],
         "reasons": [
-          "5D Avg Delivery 63.1%",
-          "5/5 Green High-Deliv Days",
+          "5D Avg Delivery 66.2%",
+          "4/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 2.13x",
-          "Rising OBV"
+          "Rising OBV",
+          "RSI 64.6 (Buy Zone)"
         ],
         "deliv_history": [
           {
             "date": "18-Dec-2026",
-            "close": 628.4,
-            "chg_pct": 1.81,
-            "deliv_pct": 58.66,
-            "deliv_qty": 535479,
-            "turnover_cr": 57.54
+            "close": 2897.1,
+            "chg_pct": 1.22,
+            "deliv_pct": 61.07,
+            "deliv_qty": 88894,
+            "turnover_cr": 42.07
           },
           {
             "date": "21-Dec-2026",
-            "close": 632.2,
-            "chg_pct": 0.6,
-            "deliv_pct": 63.99,
-            "deliv_qty": 250480,
-            "turnover_cr": 24.61
+            "close": 2940.1,
+            "chg_pct": 1.48,
+            "deliv_pct": 65.73,
+            "deliv_qty": 130645,
+            "turnover_cr": 58.13
           },
           {
             "date": "22-Dec-2026",
-            "close": 636.65,
-            "chg_pct": 0.7,
-            "deliv_pct": 63.18,
-            "deliv_qty": 833650,
-            "turnover_cr": 83.71
+            "close": 2967.0,
+            "chg_pct": 0.91,
+            "deliv_pct": 63.41,
+            "deliv_qty": 119867,
+            "turnover_cr": 55.81
           },
           {
             "date": "23-Dec-2026",
-            "close": 635.9,
-            "chg_pct": -0.12,
-            "deliv_pct": 64.91,
-            "deliv_qty": 462981,
-            "turnover_cr": 45.47
+            "close": 2957.1,
+            "chg_pct": -0.33,
+            "deliv_pct": 74.89,
+            "deliv_qty": 186371,
+            "turnover_cr": 73.68
           },
           {
             "date": "24-Dec-2026",
-            "close": 639.75,
-            "chg_pct": 0.61,
-            "deliv_pct": 64.74,
-            "deliv_qty": 214795,
-            "turnover_cr": 21.22
+            "close": 2960.0,
+            "chg_pct": 0.1,
+            "deliv_pct": 65.66,
+            "deliv_qty": 54686,
+            "turnover_cr": 24.64
+          }
+        ]
+      },
+      {
+        "symbol": "RUSTOMJEE",
+        "score": 55,
+        "stage": "PRIME BUY ZONE",
+        "stage_code": "PRIME_BUY",
+        "cmp": 422.2,
+        "chg_1d_pct": -0.46,
+        "chg_5d_pct": 11.65,
+        "latest_deliv_pct": 75.74,
+        "avg_5d_deliv_pct": 78.4,
+        "deliv_surge_x": 0.54,
+        "high_deliv_days": 3,
+        "avg_turnover_cr": 21.54,
+        "rsi14": 67.7,
+        "ema20": 391.68,
+        "ema50": 376.89,
+        "up_dn_vol_ratio": 6.25,
+        "obv_rising": true,
+        "dist_from_60d_high_pct": -1.59,
+        "buy_zone": "₹389.72 – ₹428.53",
+        "invalidation": 359.37,
+        "inst_deals": [],
+        "reasons": [
+          "5D Avg Delivery 78.4%",
+          "Above EMA20 & EMA50",
+          "20D Up/Down Vol 6.25x",
+          "Rising OBV",
+          "RSI 67.7 (Buy Zone)"
+        ],
+        "deliv_history": [
+          {
+            "date": "18-Dec-2026",
+            "close": 413.0,
+            "chg_pct": 3.04,
+            "deliv_pct": 84.05,
+            "deliv_qty": 490043,
+            "turnover_cr": 23.4
+          },
+          {
+            "date": "21-Dec-2026",
+            "close": 418.9,
+            "chg_pct": 1.43,
+            "deliv_pct": 75.44,
+            "deliv_qty": 494263,
+            "turnover_cr": 26.65
+          },
+          {
+            "date": "24-Dec-2026",
+            "close": 415.8,
+            "chg_pct": -1.52,
+            "deliv_pct": 75.74,
+            "deliv_qty": 263961,
+            "turnover_cr": 14.56
           }
         ]
       },
@@ -10275,28 +10211,28 @@
         "score": 53,
         "stage": "PRIME BUY ZONE",
         "stage_code": "PRIME_BUY",
-        "cmp": 3362.1,
-        "chg_1d_pct": 0.2,
-        "chg_5d_pct": 0.27,
+        "cmp": 3355.4,
+        "chg_1d_pct": 0.82,
+        "chg_5d_pct": 0.82,
         "latest_deliv_pct": 61.49,
         "avg_5d_deliv_pct": 53.2,
         "deliv_surge_x": 1.56,
         "high_deliv_days": 3,
         "avg_turnover_cr": 88.34,
-        "rsi14": 42.4,
-        "ema20": 3348.83,
-        "ema50": 3259.96,
-        "up_dn_vol_ratio": 1.74,
+        "rsi14": 39.0,
+        "ema20": 3347.43,
+        "ema50": 3255.79,
+        "up_dn_vol_ratio": 1.68,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -4.86,
-        "buy_zone": "₹3,332.09 – ₹3,412.53",
+        "dist_from_60d_high_pct": -5.05,
+        "buy_zone": "₹3,330.69 – ₹3,405.73",
         "invalidation": 3199.68,
         "inst_deals": [],
         "reasons": [
           "Delivery Surge 1.56x",
           "4/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 1.74x",
+          "20D Up/Down Vol 1.68x",
           "Rising OBV"
         ],
         "deliv_history": [
@@ -10347,28 +10283,28 @@
         "score": 53,
         "stage": "PRIME BUY ZONE",
         "stage_code": "PRIME_BUY",
-        "cmp": 1608.1,
-        "chg_1d_pct": 2.81,
-        "chg_5d_pct": 2.73,
+        "cmp": 1564.1,
+        "chg_1d_pct": -0.2,
+        "chg_5d_pct": 0.22,
         "latest_deliv_pct": 60.26,
         "avg_5d_deliv_pct": 52.7,
         "deliv_surge_x": 1.61,
         "high_deliv_days": 3,
         "avg_turnover_cr": 16.87,
-        "rsi14": 46.0,
-        "ema20": 1572.49,
-        "ema50": 1539.0,
-        "up_dn_vol_ratio": 2.32,
+        "rsi14": 44.1,
+        "ema20": 1568.74,
+        "ema50": 1536.18,
+        "up_dn_vol_ratio": 1.67,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -3.31,
-        "buy_zone": "₹1,564.63 – ₹1,632.22",
+        "dist_from_60d_high_pct": -5.96,
+        "buy_zone": "₹1,560.90 – ₹1,587.56",
         "invalidation": 1492.62,
         "inst_deals": [],
         "reasons": [
           "Delivery Surge 1.61x",
           "4/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 2.32x",
+          "20D Up/Down Vol 1.67x",
           "Rising OBV"
         ],
         "deliv_history": [
@@ -10415,465 +10351,33 @@
         ]
       },
       {
-        "symbol": "ICICIAMC",
-        "score": 52,
-        "stage": "STEALTH ACCUMULATION",
-        "stage_code": "STEALTH",
-        "cmp": 2960.0,
-        "chg_1d_pct": 0.1,
-        "chg_5d_pct": 3.42,
-        "latest_deliv_pct": 65.66,
-        "avg_5d_deliv_pct": 66.2,
-        "deliv_surge_x": 0.42,
-        "high_deliv_days": 5,
-        "avg_turnover_cr": 50.87,
-        "rsi14": 68.1,
-        "ema20": 2916.89,
-        "ema50": 2940.38,
-        "up_dn_vol_ratio": 0.97,
-        "obv_rising": true,
-        "dist_from_60d_high_pct": -9.34,
-        "buy_zone": "₹2,902.31 – ₹3,004.40",
-        "invalidation": 2802.29,
-        "inst_deals": [],
-        "reasons": [
-          "5D Avg Delivery 66.2%",
-          "4/5 Green High-Deliv Days",
-          "Above EMA20 & EMA50",
-          "Rising OBV"
-        ],
-        "deliv_history": [
-          {
-            "date": "18-Dec-2026",
-            "close": 2897.1,
-            "chg_pct": 1.22,
-            "deliv_pct": 61.07,
-            "deliv_qty": 88894,
-            "turnover_cr": 42.07
-          },
-          {
-            "date": "21-Dec-2026",
-            "close": 2940.1,
-            "chg_pct": 1.48,
-            "deliv_pct": 65.73,
-            "deliv_qty": 130645,
-            "turnover_cr": 58.13
-          },
-          {
-            "date": "22-Dec-2026",
-            "close": 2967.0,
-            "chg_pct": 0.91,
-            "deliv_pct": 63.41,
-            "deliv_qty": 119867,
-            "turnover_cr": 55.81
-          },
-          {
-            "date": "23-Dec-2026",
-            "close": 2957.1,
-            "chg_pct": -0.33,
-            "deliv_pct": 74.89,
-            "deliv_qty": 186371,
-            "turnover_cr": 73.68
-          },
-          {
-            "date": "24-Dec-2026",
-            "close": 2960.0,
-            "chg_pct": 0.1,
-            "deliv_pct": 65.66,
-            "deliv_qty": 54686,
-            "turnover_cr": 24.64
-          }
-        ]
-      },
-      {
-        "symbol": "SYNGENE",
+        "symbol": "INDUSINDBK",
         "score": 52,
         "stage": "PRIME BUY ZONE",
         "stage_code": "PRIME_BUY",
-        "cmp": 447.6,
-        "chg_1d_pct": 1.52,
-        "chg_5d_pct": 2.4,
-        "latest_deliv_pct": 59.32,
-        "avg_5d_deliv_pct": 53.0,
-        "deliv_surge_x": 1.41,
-        "high_deliv_days": 3,
-        "avg_turnover_cr": 27.99,
-        "rsi14": 50.0,
-        "ema20": 441.48,
-        "ema50": 428.15,
-        "up_dn_vol_ratio": 1.4,
-        "obv_rising": true,
-        "dist_from_60d_high_pct": -5.17,
-        "buy_zone": "₹439.27 – ₹454.31",
-        "invalidation": 409.46,
-        "inst_deals": [],
-        "reasons": [
-          "4/5 Green High-Deliv Days",
-          "Above EMA20 & EMA50",
-          "20D Up/Down Vol 1.4x",
-          "Rising OBV",
-          "RSI 50.0 (Buy Zone)"
-        ],
-        "deliv_history": [
-          {
-            "date": "18-Dec-2026",
-            "close": 443.6,
-            "chg_pct": 1.49,
-            "deliv_pct": 56.72,
-            "deliv_qty": 603247,
-            "turnover_cr": 47.02
-          },
-          {
-            "date": "21-Dec-2026",
-            "close": 428.65,
-            "chg_pct": -3.37,
-            "deliv_pct": 55.22,
-            "deliv_qty": 301048,
-            "turnover_cr": 23.64
-          },
-          {
-            "date": "22-Dec-2026",
-            "close": 430.95,
-            "chg_pct": 0.54,
-            "deliv_pct": 47.76,
-            "deliv_qty": 164417,
-            "turnover_cr": 14.75
-          },
-          {
-            "date": "23-Dec-2026",
-            "close": 440.9,
-            "chg_pct": 2.31,
-            "deliv_pct": 45.81,
-            "deliv_qty": 215259,
-            "turnover_cr": 20.49
-          },
-          {
-            "date": "24-Dec-2026",
-            "close": 447.6,
-            "chg_pct": 1.52,
-            "deliv_pct": 59.32,
-            "deliv_qty": 452198,
-            "turnover_cr": 34.04
-          }
-        ]
-      },
-      {
-        "symbol": "HINDALCO",
-        "score": 49,
-        "stage": "STEALTH ACCUMULATION",
-        "stage_code": "STEALTH",
-        "cmp": 919.55,
-        "chg_1d_pct": 0.2,
-        "chg_5d_pct": 0.59,
-        "latest_deliv_pct": 59.32,
-        "avg_5d_deliv_pct": 57.1,
-        "deliv_surge_x": 0.64,
-        "high_deliv_days": 4,
-        "avg_turnover_cr": 414.88,
-        "rsi14": 55.9,
-        "ema20": 919.67,
-        "ema50": 924.15,
-        "up_dn_vol_ratio": 1.26,
-        "obv_rising": true,
-        "dist_from_60d_high_pct": -5.48,
-        "buy_zone": "₹915.07 – ₹933.34",
-        "invalidation": 882.54,
-        "inst_deals": [],
-        "reasons": [
-          "5D Avg Delivery 57.1%",
-          "3/5 Green High-Deliv Days",
-          "Above EMA20 & EMA50",
-          "Rising OBV",
-          "RSI 55.9 (Buy Zone)"
-        ],
-        "deliv_history": [
-          {
-            "date": "18-Dec-2026",
-            "close": 925.6,
-            "chg_pct": 1.25,
-            "deliv_pct": 65.06,
-            "deliv_qty": 6031158,
-            "turnover_cr": 863.81
-          },
-          {
-            "date": "21-Dec-2026",
-            "close": 920.0,
-            "chg_pct": -0.61,
-            "deliv_pct": 56.37,
-            "deliv_qty": 2392738,
-            "turnover_cr": 392.77
-          },
-          {
-            "date": "22-Dec-2026",
-            "close": 921.5,
-            "chg_pct": 0.16,
-            "deliv_pct": 56.79,
-            "deliv_qty": 2189075,
-            "turnover_cr": 354.29
-          },
-          {
-            "date": "23-Dec-2026",
-            "close": 917.75,
-            "chg_pct": -0.41,
-            "deliv_pct": 48.09,
-            "deliv_qty": 935435,
-            "turnover_cr": 178.3
-          },
-          {
-            "date": "24-Dec-2026",
-            "close": 919.55,
-            "chg_pct": 0.2,
-            "deliv_pct": 59.32,
-            "deliv_qty": 1839673,
-            "turnover_cr": 285.25
-          }
-        ]
-      },
-      {
-        "symbol": "MARICO",
-        "score": 49,
-        "stage": "STEALTH ACCUMULATION",
-        "stage_code": "STEALTH",
-        "cmp": 950.0,
-        "chg_1d_pct": -1.16,
-        "chg_5d_pct": -0.77,
-        "latest_deliv_pct": 56.74,
-        "avg_5d_deliv_pct": 61.7,
-        "deliv_surge_x": 0.3,
-        "high_deliv_days": 5,
-        "avg_turnover_cr": 114.99,
-        "rsi14": 56.5,
-        "ema20": 940.79,
-        "ema50": 904.04,
-        "up_dn_vol_ratio": 1.13,
-        "obv_rising": true,
-        "dist_from_60d_high_pct": -2.26,
-        "buy_zone": "₹936.09 – ₹964.25",
-        "invalidation": 906.05,
-        "inst_deals": [],
-        "reasons": [
-          "5D Avg Delivery 61.7%",
-          "3/5 Green High-Deliv Days",
-          "Above EMA20 & EMA50",
-          "Rising OBV",
-          "RSI 56.5 (Buy Zone)"
-        ],
-        "deliv_history": [
-          {
-            "date": "18-Dec-2026",
-            "close": 972.0,
-            "chg_pct": 1.53,
-            "deliv_pct": 71.2,
-            "deliv_qty": 1815756,
-            "turnover_cr": 244.27
-          },
-          {
-            "date": "21-Dec-2026",
-            "close": 950.0,
-            "chg_pct": -2.26,
-            "deliv_pct": 59.88,
-            "deliv_qty": 596097,
-            "turnover_cr": 94.79
-          },
-          {
-            "date": "22-Dec-2026",
-            "close": 948.45,
-            "chg_pct": -0.16,
-            "deliv_pct": 61.28,
-            "deliv_qty": 583122,
-            "turnover_cr": 89.91
-          },
-          {
-            "date": "23-Dec-2026",
-            "close": 961.15,
-            "chg_pct": 1.34,
-            "deliv_pct": 59.31,
-            "deliv_qty": 628125,
-            "turnover_cr": 100.97
-          },
-          {
-            "date": "24-Dec-2026",
-            "close": 950.0,
-            "chg_pct": -1.16,
-            "deliv_pct": 56.74,
-            "deliv_qty": 268304,
-            "turnover_cr": 45.01
-          }
-        ]
-      },
-      {
-        "symbol": "SYMBIOTEC",
-        "score": 52,
-        "stage": "ACCUMULATING",
-        "stage_code": "WATCH",
-        "cmp": 1817.9,
-        "chg_1d_pct": 7.61,
-        "chg_5d_pct": 4.94,
-        "latest_deliv_pct": 22.41,
-        "avg_5d_deliv_pct": 37.6,
-        "deliv_surge_x": 2.99,
-        "high_deliv_days": 0,
-        "avg_turnover_cr": 91.39,
-        "rsi14": 75.1,
-        "ema20": 1644.31,
-        "ema50": 1499.0,
-        "up_dn_vol_ratio": 3.29,
-        "obv_rising": true,
-        "dist_from_60d_high_pct": -0.82,
-        "buy_zone": "₹1,636.09 – ₹1,845.17",
-        "invalidation": 1471.14,
-        "inst_deals": [
-          "BSE Block ₹1,640.00 (₹524.8 Cr)"
-        ],
-        "reasons": [
-          "Delivery Surge 2.99x",
-          "Above EMA20 & EMA50",
-          "20D Up/Down Vol 3.29x",
-          "Rising OBV",
-          "Live Block Window ₹524.8 Cr"
-        ],
-        "deliv_history": [
-          {
-            "date": "18-Dec-2026",
-            "close": 1750.9,
-            "chg_pct": 1.07,
-            "deliv_pct": 39.39,
-            "deliv_qty": 156890,
-            "turnover_cr": 69.83
-          },
-          {
-            "date": "21-Dec-2026",
-            "close": 1695.8,
-            "chg_pct": -3.15,
-            "deliv_pct": 45.57,
-            "deliv_qty": 106774,
-            "turnover_cr": 40.07
-          },
-          {
-            "date": "22-Dec-2026",
-            "close": 1701.9,
-            "chg_pct": 0.36,
-            "deliv_pct": 44.42,
-            "deliv_qty": 147516,
-            "turnover_cr": 55.43
-          },
-          {
-            "date": "23-Dec-2026",
-            "close": 1689.3,
-            "chg_pct": -0.74,
-            "deliv_pct": 36.42,
-            "deliv_qty": 44030,
-            "turnover_cr": 20.55
-          },
-          {
-            "date": "24-Dec-2026",
-            "close": 1817.9,
-            "chg_pct": 7.61,
-            "deliv_pct": 22.41,
-            "deliv_qty": 339876,
-            "turnover_cr": 271.09
-          }
-        ]
-      },
-      {
-        "symbol": "TATACAP",
-        "score": 49,
-        "stage": "STEALTH ACCUMULATION",
-        "stage_code": "STEALTH",
-        "cmp": 337.0,
-        "chg_1d_pct": 0.51,
-        "chg_5d_pct": -1.01,
-        "latest_deliv_pct": 55.32,
-        "avg_5d_deliv_pct": 60.5,
-        "deliv_surge_x": 0.11,
-        "high_deliv_days": 4,
-        "avg_turnover_cr": 67.75,
-        "rsi14": 49.2,
-        "ema20": 338.66,
-        "ema50": 337.22,
-        "up_dn_vol_ratio": 1.3,
-        "obv_rising": true,
-        "dist_from_60d_high_pct": -6.91,
-        "buy_zone": "₹336.97 – ₹342.05",
-        "invalidation": 326.2,
-        "inst_deals": [],
-        "reasons": [
-          "5D Avg Delivery 60.5%",
-          "3/5 Green High-Deliv Days",
-          "Above EMA20 & EMA50",
-          "Rising OBV",
-          "RSI 49.2 (Buy Zone)"
-        ],
-        "deliv_history": [
-          {
-            "date": "18-Dec-2026",
-            "close": 343.45,
-            "chg_pct": 0.88,
-            "deliv_pct": 79.83,
-            "deliv_qty": 6047011,
-            "turnover_cr": 259.71
-          },
-          {
-            "date": "21-Dec-2026",
-            "close": 336.9,
-            "chg_pct": -1.91,
-            "deliv_pct": 64.16,
-            "deliv_qty": 572281,
-            "turnover_cr": 30.05
-          },
-          {
-            "date": "22-Dec-2026",
-            "close": 335.8,
-            "chg_pct": -0.33,
-            "deliv_pct": 53.98,
-            "deliv_qty": 362837,
-            "turnover_cr": 22.42
-          },
-          {
-            "date": "23-Dec-2026",
-            "close": 335.3,
-            "chg_pct": -0.15,
-            "deliv_pct": 49.34,
-            "deliv_qty": 211771,
-            "turnover_cr": 14.34
-          },
-          {
-            "date": "24-Dec-2026",
-            "close": 337.0,
-            "chg_pct": 0.51,
-            "deliv_pct": 55.32,
-            "deliv_qty": 201756,
-            "turnover_cr": 12.25
-          }
-        ]
-      },
-      {
-        "symbol": "INDUSINDBK",
-        "score": 47,
-        "stage": "ACCUMULATING",
-        "stage_code": "WATCH",
-        "cmp": 1015.2,
-        "chg_1d_pct": 2.2,
-        "chg_5d_pct": 2.99,
+        "cmp": 993.35,
+        "chg_1d_pct": 0.25,
+        "chg_5d_pct": 1.17,
         "latest_deliv_pct": 45.84,
         "avg_5d_deliv_pct": 54.9,
         "deliv_surge_x": 1.01,
         "high_deliv_days": 2,
         "avg_turnover_cr": 358.07,
-        "rsi14": 73.3,
-        "ema20": 973.18,
-        "ema50": 942.92,
-        "up_dn_vol_ratio": 1.07,
+        "rsi14": 67.7,
+        "ema20": 968.76,
+        "ema50": 939.97,
+        "up_dn_vol_ratio": 0.85,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -1.4,
-        "buy_zone": "₹968.31 – ₹1,030.43",
+        "dist_from_60d_high_pct": -2.18,
+        "buy_zone": "₹963.92 – ₹1,008.25",
         "invalidation": 886.45,
         "inst_deals": [],
         "reasons": [
           "3/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
           "Rising OBV",
-          "F&O OI +5.9%"
+          "F&O OI +5.9%",
+          "RSI 67.7 (Buy Zone)"
         ],
         "deliv_history": [
           {
@@ -10919,240 +10423,249 @@
         ]
       },
       {
-        "symbol": "ONIXSOLAR",
-        "score": 47,
+        "symbol": "STARHEALTH",
+        "score": 55,
         "stage": "ACCUMULATING",
         "stage_code": "WATCH",
-        "cmp": 325.75,
-        "chg_1d_pct": 1.05,
-        "chg_5d_pct": 6.89,
-        "latest_deliv_pct": 59.0,
+        "cmp": 635.9,
+        "chg_1d_pct": -0.12,
+        "chg_5d_pct": 3.65,
+        "latest_deliv_pct": 64.74,
         "avg_5d_deliv_pct": 63.1,
-        "deliv_surge_x": 0.19,
-        "high_deliv_days": 4,
-        "avg_turnover_cr": 22.13,
-        "rsi14": 72.4,
-        "ema20": 300.0,
-        "ema50": 301.55,
-        "up_dn_vol_ratio": 4.73,
+        "deliv_surge_x": 0.41,
+        "high_deliv_days": 5,
+        "avg_turnover_cr": 46.51,
+        "rsi14": 77.3,
+        "ema20": 607.74,
+        "ema50": 582.98,
+        "up_dn_vol_ratio": 1.91,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -17.01,
-        "buy_zone": "₹298.50 – ₹330.64",
-        "invalidation": 268.29,
+        "dist_from_60d_high_pct": -1.56,
+        "buy_zone": "₹604.70 – ₹645.44",
+        "invalidation": 554.1,
         "inst_deals": [],
         "reasons": [
           "5D Avg Delivery 63.1%",
-          "3/4 Green High-Deliv Days",
+          "5/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
-          "20D Up/Down Vol 4.73x",
+          "20D Up/Down Vol 1.91x",
           "Rising OBV"
         ],
         "deliv_history": [
           {
             "date": "18-Dec-2026",
-            "close": 300.35,
-            "chg_pct": -1.44,
-            "deliv_pct": 63.62,
-            "deliv_qty": 129367,
-            "turnover_cr": 6.16
+            "close": 628.4,
+            "chg_pct": 1.81,
+            "deliv_pct": 58.66,
+            "deliv_qty": 535479,
+            "turnover_cr": 57.54
           },
           {
             "date": "21-Dec-2026",
-            "close": 315.15,
-            "chg_pct": 4.93,
-            "deliv_pct": 60.32,
-            "deliv_qty": 1066756,
-            "turnover_cr": 55.51
+            "close": 632.2,
+            "chg_pct": 0.6,
+            "deliv_pct": 63.99,
+            "deliv_qty": 250480,
+            "turnover_cr": 24.61
           },
           {
             "date": "22-Dec-2026",
-            "close": 315.0,
-            "chg_pct": -0.05,
-            "deliv_pct": 69.54,
-            "deliv_qty": 463501,
-            "turnover_cr": 21.18
+            "close": 636.65,
+            "chg_pct": 0.7,
+            "deliv_pct": 63.18,
+            "deliv_qty": 833650,
+            "turnover_cr": 83.71
+          },
+          {
+            "date": "23-Dec-2026",
+            "close": 635.9,
+            "chg_pct": -0.12,
+            "deliv_pct": 64.91,
+            "deliv_qty": 462981,
+            "turnover_cr": 45.47
           },
           {
             "date": "24-Dec-2026",
-            "close": 325.75,
-            "chg_pct": 1.05,
-            "deliv_pct": 59.0,
-            "deliv_qty": 104661,
-            "turnover_cr": 5.66
+            "close": 639.75,
+            "chg_pct": 0.61,
+            "deliv_pct": 64.74,
+            "deliv_qty": 214795,
+            "turnover_cr": 21.22
           }
         ]
       },
       {
-        "symbol": "SJS",
-        "score": 44,
-        "stage": "PRIME BUY ZONE",
-        "stage_code": "PRIME_BUY",
-        "cmp": 2166.5,
-        "chg_1d_pct": -3.0,
-        "chg_5d_pct": 0.17,
-        "latest_deliv_pct": 56.73,
-        "avg_5d_deliv_pct": 53.8,
-        "deliv_surge_x": 0.65,
+        "symbol": "IOC",
+        "score": 49,
+        "stage": "STEALTH ACCUMULATION",
+        "stage_code": "STEALTH",
+        "cmp": 146.14,
+        "chg_1d_pct": 0.72,
+        "chg_5d_pct": 2.24,
+        "latest_deliv_pct": 56.21,
+        "avg_5d_deliv_pct": 58.9,
+        "deliv_surge_x": 0.83,
         "high_deliv_days": 4,
-        "avg_turnover_cr": 15.05,
-        "rsi14": 61.9,
-        "ema20": 2148.46,
-        "ema50": 2131.34,
-        "up_dn_vol_ratio": 0.78,
+        "avg_turnover_cr": 138.64,
+        "rsi14": 60.0,
+        "ema20": 144.62,
+        "ema50": 141.95,
+        "up_dn_vol_ratio": 1.23,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -8.86,
-        "buy_zone": "₹2,137.72 – ₹2,199.00",
-        "invalidation": 2011.88,
+        "dist_from_60d_high_pct": -3.75,
+        "buy_zone": "₹143.90 – ₹148.33",
+        "invalidation": 139.1,
         "inst_deals": [],
         "reasons": [
+          "5D Avg Delivery 58.9%",
+          "4/5 Green High-Deliv Days",
+          "Above EMA20 & EMA50",
+          "Rising OBV",
+          "RSI 60.0 (Buy Zone)"
+        ],
+        "deliv_history": [
+          {
+            "date": "18-Dec-2026",
+            "close": 145.0,
+            "chg_pct": 1.81,
+            "deliv_pct": 60.54,
+            "deliv_qty": 7398540,
+            "turnover_cr": 176.52
+          },
+          {
+            "date": "21-Dec-2026",
+            "close": 144.0,
+            "chg_pct": -0.69,
+            "deliv_pct": 70.08,
+            "deliv_qty": 8092817,
+            "turnover_cr": 166.93
+          },
+          {
+            "date": "22-Dec-2026",
+            "close": 145.09,
+            "chg_pct": 0.76,
+            "deliv_pct": 57.66,
+            "deliv_qty": 3895115,
+            "turnover_cr": 97.44
+          },
+          {
+            "date": "23-Dec-2026",
+            "close": 146.14,
+            "chg_pct": 0.72,
+            "deliv_pct": 49.9,
+            "deliv_qty": 4255743,
+            "turnover_cr": 123.94
+          },
+          {
+            "date": "24-Dec-2026",
+            "close": 146.69,
+            "chg_pct": 0.38,
+            "deliv_pct": 56.21,
+            "deliv_qty": 4934841,
+            "turnover_cr": 128.36
+          }
+        ]
+      },
+      {
+        "symbol": "MARICO",
+        "score": 49,
+        "stage": "STEALTH ACCUMULATION",
+        "stage_code": "STEALTH",
+        "cmp": 961.15,
+        "chg_1d_pct": 1.34,
+        "chg_5d_pct": 1.16,
+        "latest_deliv_pct": 56.74,
+        "avg_5d_deliv_pct": 61.7,
+        "deliv_surge_x": 0.3,
+        "high_deliv_days": 5,
+        "avg_turnover_cr": 114.99,
+        "rsi14": 57.1,
+        "ema20": 939.82,
+        "ema50": 902.16,
+        "up_dn_vol_ratio": 1.3,
+        "obv_rising": true,
+        "dist_from_60d_high_pct": -1.12,
+        "buy_zone": "₹935.12 – ₹975.57",
+        "invalidation": 906.05,
+        "inst_deals": [],
+        "reasons": [
+          "5D Avg Delivery 61.7%",
           "3/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
           "Rising OBV",
-          "RSI 61.9 (Buy Zone)"
+          "RSI 57.1 (Buy Zone)"
         ],
         "deliv_history": [
           {
             "date": "18-Dec-2026",
-            "close": 2163.8,
-            "chg_pct": 0.05,
-            "deliv_pct": 49.25,
-            "deliv_qty": 28185,
-            "turnover_cr": 12.39
+            "close": 972.0,
+            "chg_pct": 1.53,
+            "deliv_pct": 71.2,
+            "deliv_qty": 1815756,
+            "turnover_cr": 244.27
           },
           {
             "date": "21-Dec-2026",
-            "close": 2178.9,
-            "chg_pct": 0.7,
-            "deliv_pct": 61.11,
-            "deliv_qty": 32968,
-            "turnover_cr": 11.7
+            "close": 950.0,
+            "chg_pct": -2.26,
+            "deliv_pct": 59.88,
+            "deliv_qty": 596097,
+            "turnover_cr": 94.79
           },
           {
             "date": "22-Dec-2026",
-            "close": 2170.1,
-            "chg_pct": -0.4,
-            "deliv_pct": 50.76,
-            "deliv_qty": 39232,
-            "turnover_cr": 16.59
+            "close": 948.45,
+            "chg_pct": -0.16,
+            "deliv_pct": 61.28,
+            "deliv_qty": 583122,
+            "turnover_cr": 89.91
           },
           {
             "date": "23-Dec-2026",
-            "close": 2233.4,
-            "chg_pct": 2.92,
-            "deliv_pct": 51.16,
-            "deliv_qty": 57145,
-            "turnover_cr": 24.73
+            "close": 961.15,
+            "chg_pct": 1.34,
+            "deliv_pct": 59.31,
+            "deliv_qty": 628125,
+            "turnover_cr": 100.97
           },
           {
             "date": "24-Dec-2026",
-            "close": 2166.5,
-            "chg_pct": -3.0,
-            "deliv_pct": 56.73,
-            "deliv_qty": 25475,
-            "turnover_cr": 9.82
-          }
-        ]
-      },
-      {
-        "symbol": "JUBLINGREA",
-        "score": 49,
-        "stage": "EXTENDED (WAIT PULLBACK)",
-        "stage_code": "EXTENDED",
-        "cmp": 660.1,
-        "chg_1d_pct": 14.49,
-        "chg_5d_pct": 15.59,
-        "latest_deliv_pct": 6.58,
-        "avg_5d_deliv_pct": 39.5,
-        "deliv_surge_x": 11.59,
-        "high_deliv_days": 1,
-        "avg_turnover_cr": 462.32,
-        "rsi14": 65.6,
-        "ema20": 587.28,
-        "ema50": 593.35,
-        "up_dn_vol_ratio": 14.25,
-        "obv_rising": true,
-        "dist_from_60d_high_pct": -4.26,
-        "buy_zone": "₹584.34 – ₹670.00",
-        "invalidation": 550.69,
-        "inst_deals": [],
-        "reasons": [
-          "Delivery Surge 11.59x",
-          "Above EMA20 & EMA50",
-          "20D Up/Down Vol 14.25x",
-          "Rising OBV",
-          "Live Vol 87.2x (₹2217 Cr)",
-          "RSI 65.6 (Buy Zone)"
-        ],
-        "deliv_history": [
-          {
-            "date": "18-Dec-2026",
-            "close": 576.7,
-            "chg_pct": 0.64,
-            "deliv_pct": 41.36,
-            "deliv_qty": 176851,
-            "turnover_cr": 24.92
-          },
-          {
-            "date": "21-Dec-2026",
-            "close": 579.95,
-            "chg_pct": 0.56,
-            "deliv_pct": 58.69,
-            "deliv_qty": 103044,
-            "turnover_cr": 10.19
-          },
-          {
-            "date": "22-Dec-2026",
-            "close": 559.4,
-            "chg_pct": -3.54,
-            "deliv_pct": 42.15,
-            "deliv_qty": 206475,
-            "turnover_cr": 27.64
-          },
-          {
-            "date": "23-Dec-2026",
-            "close": 576.55,
-            "chg_pct": 3.07,
-            "deliv_pct": 48.48,
-            "deliv_qty": 272004,
-            "turnover_cr": 32.13
-          },
-          {
-            "date": "24-Dec-2026",
-            "close": 662.4,
-            "chg_pct": 14.89,
-            "deliv_pct": 6.58,
-            "deliv_qty": 2197660,
-            "turnover_cr": 2216.73
+            "close": 950.0,
+            "chg_pct": -1.16,
+            "deliv_pct": 56.74,
+            "deliv_qty": 268304,
+            "turnover_cr": 45.01
           }
         ]
       },
       {
         "symbol": "PETRONET",
-        "score": 39,
+        "score": 49,
         "stage": "STEALTH ACCUMULATION",
         "stage_code": "STEALTH",
-        "cmp": 339.9,
-        "chg_1d_pct": 0.16,
-        "chg_5d_pct": 1.31,
+        "cmp": 339.35,
+        "chg_1d_pct": 0.55,
+        "chg_5d_pct": 4.0,
         "latest_deliv_pct": 59.06,
         "avg_5d_deliv_pct": 57.8,
         "deliv_surge_x": 0.54,
         "high_deliv_days": 4,
         "avg_turnover_cr": 64.14,
-        "rsi14": 46.5,
-        "ema20": 335.13,
-        "ema50": 323.36,
-        "up_dn_vol_ratio": 1.13,
+        "rsi14": 53.4,
+        "ema20": 334.62,
+        "ema50": 322.69,
+        "up_dn_vol_ratio": 1.0,
         "obv_rising": true,
-        "dist_from_60d_high_pct": -3.82,
-        "buy_zone": "₹333.45 – ₹345.00",
+        "dist_from_60d_high_pct": -3.98,
+        "buy_zone": "₹332.95 – ₹344.44",
         "invalidation": 318.09,
         "inst_deals": [],
         "reasons": [
           "5D Avg Delivery 57.8%",
           "4/5 Green High-Deliv Days",
           "Above EMA20 & EMA50",
-          "Rising OBV"
+          "Rising OBV",
+          "RSI 53.4 (Buy Zone)"
         ],
         "deliv_history": [
           {
@@ -11198,73 +10711,270 @@
         ]
       },
       {
-        "symbol": "CHOLAFIN",
-        "score": 40,
-        "stage": "ACCUMULATING",
-        "stage_code": "WATCH",
-        "cmp": 1743.1,
-        "chg_1d_pct": 0.52,
-        "chg_5d_pct": 0.07,
-        "latest_deliv_pct": 53.74,
-        "avg_5d_deliv_pct": 58.8,
-        "deliv_surge_x": 1.04,
-        "high_deliv_days": 5,
-        "avg_turnover_cr": 209.09,
-        "rsi14": 52.7,
-        "ema20": 1756.73,
-        "ema50": 1736.66,
-        "up_dn_vol_ratio": 0.83,
+        "symbol": "MANGLMCEM",
+        "score": 47,
+        "stage": "PRIME BUY ZONE",
+        "stage_code": "PRIME_BUY",
+        "cmp": 934.15,
+        "chg_1d_pct": -0.41,
+        "chg_5d_pct": 0.52,
+        "latest_deliv_pct": 40.9,
+        "avg_5d_deliv_pct": 57.5,
+        "deliv_surge_x": 3.78,
+        "high_deliv_days": 3,
+        "avg_turnover_cr": 20.01,
+        "rsi14": 58.6,
+        "ema20": 925.88,
+        "ema50": 932.47,
+        "up_dn_vol_ratio": 0.89,
         "obv_rising": false,
-        "dist_from_60d_high_pct": -8.38,
-        "buy_zone": "₹1,743.10 – ₹1,769.25",
-        "invalidation": 1683.1,
+        "dist_from_60d_high_pct": -9.96,
+        "buy_zone": "₹921.25 – ₹948.16",
+        "invalidation": 867.88,
         "inst_deals": [],
         "reasons": [
-          "5D Avg Delivery 58.8%",
-          "3/5 Green High-Deliv Days",
-          "F&O OI +12.6%",
-          "RSI 52.7 (Buy Zone)"
+          "5D Avg Delivery 57.5%",
+          "Delivery Surge 3.78x",
+          "Above EMA20 & EMA50",
+          "RSI 58.6 (Buy Zone)"
         ],
         "deliv_history": [
           {
             "date": "18-Dec-2026",
-            "close": 1760.6,
-            "chg_pct": 1.07,
-            "deliv_pct": 67.53,
-            "deliv_qty": 1223225,
-            "turnover_cr": 317.36
+            "close": 923.95,
+            "chg_pct": 1.43,
+            "deliv_pct": 66.26,
+            "deliv_qty": 46243,
+            "turnover_cr": 6.4
           },
           {
             "date": "21-Dec-2026",
-            "close": 1743.0,
-            "chg_pct": -1.0,
-            "deliv_pct": 65.74,
-            "deliv_qty": 605433,
-            "turnover_cr": 159.83
+            "close": 941.25,
+            "chg_pct": 1.87,
+            "deliv_pct": 62.28,
+            "deliv_qty": 75898,
+            "turnover_cr": 11.52
           },
           {
             "date": "22-Dec-2026",
-            "close": 1726.8,
-            "chg_pct": -0.93,
-            "deliv_pct": 50.0,
-            "deliv_qty": 426359,
-            "turnover_cr": 146.7
-          },
-          {
-            "date": "23-Dec-2026",
-            "close": 1734.0,
-            "chg_pct": 0.42,
-            "deliv_pct": 57.17,
-            "deliv_qty": 594380,
-            "turnover_cr": 179.68
+            "close": 937.95,
+            "chg_pct": -0.35,
+            "deliv_pct": 60.46,
+            "deliv_qty": 55678,
+            "turnover_cr": 8.57
           },
           {
             "date": "24-Dec-2026",
-            "close": 1743.1,
-            "chg_pct": 0.52,
-            "deliv_pct": 53.74,
-            "deliv_qty": 742946,
-            "turnover_cr": 241.87
+            "close": 988.0,
+            "chg_pct": 5.76,
+            "deliv_pct": 40.9,
+            "deliv_qty": 223791,
+            "turnover_cr": 53.55
+          }
+        ]
+      },
+      {
+        "symbol": "KAJARIACER",
+        "score": 47,
+        "stage": "ACCUMULATING",
+        "stage_code": "WATCH",
+        "cmp": 1122.8,
+        "chg_1d_pct": 0.03,
+        "chg_5d_pct": 0.09,
+        "latest_deliv_pct": 65.72,
+        "avg_5d_deliv_pct": 59.7,
+        "deliv_surge_x": 2.46,
+        "high_deliv_days": 4,
+        "avg_turnover_cr": 28.79,
+        "rsi14": 14.0,
+        "ema20": 1150.74,
+        "ema50": 1172.76,
+        "up_dn_vol_ratio": 1.44,
+        "obv_rising": true,
+        "dist_from_60d_high_pct": -11.3,
+        "buy_zone": "₹1,122.80 – ₹1,139.64",
+        "invalidation": 1083.06,
+        "inst_deals": [],
+        "reasons": [
+          "5D Avg Delivery 59.7%",
+          "Delivery Surge 2.46x",
+          "20D Up/Down Vol 1.44x",
+          "Rising OBV"
+        ],
+        "deliv_history": [
+          {
+            "date": "18-Dec-2026",
+            "close": 1122.3,
+            "chg_pct": 0.4,
+            "deliv_pct": 62.02,
+            "deliv_qty": 174081,
+            "turnover_cr": 31.48
+          },
+          {
+            "date": "21-Dec-2026",
+            "close": 1130.1,
+            "chg_pct": 0.7,
+            "deliv_pct": 47.14,
+            "deliv_qty": 121342,
+            "turnover_cr": 29.23
+          },
+          {
+            "date": "22-Dec-2026",
+            "close": 1122.5,
+            "chg_pct": -0.67,
+            "deliv_pct": 69.69,
+            "deliv_qty": 111896,
+            "turnover_cr": 18.01
+          },
+          {
+            "date": "23-Dec-2026",
+            "close": 1122.8,
+            "chg_pct": 0.03,
+            "deliv_pct": 54.04,
+            "deliv_qty": 72542,
+            "turnover_cr": 15.08
+          },
+          {
+            "date": "24-Dec-2026",
+            "close": 1119.2,
+            "chg_pct": -0.32,
+            "deliv_pct": 65.72,
+            "deliv_qty": 294825,
+            "turnover_cr": 50.13
+          }
+        ]
+      },
+      {
+        "symbol": "ONIXSOLAR",
+        "score": 47,
+        "stage": "ACCUMULATING",
+        "stage_code": "WATCH",
+        "cmp": 322.35,
+        "chg_1d_pct": 2.33,
+        "chg_5d_pct": 6.46,
+        "latest_deliv_pct": 59.0,
+        "avg_5d_deliv_pct": 63.1,
+        "deliv_surge_x": 0.19,
+        "high_deliv_days": 4,
+        "avg_turnover_cr": 22.13,
+        "rsi14": 70.8,
+        "ema20": 297.29,
+        "ema50": 300.57,
+        "up_dn_vol_ratio": 4.67,
+        "obv_rising": true,
+        "dist_from_60d_high_pct": -17.87,
+        "buy_zone": "₹295.80 – ₹327.19",
+        "invalidation": 263.29,
+        "inst_deals": [],
+        "reasons": [
+          "5D Avg Delivery 63.1%",
+          "3/4 Green High-Deliv Days",
+          "Above EMA20 & EMA50",
+          "20D Up/Down Vol 4.67x",
+          "Rising OBV"
+        ],
+        "deliv_history": [
+          {
+            "date": "18-Dec-2026",
+            "close": 300.35,
+            "chg_pct": -1.44,
+            "deliv_pct": 63.62,
+            "deliv_qty": 129367,
+            "turnover_cr": 6.16
+          },
+          {
+            "date": "21-Dec-2026",
+            "close": 315.15,
+            "chg_pct": 4.93,
+            "deliv_pct": 60.32,
+            "deliv_qty": 1066756,
+            "turnover_cr": 55.51
+          },
+          {
+            "date": "22-Dec-2026",
+            "close": 315.0,
+            "chg_pct": -0.05,
+            "deliv_pct": 69.54,
+            "deliv_qty": 463501,
+            "turnover_cr": 21.18
+          },
+          {
+            "date": "24-Dec-2026",
+            "close": 325.75,
+            "chg_pct": 1.05,
+            "deliv_pct": 59.0,
+            "deliv_qty": 104661,
+            "turnover_cr": 5.66
+          }
+        ]
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "score": 42,
+        "stage": "STEALTH ACCUMULATION",
+        "stage_code": "STEALTH",
+        "cmp": 510.6,
+        "chg_1d_pct": -0.71,
+        "chg_5d_pct": -1.24,
+        "latest_deliv_pct": 60.03,
+        "avg_5d_deliv_pct": 66.5,
+        "deliv_surge_x": 0.48,
+        "high_deliv_days": 5,
+        "avg_turnover_cr": 722.39,
+        "rsi14": 45.1,
+        "ema20": 512.66,
+        "ema50": 489.62,
+        "up_dn_vol_ratio": 1.16,
+        "obv_rising": true,
+        "dist_from_60d_high_pct": -4.93,
+        "buy_zone": "₹510.10 – ₹518.26",
+        "invalidation": 494.72,
+        "inst_deals": [],
+        "reasons": [
+          "5D Avg Delivery 66.5%",
+          "Above EMA20 & EMA50",
+          "Rising OBV"
+        ],
+        "deliv_history": [
+          {
+            "date": "18-Dec-2026",
+            "close": 520.85,
+            "chg_pct": 0.38,
+            "deliv_pct": 61.98,
+            "deliv_qty": 8733048,
+            "turnover_cr": 736.85
+          },
+          {
+            "date": "21-Dec-2026",
+            "close": 522.0,
+            "chg_pct": 0.22,
+            "deliv_pct": 64.57,
+            "deliv_qty": 9089648,
+            "turnover_cr": 732.96
+          },
+          {
+            "date": "22-Dec-2026",
+            "close": 514.25,
+            "chg_pct": -1.48,
+            "deliv_pct": 71.95,
+            "deliv_qty": 10950805,
+            "turnover_cr": 784.06
+          },
+          {
+            "date": "23-Dec-2026",
+            "close": 510.6,
+            "chg_pct": -0.71,
+            "deliv_pct": 74.1,
+            "deliv_qty": 13431567,
+            "turnover_cr": 925.48
+          },
+          {
+            "date": "24-Dec-2026",
+            "close": 510.0,
+            "chg_pct": -0.12,
+            "deliv_pct": 60.03,
+            "deliv_qty": 5088280,
+            "turnover_cr": 432.6
           }
         ]
       },
@@ -11273,22 +10983,22 @@
         "score": 37,
         "stage": "INSTI BUY ZONE",
         "stage_code": "PRIME_BUY",
-        "cmp": 3430.0,
-        "chg_1d_pct": -1.04,
-        "chg_5d_pct": -2.55,
+        "cmp": 3466.0,
+        "chg_1d_pct": 0.2,
+        "chg_5d_pct": -2.04,
         "latest_deliv_pct": 52.8,
         "avg_5d_deliv_pct": 51.9,
         "deliv_surge_x": 0.77,
         "high_deliv_days": 4,
         "avg_turnover_cr": 105.71,
-        "rsi14": 36.0,
-        "ema20": 3503.06,
-        "ema50": 3510.8,
-        "up_dn_vol_ratio": 0.9,
+        "rsi14": 39.4,
+        "ema20": 3510.75,
+        "ema50": 3514.1,
+        "up_dn_vol_ratio": 0.89,
         "obv_rising": false,
-        "dist_from_60d_high_pct": -11.6,
-        "buy_zone": "₹3,430.00 – ₹3,481.45",
-        "invalidation": 3367.58,
+        "dist_from_60d_high_pct": -10.67,
+        "buy_zone": "₹3,466.00 – ₹3,517.99",
+        "invalidation": 3387.87,
         "inst_deals": [
           "VALIANT CAPITAL MASTER FUND L P (₹3,414.00, ₹31.2 Cr)",
           "NSE Block ₹3,414.00 (₹31.2 Cr)"
@@ -11345,21 +11055,21 @@
         "score": 37,
         "stage": "INSTI BUY ZONE",
         "stage_code": "PRIME_BUY",
-        "cmp": 255.3,
-        "chg_1d_pct": -0.82,
-        "chg_5d_pct": -3.33,
+        "cmp": 257.4,
+        "chg_1d_pct": 0.45,
+        "chg_5d_pct": -3.99,
         "latest_deliv_pct": 57.55,
         "avg_5d_deliv_pct": 59.9,
         "deliv_surge_x": 1.3,
         "high_deliv_days": 5,
         "avg_turnover_cr": 81.04,
-        "rsi14": 20.2,
-        "ema20": 269.43,
-        "ema50": 283.09,
-        "up_dn_vol_ratio": 0.6,
+        "rsi14": 20.0,
+        "ema20": 270.91,
+        "ema50": 284.23,
+        "up_dn_vol_ratio": 0.63,
         "obv_rising": false,
-        "dist_from_60d_high_pct": -24.98,
-        "buy_zone": "₹255.30 – ₹259.13",
+        "dist_from_60d_high_pct": -24.62,
+        "buy_zone": "₹257.40 – ₹261.26",
         "invalidation": 243.34,
         "inst_deals": [
           "VALIANT CAPITAL MASTER FUND L P (₹254.05, ₹32.4 Cr)",
@@ -11414,25 +11124,95 @@
         ]
       },
       {
+        "symbol": "SJS",
+        "score": 39,
+        "stage": "ACCUMULATING",
+        "stage_code": "WATCH",
+        "cmp": 2233.4,
+        "chg_1d_pct": 2.92,
+        "chg_5d_pct": 2.02,
+        "latest_deliv_pct": 56.73,
+        "avg_5d_deliv_pct": 53.8,
+        "deliv_surge_x": 0.65,
+        "high_deliv_days": 4,
+        "avg_turnover_cr": 15.05,
+        "rsi14": 73.1,
+        "ema20": 2146.56,
+        "ema50": 2129.91,
+        "up_dn_vol_ratio": 0.76,
+        "obv_rising": true,
+        "dist_from_60d_high_pct": -6.05,
+        "buy_zone": "₹2,135.83 – ₹2,266.90",
+        "invalidation": 2011.88,
+        "inst_deals": [],
+        "reasons": [
+          "3/5 Green High-Deliv Days",
+          "Above EMA20 & EMA50",
+          "Rising OBV"
+        ],
+        "deliv_history": [
+          {
+            "date": "18-Dec-2026",
+            "close": 2163.8,
+            "chg_pct": 0.05,
+            "deliv_pct": 49.25,
+            "deliv_qty": 28185,
+            "turnover_cr": 12.39
+          },
+          {
+            "date": "21-Dec-2026",
+            "close": 2178.9,
+            "chg_pct": 0.7,
+            "deliv_pct": 61.11,
+            "deliv_qty": 32968,
+            "turnover_cr": 11.7
+          },
+          {
+            "date": "22-Dec-2026",
+            "close": 2170.1,
+            "chg_pct": -0.4,
+            "deliv_pct": 50.76,
+            "deliv_qty": 39232,
+            "turnover_cr": 16.59
+          },
+          {
+            "date": "23-Dec-2026",
+            "close": 2233.4,
+            "chg_pct": 2.92,
+            "deliv_pct": 51.16,
+            "deliv_qty": 57145,
+            "turnover_cr": 24.73
+          },
+          {
+            "date": "24-Dec-2026",
+            "close": 2166.5,
+            "chg_pct": -3.0,
+            "deliv_pct": 56.73,
+            "deliv_qty": 25475,
+            "turnover_cr": 9.82
+          }
+        ]
+      },
+      {
         "symbol": "ICICIBANK",
         "score": 35,
         "stage": "STEALTH ACCUMULATION",
         "stage_code": "STEALTH",
-        "cmp": 1630.0,
-        "chg_1d_pct": -0.13,
-        "chg_5d_pct": -1.78,
+        "cmp": 1632.1,
+        "chg_1d_pct": 0.75,
+        "chg_5d_pct": -0.07,
         "latest_deliv_pct": 62.82,
         "avg_5d_deliv_pct": 65.7,
         "deliv_surge_x": 0.85,
         "high_deliv_days": 5,
         "avg_turnover_cr": 1435.15,
-        "rsi14": 40.6,
-        "ema20": 1631.44,
-        "ema50": 1563.98,
-        "up_dn_vol_ratio": 0.74,
+        "rsi14": 47.2,
+        "ema20": 1631.59,
+        "ema50": 1561.28,
+        "up_dn_vol_ratio": 0.7,
         "obv_rising": false,
-        "dist_from_60d_high_pct": -3.27,
-        "buy_zone": "₹1,623.28 – ₹1,654.45",
+        "dist_from_60d_high_pct": -3.15,
+        "buy_zone": "₹1,623.43 – ₹1,656.58",
         "invalidation": 1569.05,
         "inst_deals": [],
         "reasons": [
@@ -11479,6 +11259,219 @@
             "deliv_pct": 62.82,
             "deliv_qty": 5044976,
             "turnover_cr": 1309.55
+          }
+        ]
+      },
+      {
+        "symbol": "GMDCLTD",
+        "score": 38,
+        "stage": "ACCUMULATING",
+        "stage_code": "WATCH",
+        "cmp": 452.5,
+        "chg_1d_pct": 5.28,
+        "chg_5d_pct": 1.94,
+        "latest_deliv_pct": 4.08,
+        "avg_5d_deliv_pct": 32.3,
+        "deliv_surge_x": 6.22,
+        "high_deliv_days": 0,
+        "avg_turnover_cr": 432.98,
+        "rsi14": 31.2,
+        "ema20": 440.19,
+        "ema50": 457.97,
+        "up_dn_vol_ratio": 1.57,
+        "obv_rising": true,
+        "dist_from_60d_high_pct": -21.08,
+        "buy_zone": "₹437.99 – ₹459.29",
+        "invalidation": 411.2,
+        "inst_deals": [],
+        "reasons": [
+          "Delivery Surge 6.22x",
+          "20D Up/Down Vol 1.57x",
+          "Rising OBV",
+          "Live Vol 5.5x (₹2047 Cr)"
+        ],
+        "deliv_history": [
+          {
+            "date": "18-Dec-2026",
+            "close": 432.2,
+            "chg_pct": -0.35,
+            "deliv_pct": 33.07,
+            "deliv_qty": 146920,
+            "turnover_cr": 19.26
+          },
+          {
+            "date": "21-Dec-2026",
+            "close": 421.45,
+            "chg_pct": -2.49,
+            "deliv_pct": 45.43,
+            "deliv_qty": 140693,
+            "turnover_cr": 13.14
+          },
+          {
+            "date": "22-Dec-2026",
+            "close": 427.65,
+            "chg_pct": 1.47,
+            "deliv_pct": 29.79,
+            "deliv_qty": 197260,
+            "turnover_cr": 27.96
+          },
+          {
+            "date": "23-Dec-2026",
+            "close": 429.8,
+            "chg_pct": 0.5,
+            "deliv_pct": 48.96,
+            "deliv_qty": 647616,
+            "turnover_cr": 57.21
+          },
+          {
+            "date": "24-Dec-2026",
+            "close": 461.85,
+            "chg_pct": 7.46,
+            "deliv_pct": 4.08,
+            "deliv_qty": 1762310,
+            "turnover_cr": 2047.35
+          }
+        ]
+      },
+      {
+        "symbol": "SYNGENE",
+        "score": 34,
+        "stage": "PRIME BUY ZONE",
+        "stage_code": "PRIME_BUY",
+        "cmp": 440.9,
+        "chg_1d_pct": 2.31,
+        "chg_5d_pct": 5.76,
+        "latest_deliv_pct": 59.32,
+        "avg_5d_deliv_pct": 53.0,
+        "deliv_surge_x": 1.41,
+        "high_deliv_days": 3,
+        "avg_turnover_cr": 27.99,
+        "rsi14": 46.6,
+        "ema20": 440.84,
+        "ema50": 427.35,
+        "up_dn_vol_ratio": 1.22,
+        "obv_rising": true,
+        "dist_from_60d_high_pct": -6.59,
+        "buy_zone": "₹438.64 – ₹447.51",
+        "invalidation": 409.46,
+        "inst_deals": [],
+        "reasons": [
+          "4/5 Green High-Deliv Days",
+          "Above EMA20 & EMA50",
+          "Rising OBV"
+        ],
+        "deliv_history": [
+          {
+            "date": "18-Dec-2026",
+            "close": 443.6,
+            "chg_pct": 1.49,
+            "deliv_pct": 56.72,
+            "deliv_qty": 603247,
+            "turnover_cr": 47.02
+          },
+          {
+            "date": "21-Dec-2026",
+            "close": 428.65,
+            "chg_pct": -3.37,
+            "deliv_pct": 55.22,
+            "deliv_qty": 301048,
+            "turnover_cr": 23.64
+          },
+          {
+            "date": "22-Dec-2026",
+            "close": 430.95,
+            "chg_pct": 0.54,
+            "deliv_pct": 47.76,
+            "deliv_qty": 164417,
+            "turnover_cr": 14.75
+          },
+          {
+            "date": "23-Dec-2026",
+            "close": 440.9,
+            "chg_pct": 2.31,
+            "deliv_pct": 45.81,
+            "deliv_qty": 215259,
+            "turnover_cr": 20.49
+          },
+          {
+            "date": "24-Dec-2026",
+            "close": 447.6,
+            "chg_pct": 1.52,
+            "deliv_pct": 59.32,
+            "deliv_qty": 452198,
+            "turnover_cr": 34.04
+          }
+        ]
+      },
+      {
+        "symbol": "RELIANCE",
+        "score": 32,
+        "stage": "INSTI BUY ZONE",
+        "stage_code": "PRIME_BUY",
+        "cmp": 1235.0,
+        "chg_1d_pct": 0.0,
+        "chg_5d_pct": -0.4,
+        "latest_deliv_pct": 58.2,
+        "avg_5d_deliv_pct": 54.5,
+        "deliv_surge_x": 0.93,
+        "high_deliv_days": 4,
+        "avg_turnover_cr": 1215.67,
+        "rsi14": 13.1,
+        "ema20": 1282.21,
+        "ema50": 1281.76,
+        "up_dn_vol_ratio": 0.45,
+        "obv_rising": false,
+        "dist_from_60d_high_pct": -11.89,
+        "buy_zone": "₹1,235.00 – ₹1,253.52",
+        "invalidation": 1207.01,
+        "inst_deals": [
+          "VALIANT CAPITAL MASTER FUND L P (₹1,225.20, ₹41.4 Cr)",
+          "NSE Block ₹1,225.20 (₹41.4 Cr)"
+        ],
+        "reasons": [
+          "Direct Insti Buy ₹41.4 Cr @ ₹1,225.20",
+          "Live Block Window ₹41.4 Cr"
+        ],
+        "deliv_history": [
+          {
+            "date": "18-Dec-2026",
+            "close": 1246.0,
+            "chg_pct": 0.16,
+            "deliv_pct": 59.18,
+            "deliv_qty": 8375506,
+            "turnover_cr": 1771.06
+          },
+          {
+            "date": "21-Dec-2026",
+            "close": 1235.5,
+            "chg_pct": -0.84,
+            "deliv_pct": 64.66,
+            "deliv_qty": 7144896,
+            "turnover_cr": 1364.46
+          },
+          {
+            "date": "22-Dec-2026",
+            "close": 1235.0,
+            "chg_pct": -0.04,
+            "deliv_pct": 37.26,
+            "deliv_qty": 3227267,
+            "turnover_cr": 1062.71
+          },
+          {
+            "date": "23-Dec-2026",
+            "close": 1235.0,
+            "chg_pct": 0.0,
+            "deliv_pct": 53.18,
+            "deliv_qty": 3437382,
+            "turnover_cr": 793.96
+          },
+          {
+            "date": "24-Dec-2026",
+            "close": 1228.8,
+            "chg_pct": -0.5,
+            "deliv_pct": 58.2,
+            "deliv_qty": 5148158,
+            "turnover_cr": 1086.17
           }
         ]
       }
@@ -11814,9 +11807,9 @@
       "p_change": 14.49,
       "volume": 33410000,
       "volume_display": "334.10 L",
-      "week1_avg_vol": 383350,
-      "vol_mult_1w": 87.15,
-      "vol_mult_2w": 99.86,
+      "week1_avg_vol": 5921098,
+      "vol_mult_1w": 5.64,
+      "vol_mult_2w": 9.98,
       "turnover_cr": 2216.7,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11827,9 +11820,9 @@
       "p_change": 5.28,
       "volume": 43202000,
       "volume_display": "432.02 L",
-      "week1_avg_vol": 704923,
-      "vol_mult_1w": 61.29,
-      "vol_mult_2w": 73.59,
+      "week1_avg_vol": 7821553,
+      "vol_mult_1w": 5.52,
+      "vol_mult_2w": 9.63,
       "turnover_cr": 2047.32,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11840,9 +11833,9 @@
       "p_change": 5.67,
       "volume": 122557000,
       "volume_display": "1,225.57 L",
-      "week1_avg_vol": 717073,
-      "vol_mult_1w": 170.91,
-      "vol_mult_2w": 59.59,
+      "week1_avg_vol": 21001374,
+      "vol_mult_1w": 5.84,
+      "vol_mult_2w": 9.32,
       "turnover_cr": 647.71,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11853,9 +11846,9 @@
       "p_change": -6.73,
       "volume": 51991000,
       "volume_display": "519.91 L",
-      "week1_avg_vol": 838405,
-      "vol_mult_1w": 62.01,
-      "vol_mult_2w": 84.3,
+      "week1_avg_vol": 9450177,
+      "vol_mult_1w": 5.5,
+      "vol_mult_2w": 9.8,
       "turnover_cr": 550.07,
       "signal": "DISTRIBUTION SPIKE"
     },
@@ -11866,9 +11859,9 @@
       "p_change": 7.81,
       "volume": 27481000,
       "volume_display": "274.81 L",
-      "week1_avg_vol": 652669,
-      "vol_mult_1w": 42.11,
-      "vol_mult_2w": 44.92,
+      "week1_avg_vol": 5179243,
+      "vol_mult_1w": 5.31,
+      "vol_mult_2w": 8.97,
       "turnover_cr": 474.47,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11879,9 +11872,9 @@
       "p_change": 1.53,
       "volume": 7083000,
       "volume_display": "70.83 L",
-      "week1_avg_vol": 197736,
-      "vol_mult_1w": 35.82,
-      "vol_mult_2w": 48.67,
+      "week1_avg_vol": 1368470,
+      "vol_mult_1w": 5.18,
+      "vol_mult_2w": 9.03,
       "turnover_cr": 405.49,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11892,9 +11885,9 @@
       "p_change": 6.03,
       "volume": 10719000,
       "volume_display": "107.19 L",
-      "week1_avg_vol": 21518,
-      "vol_mult_1w": 498.15,
-      "vol_mult_2w": 390.09,
+      "week1_avg_vol": 1804936,
+      "vol_mult_1w": 5.94,
+      "vol_mult_2w": 10.74,
       "turnover_cr": 367.7,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11905,9 +11898,9 @@
       "p_change": 6.89,
       "volume": 29608000,
       "volume_display": "296.08 L",
-      "week1_avg_vol": 463204,
-      "vol_mult_1w": 63.92,
-      "vol_mult_2w": 47.55,
+      "week1_avg_vol": 5340355,
+      "vol_mult_1w": 5.54,
+      "vol_mult_2w": 9.54,
       "turnover_cr": 310.23,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11918,9 +11911,9 @@
       "p_change": 3.49,
       "volume": 4689000,
       "volume_display": "46.89 L",
-      "week1_avg_vol": 235224,
-      "vol_mult_1w": 19.94,
-      "vol_mult_2w": 24.14,
+      "week1_avg_vol": 989550,
+      "vol_mult_1w": 4.74,
+      "vol_mult_2w": 7.66,
       "turnover_cr": 300.09,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11931,9 +11924,9 @@
       "p_change": 12.03,
       "volume": 11231000,
       "volume_display": "112.31 L",
-      "week1_avg_vol": 312076,
-      "vol_mult_1w": 35.99,
-      "vol_mult_2w": 36.87,
+      "week1_avg_vol": 2132271,
+      "vol_mult_1w": 5.27,
+      "vol_mult_2w": 8.56,
       "turnover_cr": 281.42,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11944,9 +11937,9 @@
       "p_change": 1.87,
       "volume": 18266000,
       "volume_display": "182.66 L",
-      "week1_avg_vol": 120311,
-      "vol_mult_1w": 151.83,
-      "vol_mult_2w": 192.89,
+      "week1_avg_vol": 3130249,
+      "vol_mult_1w": 5.84,
+      "vol_mult_2w": 10.43,
       "turnover_cr": 262.98,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11957,9 +11950,9 @@
       "p_change": 8.53,
       "volume": 4979000,
       "volume_display": "49.79 L",
-      "week1_avg_vol": 133414,
-      "vol_mult_1w": 37.32,
-      "vol_mult_2w": 48.75,
+      "week1_avg_vol": 872214,
+      "vol_mult_1w": 5.71,
+      "vol_mult_2w": 9.09,
       "turnover_cr": 186.39,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11970,9 +11963,9 @@
       "p_change": 7.83,
       "volume": 6100000,
       "volume_display": "61.00 L",
-      "week1_avg_vol": 97552,
-      "vol_mult_1w": 62.53,
-      "vol_mult_2w": 47.05,
+      "week1_avg_vol": 1099367,
+      "vol_mult_1w": 5.55,
+      "vol_mult_2w": 9.3,
       "turnover_cr": 162.49,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11983,9 +11976,9 @@
       "p_change": 4.46,
       "volume": 1834000,
       "volume_display": "18.34 L",
-      "week1_avg_vol": 80982,
-      "vol_mult_1w": 22.65,
-      "vol_mult_2w": 9.39,
+      "week1_avg_vol": 369084,
+      "vol_mult_1w": 4.97,
+      "vol_mult_2w": 5.37,
       "turnover_cr": 127.03,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -11996,9 +11989,9 @@
       "p_change": 4.9,
       "volume": 1084000,
       "volume_display": "10.84 L",
-      "week1_avg_vol": 7157,
-      "vol_mult_1w": 151.47,
-      "vol_mult_2w": 107.72,
+      "week1_avg_vol": 185982,
+      "vol_mult_1w": 5.83,
+      "vol_mult_2w": 10.03,
       "turnover_cr": 125.52,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -12009,9 +12002,9 @@
       "p_change": 8.02,
       "volume": 8325000,
       "volume_display": "83.25 L",
-      "week1_avg_vol": 243920,
-      "vol_mult_1w": 34.13,
-      "vol_mult_2w": 25.47,
+      "week1_avg_vol": 1600052,
+      "vol_mult_1w": 5.2,
+      "vol_mult_2w": 8.47,
       "turnover_cr": 72.29,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -12022,23 +12015,10 @@
       "p_change": 2.04,
       "volume": 4659000,
       "volume_display": "46.59 L",
-      "week1_avg_vol": 275810,
-      "vol_mult_1w": 16.89,
-      "vol_mult_2w": 16.14,
+      "week1_avg_vol": 1015085,
+      "vol_mult_1w": 4.59,
+      "vol_mult_2w": 6.83,
       "turnover_cr": 24.41,
-      "signal": "ACCUMULATION SPIKE"
-    },
-    {
-      "symbol": "BFUTILITIE",
-      "company_name": "BF Utilities Limited",
-      "ltp": 428.0,
-      "p_change": 1.82,
-      "volume": 455999,
-      "volume_display": "4.56 L",
-      "week1_avg_vol": 27096,
-      "vol_mult_1w": 16.84,
-      "vol_mult_2w": 14.44,
-      "turnover_cr": 20.32,
       "signal": "ACCUMULATION SPIKE"
     },
     {
@@ -12048,11 +12028,24 @@
       "p_change": -2.15,
       "volume": 151000,
       "volume_display": "1.51 L",
-      "week1_avg_vol": 637,
-      "vol_mult_1w": 236.47,
-      "vol_mult_2w": 134.78,
+      "week1_avg_vol": 25634,
+      "vol_mult_1w": 5.88,
+      "vol_mult_2w": 10.27,
       "turnover_cr": 5.02,
       "signal": "DISTRIBUTION SPIKE"
+    },
+    {
+      "symbol": "ZOTA",
+      "company_name": "Zota Health Care LImited",
+      "ltp": 1378.0,
+      "p_change": 2.47,
+      "volume": 523000,
+      "volume_display": "5.23 L",
+      "week1_avg_vol": 41144,
+      "vol_mult_1w": 12.72,
+      "vol_mult_2w": 16.07,
+      "turnover_cr": 4.61,
+      "signal": "ACCUMULATION SPIKE"
     },
     {
       "symbol": "INNOVANA",
@@ -12061,9 +12054,9 @@
       "p_change": 1.06,
       "volume": 0,
       "volume_display": "78.49 K",
-      "week1_avg_vol": 2562,
-      "vol_mult_1w": 30.63,
-      "vol_mult_2w": 23.53,
+      "week1_avg_vol": 14952,
+      "vol_mult_1w": 5.25,
+      "vol_mult_2w": 7.98,
       "turnover_cr": 1.84,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -12074,9 +12067,9 @@
       "p_change": 8.95,
       "volume": 312000,
       "volume_display": "3.12 L",
-      "week1_avg_vol": 7805,
-      "vol_mult_1w": 39.95,
-      "vol_mult_2w": 28.61,
+      "week1_avg_vol": 58880,
+      "vol_mult_1w": 5.3,
+      "vol_mult_2w": 8.08,
       "turnover_cr": 1.53,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -12087,9 +12080,9 @@
       "p_change": 3.8,
       "volume": 194000,
       "volume_display": "1.94 L",
-      "week1_avg_vol": 4123,
-      "vol_mult_1w": 47.02,
-      "vol_mult_2w": 39.88,
+      "week1_avg_vol": 35821,
+      "vol_mult_1w": 5.41,
+      "vol_mult_2w": 8.65,
       "turnover_cr": 1.32,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -12100,9 +12093,22 @@
       "p_change": 19.98,
       "volume": 225000,
       "volume_display": "2.25 L",
-      "week1_avg_vol": 3634,
-      "vol_mult_1w": 61.93,
-      "vol_mult_2w": 66.49,
+      "week1_avg_vol": 40693,
+      "vol_mult_1w": 5.53,
+      "vol_mult_2w": 9.58,
+      "turnover_cr": 0.0,
+      "signal": "ACCUMULATION SPIKE"
+    },
+    {
+      "symbol": "SBGLP",
+      "company_name": "Suratwwala Business Group Limited",
+      "ltp": 20.6,
+      "p_change": 7.85,
+      "volume": 254999,
+      "volume_display": "2.55 L",
+      "week1_avg_vol": 53623,
+      "vol_mult_1w": 4.76,
+      "vol_mult_2w": 6.2,
       "turnover_cr": 0.0,
       "signal": "ACCUMULATION SPIKE"
     },
@@ -12113,22 +12119,9 @@
       "p_change": -0.69,
       "volume": 0,
       "volume_display": "27.37 K",
-      "week1_avg_vol": 1573,
-      "vol_mult_1w": 17.39,
-      "vol_mult_2w": 14.03,
-      "turnover_cr": 0.0,
-      "signal": "DISTRIBUTION SPIKE"
-    },
-    {
-      "symbol": "GENCON",
-      "company_name": "Generic Engineering Construction and Projects Limited",
-      "ltp": 19.88,
-      "p_change": -3.78,
-      "volume": 417000,
-      "volume_display": "4.17 L",
-      "week1_avg_vol": 24879,
-      "vol_mult_1w": 16.78,
-      "vol_mult_2w": 18.89,
+      "week1_avg_vol": 5875,
+      "vol_mult_1w": 4.66,
+      "vol_mult_2w": 7.0,
       "turnover_cr": 0.0,
       "signal": "DISTRIBUTION SPIKE"
     }
@@ -13366,8 +13359,8 @@
         "entity_label": "Corp / HNI / Desk",
         "is_institution": false,
         "deals_count": 2,
-        "cmp": 24.4,
-        "spread_vs_deal_pct": 7.73
+        "cmp": 22.87,
+        "spread_vs_deal_pct": 0.97
       },
       {
         "symbol": "HONASA",
@@ -13386,8 +13379,8 @@
         "entity_label": "Domestic MF / Ins",
         "is_institution": true,
         "deals_count": 31,
-        "cmp": 575.35,
-        "spread_vs_deal_pct": 12.36
+        "cmp": 576.35,
+        "spread_vs_deal_pct": 12.56
       },
       {
         "symbol": "SANSERA",
@@ -13406,8 +13399,8 @@
         "entity_label": "Domestic MF / Ins",
         "is_institution": true,
         "deals_count": 9,
-        "cmp": 5393.2,
-        "spread_vs_deal_pct": -0.13
+        "cmp": 5347.7,
+        "spread_vs_deal_pct": -0.97
       }
     ],
     "top_investors": [
@@ -13428,8 +13421,8 @@
         "entity_label": "Corp / HNI / Desk",
         "is_institution": false,
         "deals_count": 2,
-        "cmp": 24.4,
-        "spread_vs_deal_pct": 7.73
+        "cmp": 22.87,
+        "spread_vs_deal_pct": 0.97
       },
       {
         "symbol": "SANSERA",
@@ -13448,8 +13441,8 @@
         "entity_label": "Domestic MF / Ins",
         "is_institution": true,
         "deals_count": 9,
-        "cmp": 5393.2,
-        "spread_vs_deal_pct": -0.13
+        "cmp": 5347.7,
+        "spread_vs_deal_pct": -0.97
       },
       {
         "symbol": "HONASA",
@@ -13468,8 +13461,8 @@
         "entity_label": "Domestic MF / Ins",
         "is_institution": true,
         "deals_count": 2,
-        "cmp": 575.35,
-        "spread_vs_deal_pct": 12.36
+        "cmp": 576.35,
+        "spread_vs_deal_pct": 12.56
       }
     ],
     "top_insiders": [
